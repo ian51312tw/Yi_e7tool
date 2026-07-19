@@ -3,6 +3,9 @@ let allCharacters = [];
 const cardList = document.getElementById("card-list");
 const elementFilter = document.getElementById("filter-element");
 const classFilter = document.getElementById("filter-class");
+const modalOverlay = document.getElementById("modal-overlay");
+const modalContent = document.getElementById("modal-content");
+const modalClose = document.getElementById("modal-close");
 
 async function loadCharacters() {
   const response = await fetch("data/characters.json");
@@ -31,6 +34,41 @@ function populateFilterOptions() {
   }
 }
 
+function createIconElement(character, sizeClass) {
+  const wrapper = document.createElement("div");
+  wrapper.className = `icon ${sizeClass}`;
+
+  const img = document.createElement("img");
+  img.src = character.icon;
+  img.alt = character.name;
+  img.addEventListener("error", () => {
+    wrapper.innerHTML = "";
+    wrapper.classList.add("icon-fallback");
+    wrapper.textContent = character.name.charAt(0);
+  });
+  wrapper.appendChild(img);
+
+  return wrapper;
+}
+
+function createTagsElement(tags) {
+  const container = document.createElement("div");
+  container.className = "tags";
+
+  if (!tags || tags.length === 0) {
+    return container;
+  }
+
+  for (const tag of tags) {
+    const badge = document.createElement("span");
+    badge.className = "tag";
+    badge.textContent = tag;
+    container.appendChild(badge);
+  }
+
+  return container;
+}
+
 function renderCards(characters) {
   cardList.innerHTML = "";
 
@@ -42,7 +80,12 @@ function renderCards(characters) {
   for (const c of characters) {
     const card = document.createElement("div");
     card.className = "card";
-    card.innerHTML = `
+    card.tabIndex = 0;
+
+    card.appendChild(createIconElement(c, "icon-card"));
+
+    const body = document.createElement("div");
+    body.innerHTML = `
       <h2>${c.name}</h2>
       <div class="meta">
         屬性：${c.element}<br>
@@ -50,6 +93,17 @@ function renderCards(characters) {
         <span class="rarity">${"★".repeat(c.rarity)}</span>
       </div>
     `;
+    body.appendChild(createTagsElement(c.tags));
+    card.appendChild(body);
+
+    card.addEventListener("click", () => openModal(c));
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openModal(c);
+      }
+    });
+
     cardList.appendChild(card);
   }
 }
@@ -69,6 +123,112 @@ function applyFilters() {
 
 elementFilter.addEventListener("change", applyFilters);
 classFilter.addEventListener("change", applyFilters);
+
+// ---- 燈箱彈出視窗（Modal）----
+
+function formatList(items) {
+  if (!items || items.length === 0) {
+    return "<p class=\"empty\">尚無資料</p>";
+  }
+  return `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
+}
+
+function renderImprint(imprint) {
+  if (!imprint) return "<p class=\"empty\">尚無資料</p>";
+  const slots = imprint.affectedSlots ?? "全部";
+  return `
+    <p>類型：${imprint.type ?? "－"}</p>
+    <p>影響部位：${slots}</p>
+    <p>影響數值：${imprint.statType ?? "－"}</p>
+  `;
+}
+
+function renderExclusiveWeapon(weapon) {
+  if (!weapon) return "<p class=\"empty\">尚無資料</p>";
+  return `<p>是否擁有專武：${weapon.available ? "是" : "否"}</p>`;
+}
+
+function renderEquipment(equipment) {
+  const sets = equipment?.sets;
+  if (!sets || sets.length === 0) {
+    return "<p class=\"empty\">尚無資料</p>";
+  }
+  return `<ul>${sets.map((s) => `<li>${s.id}（${s.pieces} 件）</li>`).join("")}</ul>`;
+}
+
+function openModal(character) {
+  modalContent.innerHTML = "";
+
+  const header = document.createElement("div");
+  header.className = "modal-header";
+  header.appendChild(createIconElement(character, "icon-modal"));
+
+  const titleBlock = document.createElement("div");
+  titleBlock.innerHTML = `
+    <h2>${character.name}</h2>
+    <div class="meta">
+      屬性：${character.element}｜職業：${character.class}<br>
+      <span class="rarity">${"★".repeat(character.rarity)}</span>
+    </div>
+  `;
+  titleBlock.appendChild(createTagsElement(character.tags));
+  header.appendChild(titleBlock);
+  modalContent.appendChild(header);
+
+  const sections = document.createElement("div");
+  sections.className = "modal-sections";
+  sections.innerHTML = `
+    <section>
+      <h3>技能</h3>
+      ${formatList(character.skills?.map((s) => s.name ?? JSON.stringify(s)))}
+    </section>
+    <section>
+      <h3>刻印</h3>
+      ${renderImprint(character.imprint)}
+    </section>
+    <section>
+      <h3>專屬武器</h3>
+      ${renderExclusiveWeapon(character.exclusiveWeapon)}
+    </section>
+    <section>
+      <h3>推薦聖遺物</h3>
+      ${formatList(character.recommendedArtifacts)}
+    </section>
+    <section>
+      <h3>推薦套裝</h3>
+      ${formatList(character.recommendedSets)}
+    </section>
+    <section>
+      <h3>目前裝備</h3>
+      ${renderEquipment(character.currentEquipment)}
+    </section>
+    <section>
+      <h3>養成攻略</h3>
+      ${formatList(character.buildGuides)}
+    </section>
+    <section>
+      <h3>備註</h3>
+      <p>${character.note && character.note.length > 0 ? character.note : "無"}</p>
+    </section>
+  `;
+  modalContent.appendChild(sections);
+
+  modalOverlay.classList.remove("hidden");
+}
+
+function closeModal() {
+  modalOverlay.classList.add("hidden");
+}
+
+modalClose.addEventListener("click", closeModal);
+modalOverlay.addEventListener("click", (e) => {
+  if (e.target === modalOverlay) closeModal();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !modalOverlay.classList.contains("hidden")) {
+    closeModal();
+  }
+});
 
 loadCharacters().catch((err) => {
   cardList.innerHTML = `<p>讀取資料失敗：${err.message}</p>`;
