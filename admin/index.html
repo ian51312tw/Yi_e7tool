@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第七史詩 資料編輯後台</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header>
+    <h1>第七史詩 資料編輯後台</h1>
+  </header>
+
+  <main class="admin-main">
+
+    <!-- 尚未連接專案資料夾時顯示 -->
+    <section id="connect-screen">
+      <div class="connect-box">
+        <h2>連接專案資料夾</h2>
+        <p>這個後台需要直接讀寫你電腦上的 <code>data/</code> 和 <code>icons/</code> 資料夾。請選擇 <code>Yi_e7tool</code> 專案的根目錄（跟 <code>index.html</code> 同一層）。</p>
+        <p class="warn">只支援 Chrome / Edge，且必須透過 <code>http://localhost</code> 開啟，不能直接雙擊 html 檔案。</p>
+        <button id="btn-pick-folder" class="btn-primary">選擇專案資料夾</button>
+        <button id="btn-use-saved" class="btn-secondary hidden">使用上次選過的資料夾</button>
+        <p id="connect-status" class="connect-status"></p>
+      </div>
+    </section>
+
+    <!-- 連接成功後顯示 -->
+    <section id="app-screen" class="hidden">
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="characters">角色列表</button>
+        <button class="tab-btn" data-tab="artifacts">神器管理</button>
+        <button class="tab-btn" data-tab="sets">套裝管理</button>
+      </nav>
+
+      <section id="tab-characters" class="tab-panel active">
+        <div class="toolbar">
+          <input id="char-search" type="text" placeholder="搜尋角色名稱或 id">
+          <select id="char-filter-element"><option value="">全部屬性</option></select>
+          <select id="char-filter-class"><option value="">全部職業</option></select>
+          <button id="btn-add-character" class="btn-primary">＋ 新增角色</button>
+        </div>
+        <div id="character-list" class="admin-list"></div>
+      </section>
+
+      <section id="tab-artifacts" class="tab-panel">
+        <div class="toolbar">
+          <button id="btn-add-artifact" class="btn-primary">＋ 新增神器</button>
+        </div>
+        <div id="artifact-list" class="admin-list"></div>
+      </section>
+
+      <section id="tab-sets" class="tab-panel">
+        <div class="toolbar">
+          <button id="btn-add-set" class="btn-primary">＋ 新增套裝</button>
+        </div>
+        <div id="set-list" class="admin-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <!-- 角色編輯表單 -->
+  <div id="character-form-overlay" class="form-overlay hidden">
+    <div class="form-panel">
+      <button class="form-close" data-close="character-form-overlay" aria-label="關閉">&times;</button>
+      <h2 id="character-form-title">新增角色</h2>
+      <form id="character-form">
+        <input type="hidden" id="char-original-id">
+
+        <div class="field-row">
+          <label>id（英文代稱，用於檔名，例：xuehua）
+            <input type="text" id="char-id" required pattern="[a-z0-9\-]+" title="小寫英文、數字、連字號">
+          </label>
+          <label>名稱
+            <input type="text" id="char-name" required>
+          </label>
+        </div>
+
+        <div class="field-row">
+          <label>屬性
+            <input type="text" id="char-element" list="element-options" required>
+            <datalist id="element-options"></datalist>
+          </label>
+          <label>職業
+            <input type="text" id="char-class" list="class-options" required>
+            <datalist id="class-options"></datalist>
+          </label>
+          <label>星級
+            <input type="number" id="char-rarity" min="1" max="6" value="5" required>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>標籤 (tags)</legend>
+          <div id="char-tags-chips" class="chip-list"></div>
+          <div class="chip-input-row">
+            <input type="text" id="char-tags-input" placeholder="輸入後按 Enter 新增標籤">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>角色頭像</legend>
+          <div class="upload-row">
+            <div id="char-icon-preview" class="upload-preview"></div>
+            <input type="file" id="char-icon-file" accept="image/*">
+            <span id="char-icon-path" class="path-hint"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>技能（固定 3 個）</legend>
+          <div class="skill-block" data-skill-index="0">
+            <h4>技能 1</h4>
+            <div class="upload-row">
+              <div class="upload-preview skill-icon-preview"></div>
+              <input type="file" class="skill-icon-file" accept="image/*">
+              <span class="path-hint skill-icon-path"></span>
+            </div>
+            <input type="text" class="skill-name" placeholder="技能名稱">
+            <textarea class="skill-description" placeholder="技能敘述" rows="2"></textarea>
+          </div>
+          <div class="skill-block" data-skill-index="1">
+            <h4>技能 2</h4>
+            <div class="upload-row">
+              <div class="upload-preview skill-icon-preview"></div>
+              <input type="file" class="skill-icon-file" accept="image/*">
+              <span class="path-hint skill-icon-path"></span>
+            </div>
+            <input type="text" class="skill-name" placeholder="技能名稱">
+            <textarea class="skill-description" placeholder="技能敘述" rows="2"></textarea>
+          </div>
+          <div class="skill-block" data-skill-index="2">
+            <h4>技能 3</h4>
+            <div class="upload-row">
+              <div class="upload-preview skill-icon-preview"></div>
+              <input type="file" class="skill-icon-file" accept="image/*">
+              <span class="path-hint skill-icon-path"></span>
+            </div>
+            <input type="text" class="skill-name" placeholder="技能名稱">
+            <textarea class="skill-description" placeholder="技能敘述" rows="2"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>刻印</legend>
+          <div class="imprint-type-toggle">
+            <button type="button" class="imprint-type-btn" data-imprint-type="開放型刻印">開放型刻印</button>
+            <button type="button" class="imprint-type-btn" data-imprint-type="自身刻印">自身刻印</button>
+          </div>
+          <div id="char-imprint-slots-row" class="imprint-slots-row hidden">
+            <span class="imprint-slots-label">影響位置</span>
+            <div class="imprint-diamond">
+              <button type="button" class="slot-box slot-pos-up" data-slot="上">上</button>
+              <button type="button" class="slot-box slot-pos-front" data-slot="前">前</button>
+              <button type="button" class="slot-box slot-pos-back" data-slot="後">後</button>
+              <button type="button" class="slot-box slot-pos-down" data-slot="下">下</button>
+            </div>
+          </div>
+          <label>影響數值
+            <select id="char-imprint-stat">
+              <option value="">請選擇</option>
+              <option value="攻擊力">攻擊力</option>
+              <option value="防禦力">防禦力</option>
+              <option value="生命力">生命力</option>
+              <option value="速度">速度</option>
+              <option value="暴擊率">暴擊率</option>
+              <option value="暴擊傷害">暴擊傷害</option>
+              <option value="效果命中">效果命中</option>
+              <option value="效果抵抗">效果抵抗</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>專屬武器</legend>
+          <label class="checkbox-label">
+            <input type="checkbox" id="char-weapon-available">
+            擁有專屬武器
+          </label>
+          <div id="char-weapon-upload-row" class="upload-row hidden">
+            <div id="char-weapon-preview" class="upload-preview"></div>
+            <input type="file" id="char-weapon-file" accept="image/*">
+            <span id="char-weapon-path" class="path-hint"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>推薦聖遺物</legend>
+          <div id="char-artifact-checks" class="check-list">
+            <p class="empty">尚未建立任何神器，請先到「神器管理」新增。</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>推薦套裝</legend>
+          <div id="char-set-checks" class="check-list">
+            <p class="empty">尚未建立任何套裝，請先到「套裝管理」新增。</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>養成攻略</legend>
+          <div id="char-guides-list" class="editable-list"></div>
+          <div class="chip-input-row">
+            <input type="text" id="char-guides-input" placeholder="輸入攻略文字或連結，按 Enter 新增">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>備註</legend>
+          <textarea id="char-note" rows="3"></textarea>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="button" id="btn-delete-character" class="btn-danger hidden">刪除角色</button>
+          <button type="button" id="btn-cancel-character" class="btn-secondary">取消</button>
+          <button type="submit" class="btn-primary">儲存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 神器編輯表單 -->
+  <div id="artifact-form-overlay" class="form-overlay hidden">
+    <div class="form-panel form-panel-small">
+      <button class="form-close" data-close="artifact-form-overlay" aria-label="關閉">&times;</button>
+      <h2 id="artifact-form-title">新增神器</h2>
+      <form id="artifact-form">
+        <input type="hidden" id="artifact-original-id">
+        <label>id（英文代稱，例：dangerous-whisper）
+          <input type="text" id="artifact-id" required pattern="[a-z0-9\-]+" title="小寫英文、數字、連字號">
+        </label>
+        <label>名稱
+          <input type="text" id="artifact-name" required>
+        </label>
+        <label>適用職業（留空代表全職業通用）
+          <input type="text" id="artifact-class" list="class-options">
+        </label>
+        <label>星級
+          <input type="number" id="artifact-rarity" min="1" max="6">
+        </label>
+        <fieldset>
+          <legend>圖示</legend>
+          <div class="upload-row">
+            <div id="artifact-icon-preview" class="upload-preview"></div>
+            <input type="file" id="artifact-icon-file" accept="image/*">
+            <span id="artifact-icon-path" class="path-hint"></span>
+          </div>
+        </fieldset>
+        <label>效果敘述
+          <textarea id="artifact-effect" rows="3"></textarea>
+        </label>
+        <label>備註
+          <textarea id="artifact-note" rows="2"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="button" id="btn-delete-artifact" class="btn-danger hidden">刪除神器</button>
+          <button type="button" class="btn-secondary" data-close="artifact-form-overlay">取消</button>
+          <button type="submit" class="btn-primary">儲存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 套裝編輯表單 -->
+  <div id="set-form-overlay" class="form-overlay hidden">
+    <div class="form-panel form-panel-small">
+      <button class="form-close" data-close="set-form-overlay" aria-label="關閉">&times;</button>
+      <h2 id="set-form-title">新增套裝</h2>
+      <form id="set-form">
+        <input type="hidden" id="set-original-id">
+        <label>id（英文代稱，例：counter）
+          <input type="text" id="set-id" required pattern="[a-z0-9\-]+" title="小寫英文、數字、連字號">
+        </label>
+        <label>名稱
+          <input type="text" id="set-name" required>
+        </label>
+        <fieldset>
+          <legend>圖示</legend>
+          <div class="upload-row">
+            <div id="set-icon-preview" class="upload-preview"></div>
+            <input type="file" id="set-icon-file" accept="image/*">
+            <span id="set-icon-path" class="path-hint"></span>
+          </div>
+        </fieldset>
+        <label>2 件套效果
+          <textarea id="set-effect2" rows="2"></textarea>
+        </label>
+        <label>4 件套效果
+          <textarea id="set-effect4" rows="2"></textarea>
+        </label>
+        <label>備註
+          <textarea id="set-note" rows="2"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="button" id="btn-delete-set" class="btn-danger hidden">刪除套裝</button>
+          <button type="button" class="btn-secondary" data-close="set-form-overlay">取消</button>
+          <button type="submit" class="btn-primary">儲存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="fs.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
