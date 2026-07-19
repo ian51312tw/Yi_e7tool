@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第七史詩 圖鑑＋隊伍紀錄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>第七史詩 角色圖鑑</h1>
+  </header>
+
+  <main>
+    <section class="filters">
+      <label>
+        屬性
+        <select id="filter-element">
+          <option value="">全部</option>
+        </select>
+      </label>
+
+      <label>
+        職業
+        <select id="filter-class">
+          <option value="">全部</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="card-list" class="card-grid">
+      <p id="status-message">讀取資料中...</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
