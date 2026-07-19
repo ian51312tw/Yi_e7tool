@@ -1,4 +1,5 @@
 let allCharacters = [];
+let artifactsById = new Map();
 
 const cardList = document.getElementById("card-list");
 const elementFilter = document.getElementById("filter-element");
@@ -8,8 +9,13 @@ const modalContent = document.getElementById("modal-content");
 const modalClose = document.getElementById("modal-close");
 
 async function loadCharacters() {
-  const response = await fetch("data/characters.json");
-  allCharacters = await response.json();
+  const [charactersRes, artifactsRes] = await Promise.all([
+    fetch("data/characters.json"),
+    fetch("data/artifacts.json"),
+  ]);
+  allCharacters = await charactersRes.json();
+  const artifacts = await artifactsRes.json();
+  artifactsById = new Map(artifacts.map((a) => [a.id, a]));
 
   populateFilterOptions();
   renderCards(allCharacters);
@@ -148,12 +154,35 @@ function renderExclusiveWeapon(weapon) {
   return `<p>是否擁有專武：${weapon.available ? "是" : "否"}</p>`;
 }
 
-function renderEquipment(equipment) {
-  const sets = equipment?.sets;
-  if (!sets || sets.length === 0) {
-    return "<p class=\"empty\">尚無資料</p>";
+function renderArtifactRefs(ids) {
+  const container = document.createElement("div");
+  container.className = "ref-list";
+
+  if (!ids || ids.length === 0) {
+    container.innerHTML = "<p class=\"empty\">尚無資料</p>";
+    return container;
   }
-  return `<ul>${sets.map((s) => `<li>${s.id}（${s.pieces} 件）</li>`).join("")}</ul>`;
+
+  for (const id of ids) {
+    const artifact = artifactsById.get(id);
+    const row = document.createElement("div");
+    row.className = "ref-item";
+
+    if (artifact) {
+      row.appendChild(createIconElement(artifact, "icon-inline"));
+      const label = document.createElement("span");
+      label.textContent = artifact.name;
+      row.appendChild(label);
+    } else {
+      const label = document.createElement("span");
+      label.textContent = `${id}（尚未建立神器圖鑑資料）`;
+      row.appendChild(label);
+    }
+
+    container.appendChild(row);
+  }
+
+  return container;
 }
 
 function openModal(character) {
@@ -192,15 +221,11 @@ function openModal(character) {
     </section>
     <section>
       <h3>推薦聖遺物</h3>
-      ${formatList(character.recommendedArtifacts)}
+      <div id="artifact-refs-slot"></div>
     </section>
     <section>
       <h3>推薦套裝</h3>
       ${formatList(character.recommendedSets)}
-    </section>
-    <section>
-      <h3>目前裝備</h3>
-      ${renderEquipment(character.currentEquipment)}
     </section>
     <section>
       <h3>養成攻略</h3>
@@ -211,6 +236,7 @@ function openModal(character) {
       <p>${character.note && character.note.length > 0 ? character.note : "無"}</p>
     </section>
   `;
+  sections.querySelector("#artifact-refs-slot").appendChild(renderArtifactRefs(character.recommendedArtifacts));
   modalContent.appendChild(sections);
 
   modalOverlay.classList.remove("hidden");

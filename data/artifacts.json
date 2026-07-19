@@ -1,0 +1,12 @@
+[
+  {
+    "id": "dangerous-whisper",
+    "name": "危險呢喃",
+    "icon": "icons/artifacts/dangerous-whisper.png",
+    "applicableClass": null,
+    "rarity": null,
+    "tags": [],
+    "effect": "",
+    "note": ""
+  }
+]

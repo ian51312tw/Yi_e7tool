@@ -6,18 +6,12 @@
     "class": "盜賊",
     "rarity": 5,
     "tags": [],
-    "icon": "icons/xuehua.png",
+    "icon": "icons/characters/xuehua.png",
     "skills": [],
     "imprint": { "type": "自身刻印", "affectedSlots": null, "statType": "生命力" },
     "exclusiveWeapon": { "available": true },
-    "recommendedArtifacts": ["危險呢喃"],
+    "recommendedArtifacts": ["dangerous-whisper"],
     "recommendedSets": [],
-    "currentEquipment": {
-      "sets": [
-        { "id": "counter", "pieces": 4 },
-        { "id": "health", "pieces": 2 }
-      ]
-    },
     "buildGuides": [],
     "note": ""
   }

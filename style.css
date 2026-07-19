@@ -118,6 +118,30 @@ main {
   font-weight: bold;
 }
 
+.icon-inline {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.icon-inline.icon-fallback {
+  font-size: 0.9rem;
+}
+
+.ref-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ref-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: #ddd;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
