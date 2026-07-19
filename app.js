@@ -139,19 +139,76 @@ function formatList(items) {
   return `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
 }
 
+function renderImprintDiamond(affectedSlots) {
+  const slots = affectedSlots || [];
+  const box = (label, posClass) =>
+    `<span class="slot-box ${posClass}${slots.includes(label) ? " active" : ""}">${label}</span>`;
+  return `
+    <div class="imprint-diamond">
+      ${box("上", "slot-pos-up")}
+      ${box("前", "slot-pos-front")}
+      ${box("後", "slot-pos-back")}
+      ${box("下", "slot-pos-down")}
+    </div>
+  `;
+}
+
 function renderImprint(imprint) {
   if (!imprint) return "<p class=\"empty\">尚無資料</p>";
-  const slots = imprint.affectedSlots ?? "全部";
+
+  let slotsBlock;
+  if (imprint.type === "自身刻印") {
+    slotsBlock = "<p>影響部位：僅自身</p>";
+  } else if (Array.isArray(imprint.affectedSlots) && imprint.affectedSlots.length > 0) {
+    slotsBlock = `<p>影響部位：</p>${renderImprintDiamond(imprint.affectedSlots)}`;
+  } else {
+    slotsBlock = "<p>影響部位：－</p>";
+  }
+
   return `
-    <p>類型：${imprint.type ?? "－"}</p>
-    <p>影響部位：${slots}</p>
-    <p>影響數值：${imprint.statType ?? "－"}</p>
+    <p>類型：${imprint.type || "－"}</p>
+    ${slotsBlock}
+    <p>影響數值：${imprint.statType || "－"}</p>
   `;
 }
 
 function renderExclusiveWeapon(weapon) {
   if (!weapon) return "<p class=\"empty\">尚無資料</p>";
   return `<p>是否擁有專武：${weapon.available ? "是" : "否"}</p>`;
+}
+
+function renderSkills(skills) {
+  const container = document.createElement("div");
+  container.className = "skill-list";
+
+  if (!skills || skills.length === 0) {
+    container.innerHTML = "<p class=\"empty\">尚無資料</p>";
+    return container;
+  }
+
+  for (const skill of skills) {
+    const row = document.createElement("div");
+    row.className = "skill-entry";
+    row.appendChild(createIconElement(skill, "icon-inline"));
+
+    const text = document.createElement("div");
+    text.className = "skill-entry-text";
+    const name = document.createElement("div");
+    name.className = "skill-entry-name";
+    name.textContent = skill.name || "（未命名技能）";
+    text.appendChild(name);
+    if (skill.description) {
+      const desc = document.createElement("div");
+      desc.className = "skill-entry-desc";
+      desc.textContent = skill.description;
+      text.appendChild(desc);
+    }
+    row.appendChild(text);
+
+    container.appendChild(row);
+  }
+
+  return container;
 }
 
 function renderArtifactRefs(ids) {
@@ -209,7 +266,7 @@ function openModal(character) {
   sections.innerHTML = `
     <section>
       <h3>技能</h3>
-      ${formatList(character.skills?.map((s) => s.name ?? JSON.stringify(s)))}
+      <div id="skills-slot"></div>
     </section>
     <section>
       <h3>刻印</h3>
@@ -236,6 +293,7 @@ function openModal(character) {
       <p>${character.note && character.note.length > 0 ? character.note : "無"}</p>
     </section>
   `;
+  sections.querySelector("#skills-slot").appendChild(renderSkills(character.skills));
   sections.querySelector("#artifact-refs-slot").appendChild(renderArtifactRefs(character.recommendedArtifacts));
   modalContent.appendChild(sections);
 

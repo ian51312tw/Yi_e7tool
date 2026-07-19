@@ -142,6 +142,66 @@ main {
   color: #ddd;
 }
 
+.skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skill-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.skill-entry-text {
+  flex: 1;
+}
+
+.skill-entry-name {
+  font-size: 0.9rem;
+  color: #eee;
+  font-weight: bold;
+}
+
+.skill-entry-desc {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 0.2rem;
+  line-height: 1.5;
+}
+
+.imprint-diamond {
+  display: grid;
+  grid-template-columns: repeat(3, 34px);
+  grid-template-rows: repeat(3, 34px);
+  gap: 4px;
+  margin: 0.3rem 0 0.8rem;
+}
+
+.imprint-diamond .slot-pos-up { grid-column: 2; grid-row: 1; }
+.imprint-diamond .slot-pos-back { grid-column: 1; grid-row: 2; }
+.imprint-diamond .slot-pos-front { grid-column: 3; grid-row: 2; }
+.imprint-diamond .slot-pos-down { grid-column: 2; grid-row: 3; }
+
+.imprint-diamond .slot-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #444;
+  background: #24252e;
+  color: #666;
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+
+.imprint-diamond .slot-box.active {
+  background: #f2c14e;
+  color: #1b1c22;
+  font-weight: bold;
+  border-color: #f2c14e;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;

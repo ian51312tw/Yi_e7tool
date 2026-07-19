@@ -5,12 +5,32 @@
     "element": "火焰",
     "class": "盜賊",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "你好你好"
+    ],
     "icon": "icons/characters/xuehua.png",
-    "skills": [],
-    "imprint": { "type": "自身刻印", "affectedSlots": null, "statType": "生命力" },
-    "exclusiveWeapon": { "available": true },
-    "recommendedArtifacts": ["dangerous-whisper"],
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "S1",
+        "icon": "icons/skills/xuehua/1.png",
+        "description": "測試測試"
+      }
+    ],
+    "imprint": {
+      "type": "開放型刻印",
+      "affectedSlots": [
+        "上",
+        "後"
+      ],
+      "statType": "生命力"
+    },
+    "exclusiveWeapon": {
+      "available": false
+    },
+    "recommendedArtifacts": [
+      "dangerous-whisper"
+    ],
     "recommendedSets": [],
     "buildGuides": [],
     "note": ""
