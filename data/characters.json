@@ -20,39 +20,5 @@
     },
     "buildGuides": [],
     "note": ""
-  },
-  {
-    "id": "sample-water-mage",
-    "name": "測試角色A（水／法師）",
-    "element": "水",
-    "class": "法師",
-    "rarity": 5,
-    "tags": [],
-    "icon": "",
-    "skills": [],
-    "imprint": { "type": "自身刻印", "affectedSlots": null, "statType": "智力" },
-    "exclusiveWeapon": { "available": false },
-    "recommendedArtifacts": [],
-    "recommendedSets": [],
-    "currentEquipment": { "sets": [] },
-    "buildGuides": [],
-    "note": "這是測試用的範例資料，用來確認篩選功能能正常運作，之後可以替換或刪除。"
-  },
-  {
-    "id": "sample-earth-warrior",
-    "name": "測試角色B（大地／戰士）",
-    "element": "大地",
-    "class": "戰士",
-    "rarity": 4,
-    "tags": [],
-    "icon": "",
-    "skills": [],
-    "imprint": { "type": "自身刻印", "affectedSlots": null, "statType": "防禦力" },
-    "exclusiveWeapon": { "available": false },
-    "recommendedArtifacts": [],
-    "recommendedSets": [],
-    "currentEquipment": { "sets": [] },
-    "buildGuides": [],
-    "note": "這是測試用的範例資料，用來確認篩選功能能正常運作，之後可以替換或刪除。"
   }
 ]
