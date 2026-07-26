@@ -102,7 +102,7 @@
         <fieldset>
           <legend>角色頭像</legend>
           <div class="upload-row">
-            <div id="char-icon-preview" class="upload-preview"></div>
+            <div id="char-icon-preview" class="upload-preview is-round"></div>
             <input type="file" id="char-icon-file" accept="image/*">
             <span id="char-icon-path" class="path-hint"></span>
           </div>
@@ -143,33 +143,50 @@
         </fieldset>
 
         <fieldset>
-          <legend>刻印</legend>
-          <div class="imprint-type-toggle">
-            <button type="button" class="imprint-type-btn" data-imprint-type="開放型刻印">開放型刻印</button>
-            <button type="button" class="imprint-type-btn" data-imprint-type="自身刻印">自身刻印</button>
-          </div>
-          <div id="char-imprint-slots-row" class="imprint-slots-row hidden">
-            <span class="imprint-slots-label">影響位置</span>
-            <div class="imprint-diamond">
-              <button type="button" class="slot-box slot-pos-up" data-slot="上">上</button>
-              <button type="button" class="slot-box slot-pos-front" data-slot="前">前</button>
-              <button type="button" class="slot-box slot-pos-back" data-slot="後">後</button>
-              <button type="button" class="slot-box slot-pos-down" data-slot="下">下</button>
+          <legend>刻印（自身／開放型皆為獨立資料，兩者都可填寫）</legend>
+          <div class="field-row">
+            <div class="imprint-column">
+              <h4>自身刻印</h4>
+              <label>影響數值
+                <select id="char-imprint-self-stat">
+                  <option value="">請選擇</option>
+                  <option value="攻擊力">攻擊力</option>
+                  <option value="防禦力">防禦力</option>
+                  <option value="生命力">生命力</option>
+                  <option value="速度">速度</option>
+                  <option value="暴擊率">暴擊率</option>
+                  <option value="暴擊傷害">暴擊傷害</option>
+                  <option value="效果命中">效果命中</option>
+                  <option value="效果抵抗">效果抵抗</option>
+                </select>
+              </label>
+            </div>
+            <div class="imprint-column">
+              <h4>開放型刻印</h4>
+              <label>影響數值
+                <select id="char-imprint-open-stat">
+                  <option value="">請選擇</option>
+                  <option value="攻擊力">攻擊力</option>
+                  <option value="防禦力">防禦力</option>
+                  <option value="生命力">生命力</option>
+                  <option value="速度">速度</option>
+                  <option value="暴擊率">暴擊率</option>
+                  <option value="暴擊傷害">暴擊傷害</option>
+                  <option value="效果命中">效果命中</option>
+                  <option value="效果抵抗">效果抵抗</option>
+                </select>
+              </label>
+              <div class="imprint-slots-row">
+                <span class="imprint-slots-label">影響位置</span>
+                <div class="imprint-diamond">
+                  <button type="button" class="slot-box slot-pos-up" data-slot="上">上</button>
+                  <button type="button" class="slot-box slot-pos-front" data-slot="前">前</button>
+                  <button type="button" class="slot-box slot-pos-back" data-slot="後">後</button>
+                  <button type="button" class="slot-box slot-pos-down" data-slot="下">下</button>
+                </div>
+              </div>
             </div>
           </div>
-          <label>影響數值
-            <select id="char-imprint-stat">
-              <option value="">請選擇</option>
-              <option value="攻擊力">攻擊力</option>
-              <option value="防禦力">防禦力</option>
-              <option value="生命力">生命力</option>
-              <option value="速度">速度</option>
-              <option value="暴擊率">暴擊率</option>
-              <option value="暴擊傷害">暴擊傷害</option>
-              <option value="效果命中">效果命中</option>
-              <option value="效果抵抗">效果抵抗</option>
-            </select>
-          </label>
         </fieldset>
 
         <fieldset>
@@ -183,10 +200,15 @@
             <input type="file" id="char-weapon-file" accept="image/*">
             <span id="char-weapon-path" class="path-hint"></span>
           </div>
+          <div id="char-weapon-desc-row" class="hidden">
+            <label>強化敘述
+              <textarea id="char-weapon-description" rows="2" placeholder="專屬武器的強化效果說明"></textarea>
+            </label>
+          </div>
         </fieldset>
 
         <fieldset>
-          <legend>推薦聖遺物</legend>
+          <legend>推薦神器</legend>
           <div id="char-artifact-checks" class="check-list">
             <p class="empty">尚未建立任何神器，請先到「神器管理」新增。</p>
           </div>

@@ -1,1 +1,26 @@
-[]
+[
+  { "id": "opener", "name": "開戰套裝", "icon": "icons/sets/opener.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "torrent", "name": "激流套裝", "icon": "icons/sets/torrent.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "att", "name": "攻擊套裝", "icon": "icons/sets/att.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "penetrate", "name": "貫穿套裝", "icon": "icons/sets/penetrate.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "immune", "name": "免疫套裝", "icon": "icons/sets/immune.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "acc", "name": "命中套裝", "icon": "icons/sets/acc.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "counter", "name": "反擊套裝", "icon": "icons/sets/counter.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "def", "name": "防禦套裝", "icon": "icons/sets/def.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "revenge", "name": "復仇套裝", "icon": "icons/sets/revenge.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "rage", "name": "憤怒套裝", "icon": "icons/sets/rage.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "scar", "name": "傷口套裝", "icon": "icons/sets/scar.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "max_hp", "name": "生命力套裝", "icon": "icons/sets/max_hp.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "speed", "name": "速度套裝", "icon": "icons/sets/speed.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "shield", "name": "守護套裝", "icon": "icons/sets/shield.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "weak", "name": "弱化套裝", "icon": "icons/sets/weak.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "revenant", "name": "逆襲套裝", "icon": "icons/sets/revenant.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "res", "name": "抵抗套裝", "icon": "icons/sets/res.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "might", "name": "全力套裝", "icon": "icons/sets/might.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "chase", "name": "追擊套裝", "icon": "icons/sets/chase.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "cri_dmg", "name": "破滅套裝", "icon": "icons/sets/cri_dmg.png", "effect2": "", "effect4": "暴擊傷害+60%", "tags": [], "note": "玩家間也常俗稱「爆傷套」" },
+  { "id": "cri", "name": "暴擊套裝", "icon": "icons/sets/cri.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "coop", "name": "夾攻套裝", "icon": "icons/sets/coop.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "riposte", "name": "回擊套裝", "icon": "icons/sets/riposte.png", "effect2": "", "effect4": "", "tags": [], "note": "" },
+  { "id": "vampire", "name": "吸血套裝", "icon": "icons/sets/vampire.png", "effect2": "", "effect4": "", "tags": [], "note": "" }
+]

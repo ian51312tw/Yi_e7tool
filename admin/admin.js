@@ -12,8 +12,7 @@ let pendingSetIcon = null;
 
 let currentTags = [];
 let currentGuides = [];
-let currentImprintType = "自身刻印";
-let currentImprintSlots = new Set();
+let currentImprintOpenSlots = new Set();
 const IMPRINT_SLOT_ORDER = ["上", "下", "前", "後"];
 
 const $ = (sel) => document.querySelector(sel);
@@ -35,19 +34,21 @@ function closeOverlay(id) {
 }
 
 // ---------- 圖示預覽小工具 ----------
-function makeThumb(iconPath, label) {
+function makeThumb(iconPath, label, isRound) {
   const el = document.createElement("div");
-  el.className = "row-icon";
+  el.className = isRound ? "row-icon is-round" : "row-icon";
   if (iconPath) {
     const img = document.createElement("img");
     img.src = "../" + iconPath;
     img.alt = label;
     img.addEventListener("error", () => {
       el.innerHTML = "";
+      el.classList.add("icon-fallback");
       el.textContent = (label || "?").charAt(0);
     });
     el.appendChild(img);
   } else {
+    el.classList.add("icon-fallback");
     el.textContent = (label || "?").charAt(0);
   }
   return el;
@@ -55,11 +56,13 @@ function makeThumb(iconPath, label) {
 
 function setPreviewFromPath(previewEl, path, fallbackChar) {
   previewEl.innerHTML = "";
+  previewEl.classList.remove("icon-fallback");
   if (!path) return;
   const img = document.createElement("img");
   img.src = "../" + path;
   img.addEventListener("error", () => {
     previewEl.innerHTML = "";
+    previewEl.classList.add("icon-fallback");
     previewEl.textContent = fallbackChar || "?";
   });
   previewEl.appendChild(img);
@@ -119,31 +122,18 @@ function refreshGuidesList() {
   });
 }
 
-// ---------- 刻印類型 / 位置選取 ----------
-function setImprintType(type) {
-  currentImprintType = type;
-  $$(".imprint-type-btn").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.imprintType === type);
-  });
-  const isOpen = type === "開放型刻印";
-  $("#char-imprint-slots-row").classList.toggle("hidden", !isOpen);
-  if (!isOpen) {
-    currentImprintSlots.clear();
-  }
-  renderImprintSlots();
-}
-
+// ---------- 開放型刻印位置選取 ----------
 function renderImprintSlots() {
   $$(".slot-box").forEach((box) => {
-    box.classList.toggle("active", currentImprintSlots.has(box.dataset.slot));
+    box.classList.toggle("active", currentImprintOpenSlots.has(box.dataset.slot));
   });
 }
 
 function toggleImprintSlot(slot) {
-  if (currentImprintSlots.has(slot)) {
-    currentImprintSlots.delete(slot);
+  if (currentImprintOpenSlots.has(slot)) {
+    currentImprintOpenSlots.delete(slot);
   } else {
-    currentImprintSlots.add(slot);
+    currentImprintOpenSlots.add(slot);
   }
   renderImprintSlots();
 }
@@ -269,7 +259,7 @@ function renderCharacterList() {
   for (const c of filtered) {
     const row = document.createElement("div");
     row.className = "admin-row";
-    row.appendChild(makeThumb(c.icon, c.name));
+    row.appendChild(makeThumb(c.icon, c.name, true));
 
     const main = document.createElement("div");
     main.className = "row-main";
@@ -367,16 +357,19 @@ function openCharacterForm(character) {
   const skills = character?.skills || [];
   $$(".skill-block").forEach((block, i) => resetSkillBlock(i, skills[i]));
 
-  currentImprintSlots = new Set(character?.imprint?.affectedSlots || []);
-  setImprintType(character?.imprint?.type || "自身刻印");
-  $("#char-imprint-stat").value = character?.imprint?.statType || "";
+  $("#char-imprint-self-stat").value = character?.imprint?.self?.statType || "";
+  $("#char-imprint-open-stat").value = character?.imprint?.open?.statType || "";
+  currentImprintOpenSlots = new Set(character?.imprint?.open?.affectedSlots || []);
+  renderImprintSlots();
 
   const weaponAvailable = character?.exclusiveWeapon?.available || false;
   $("#char-weapon-available").checked = weaponAvailable;
   $("#char-weapon-upload-row").classList.toggle("hidden", !weaponAvailable);
+  $("#char-weapon-desc-row").classList.toggle("hidden", !weaponAvailable);
   $("#char-weapon-file").value = "";
   setPreviewFromPath($("#char-weapon-preview"), character?.exclusiveWeapon?.icon, "武");
   $("#char-weapon-path").textContent = character?.exclusiveWeapon?.icon || "";
+  $("#char-weapon-description").value = character?.exclusiveWeapon?.description || "";
 
   renderArtifactChecks(character?.recommendedArtifacts || []);
   renderSetChecks(character?.recommendedSets || []);
@@ -434,6 +427,7 @@ async function handleCharacterSubmit(e) {
       await writeBinaryFile(projectRoot, weaponIcon, pendingWeaponIcon);
     }
     if (!weaponAvailable) weaponIcon = "";
+    const weaponDescription = weaponAvailable ? $("#char-weapon-description").value.trim() : "";
 
     const recommendedArtifacts = $$("#char-artifact-checks input:checked").map((cb) => cb.value);
     const recommendedSets = $$("#char-set-checks input:checked").map((cb) => cb.value);
@@ -448,11 +442,13 @@ async function handleCharacterSubmit(e) {
       icon: iconPath,
       skills,
       imprint: {
-        type: currentImprintType,
-        affectedSlots: currentImprintType === "開放型刻印" ? IMPRINT_SLOT_ORDER.filter((s) => currentImprintSlots.has(s)) : null,
-        statType: $("#char-imprint-stat").value,
+        self: { statType: $("#char-imprint-self-stat").value },
+        open: {
+          statType: $("#char-imprint-open-stat").value,
+          affectedSlots: IMPRINT_SLOT_ORDER.filter((s) => currentImprintOpenSlots.has(s)),
+        },
       },
-      exclusiveWeapon: { available: weaponAvailable, ...(weaponIcon ? { icon: weaponIcon } : {}) },
+      exclusiveWeapon: { available: weaponAvailable, description: weaponDescription, ...(weaponIcon ? { icon: weaponIcon } : {}) },
       recommendedArtifacts,
       recommendedSets,
       buildGuides: [...currentGuides],
@@ -771,6 +767,7 @@ function initImageInputs() {
 
   $("#char-weapon-available").addEventListener("change", (e) => {
     $("#char-weapon-upload-row").classList.toggle("hidden", !e.target.checked);
+    $("#char-weapon-desc-row").classList.toggle("hidden", !e.target.checked);
   });
 
   $("#artifact-icon-file").addEventListener("change", (e) => {
@@ -823,9 +820,6 @@ function initFormClosers() {
 }
 
 function initImprintButtons() {
-  $$(".imprint-type-btn").forEach((btn) => {
-    btn.addEventListener("click", () => setImprintType(btn.dataset.imprintType));
-  });
   $$(".slot-box").forEach((box) => {
     box.addEventListener("click", () => toggleImprintSlot(box.dataset.slot));
   });

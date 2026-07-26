@@ -1,5 +1,6 @@
 let allCharacters = [];
 let artifactsById = new Map();
+let setsById = new Map();
 
 const cardList = document.getElementById("card-list");
 const elementFilter = document.getElementById("filter-element");
@@ -9,13 +10,16 @@ const modalContent = document.getElementById("modal-content");
 const modalClose = document.getElementById("modal-close");
 
 async function loadCharacters() {
-  const [charactersRes, artifactsRes] = await Promise.all([
+  const [charactersRes, artifactsRes, setsRes] = await Promise.all([
     fetch("data/characters.json"),
     fetch("data/artifacts.json"),
+    fetch("data/sets.json"),
   ]);
   allCharacters = await charactersRes.json();
   const artifacts = await artifactsRes.json();
   artifactsById = new Map(artifacts.map((a) => [a.id, a]));
+  const sets = await setsRes.json();
+  setsById = new Map(sets.map((s) => [s.id, s]));
 
   populateFilterOptions();
   renderCards(allCharacters);
@@ -156,25 +160,29 @@ function renderImprintDiamond(affectedSlots) {
 function renderImprint(imprint) {
   if (!imprint) return "<p class=\"empty\">尚無資料</p>";
 
-  let slotsBlock;
-  if (imprint.type === "自身刻印") {
-    slotsBlock = "<p>影響部位：僅自身</p>";
-  } else if (Array.isArray(imprint.affectedSlots) && imprint.affectedSlots.length > 0) {
-    slotsBlock = `<p>影響部位：</p>${renderImprintDiamond(imprint.affectedSlots)}`;
-  } else {
-    slotsBlock = "<p>影響部位：－</p>";
-  }
+  const self = imprint.self || {};
+  const open = imprint.open || {};
+  const hasOpenSlots = Array.isArray(open.affectedSlots) && open.affectedSlots.length > 0;
 
   return `
-    <p>類型：${imprint.type || "－"}</p>
-    ${slotsBlock}
-    <p>影響數值：${imprint.statType || "－"}</p>
+    <div class="imprint-columns">
+      <div class="imprint-col">
+        <h4>自身刻印</h4>
+        <p>影響數值：${self.statType || "－"}</p>
+      </div>
+      <div class="imprint-col">
+        <h4>開放型刻印</h4>
+        <p>影響數值：${open.statType || "－"}</p>
+        ${hasOpenSlots ? renderImprintDiamond(open.affectedSlots) : "<p>影響部位：－</p>"}
+      </div>
+    </div>
   `;
 }
 
 function renderExclusiveWeapon(weapon) {
   if (!weapon) return "<p class=\"empty\">尚無資料</p>";
-  return `<p>是否擁有專武：${weapon.available ? "是" : "否"}</p>`;
+  const desc = weapon.available && weapon.description ? `<p>${weapon.description}</p>` : "";
+  return `<p>是否擁有專武：${weapon.available ? "是" : "否"}</p>${desc}`;
 }
 
 function renderSkills(skills) {
@@ -227,9 +235,17 @@ function renderArtifactRefs(ids) {
 
     if (artifact) {
       row.appendChild(createIconElement(artifact, "icon-inline"));
-      const label = document.createElement("span");
+      const text = document.createElement("div");
+      const label = document.createElement("div");
       label.textContent = artifact.name;
-      row.appendChild(label);
+      text.appendChild(label);
+      if (artifact.effect) {
+        const effect = document.createElement("div");
+        effect.className = "ref-item-effect";
+        effect.textContent = artifact.effect;
+        text.appendChild(effect);
+      }
+      row.appendChild(text);
     } else {
       const label = document.createElement("span");
       label.textContent = `${id}（尚未建立神器圖鑑資料）`;
@@ -237,6 +253,35 @@ function renderArtifactRefs(ids) {
     }
 
     container.appendChild(row);
+  }
+
+  return container;
+}
+
+function renderSetRefs(ids) {
+  const container = document.createElement("div");
+  container.className = "set-grid";
+
+  if (!ids || ids.length === 0) {
+    container.innerHTML = "<p class=\"empty\">尚無資料</p>";
+    return container;
+  }
+
+  for (const id of ids) {
+    const set = setsById.get(id);
+    const cell = document.createElement("div");
+    cell.className = "set-cell";
+
+    if (set) {
+      cell.appendChild(createIconElement(set, "icon-inline"));
+      const label = document.createElement("span");
+      label.textContent = set.name;
+      cell.appendChild(label);
+    } else {
+      cell.textContent = `${id}（尚未建立套裝資料）`;
+    }
+
+    container.appendChild(cell);
   }
 
   return container;
@@ -277,12 +322,12 @@ function openModal(character) {
       ${renderExclusiveWeapon(character.exclusiveWeapon)}
     </section>
     <section>
-      <h3>推薦聖遺物</h3>
+      <h3>推薦神器</h3>
       <div id="artifact-refs-slot"></div>
     </section>
     <section>
       <h3>推薦套裝</h3>
-      ${formatList(character.recommendedSets)}
+      <div id="set-refs-slot"></div>
     </section>
     <section>
       <h3>養成攻略</h3>
@@ -295,6 +340,7 @@ function openModal(character) {
   `;
   sections.querySelector("#skills-slot").appendChild(renderSkills(character.skills));
   sections.querySelector("#artifact-refs-slot").appendChild(renderArtifactRefs(character.recommendedArtifacts));
+  sections.querySelector("#set-refs-slot").appendChild(renderSetRefs(character.recommendedSets));
   modalContent.appendChild(sections);
 
   modalOverlay.classList.remove("hidden");

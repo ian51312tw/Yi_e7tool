@@ -3,10 +3,10 @@
     "id": "dangerous-whisper",
     "name": "危險呢喃",
     "icon": "icons/artifacts/dangerous-whisper.png",
-    "applicableClass": null,
-    "rarity": null,
+    "applicableClass": "盜賊",
+    "rarity": 5,
     "tags": [],
-    "effect": "",
+    "effect": "迴避增加20%\n機率反擊兩次",
     "note": ""
   }
 ]
