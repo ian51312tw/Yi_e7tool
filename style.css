@@ -539,6 +539,22 @@ main {
   grid-column: 1 / -1;
 }
 
+.load-more-btn {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.6rem 1.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-accent-dark);
+  background: var(--color-accent);
+  color: var(--color-white);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.load-more-btn:hover {
+  background: var(--color-accent-dark);
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));

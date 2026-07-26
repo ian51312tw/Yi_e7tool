@@ -1,6 +1,8 @@
 const CARD_MAX_TAGS = 5;
+const CARDS_PER_PAGE = 20; // 大約 4 列（依常見容器寬度換算，欄數會隨螢幕寬度自動調整）
 
 let allCharacters = [];
+let visibleLimit = CARDS_PER_PAGE;
 let artifactsById = new Map();
 let setsById = new Map();
 
@@ -93,6 +95,7 @@ async function loadCharacters() {
   initSearchBox(document.getElementById("topnav-search-input"), document.getElementById("topnav-search-results"));
   initSearchBox(document.getElementById("hero-search-input"), document.getElementById("hero-search-results"));
   initSearchFilterButton();
+  initLoadMoreButton();
 }
 
 function rarityLabel(rarity) {
@@ -265,6 +268,9 @@ function renderCards(characters) {
 
 function applyFilters() {
   const cards = cardList.querySelectorAll(".card");
+  const hasActiveFilter = selectedRarities.size > 0 || selectedElements.size > 0 || selectedClasses.size > 0 || !!searchQuery;
+
+  let matchCount = 0;
   let visibleCount = 0;
 
   cards.forEach((card) => {
@@ -272,10 +278,21 @@ function applyFilters() {
     const matchElement = selectedElements.size === 0 || selectedElements.has(card.dataset.element);
     const matchClass = selectedClasses.size === 0 || selectedClasses.has(card.dataset.class);
     const matchSearch = fuzzyMatchAny(searchQuery, card.dataset.searchText);
-    const visible = matchRarity && matchElement && matchClass && matchSearch;
+    const matches = matchRarity && matchElement && matchClass && matchSearch;
+
+    // 沒有套用任何篩選/搜尋時，才受「載入更多」的顯示上限限制；
+    // 只要有篩選/搜尋在跑，一律顯示全部符合的結果，不受限。
+    const visible = matches && (hasActiveFilter || matchCount < visibleLimit);
+    if (matches) matchCount++;
+
     card.classList.toggle("hidden", !visible);
     if (visible) visibleCount++;
   });
+
+  const loadMoreBtn = document.getElementById("btn-load-more");
+  if (loadMoreBtn) {
+    loadMoreBtn.classList.toggle("hidden", hasActiveFilter || matchCount <= visibleLimit);
+  }
 
   let emptyMsg = cardList.querySelector(".empty-message");
   if (visibleCount === 0) {
@@ -288,6 +305,15 @@ function applyFilters() {
   } else if (emptyMsg) {
     emptyMsg.remove();
   }
+}
+
+function initLoadMoreButton() {
+  const btn = document.getElementById("btn-load-more");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    visibleLimit += CARDS_PER_PAGE;
+    applyFilters();
+  });
 }
 
 // ---- 搜尋自動完成 ----
