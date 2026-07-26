@@ -1,3 +1,5 @@
+const CARD_MAX_TAGS = 5;
+
 let allCharacters = [];
 let artifactsById = new Map();
 let setsById = new Map();
@@ -186,7 +188,7 @@ function createIconElement(character, sizeClass) {
   return wrapper;
 }
 
-function createTagsElement(tags) {
+function createTagsElement(tags, maxVisible) {
   const container = document.createElement("div");
   container.className = "tags";
 
@@ -194,11 +196,22 @@ function createTagsElement(tags) {
     return container;
   }
 
-  for (const tag of tags) {
+  const overflowing = maxVisible && tags.length > maxVisible;
+  const visibleTags = overflowing ? tags.slice(0, maxVisible - 1) : tags;
+
+  for (const tag of visibleTags) {
     const badge = document.createElement("span");
     badge.className = "tag";
     badge.textContent = tag;
     container.appendChild(badge);
+  }
+
+  if (overflowing) {
+    const more = document.createElement("span");
+    more.className = "tag tag-more";
+    more.textContent = "...";
+    more.title = `還有 ${tags.length - visibleTags.length} 個標籤`;
+    container.appendChild(more);
   }
 
   return container;
@@ -216,19 +229,25 @@ function renderCards(characters) {
     card.dataset.class = c.class;
     card.dataset.searchText = [c.name, ...(c.tags || [])].join(" ").toLowerCase();
 
-    card.appendChild(createIconElement(c, "icon-card"));
+    const cardMain = document.createElement("div");
+    cardMain.className = "card-main";
+    cardMain.appendChild(createIconElement(c, "icon-card"));
 
-    const body = document.createElement("div");
-    body.innerHTML = `
-      <h2>${c.name}</h2>
-      <div class="meta">
-        <span class="meta-detail">屬性：${c.element}</span><br class="meta-detail">
-        <span class="meta-detail">職業：${c.class}</span><br class="meta-detail">
-        <span class="rarity">${"★".repeat(c.rarity)}</span>
-      </div>
+    const h2 = document.createElement("h2");
+    h2.textContent = c.name;
+    cardMain.appendChild(h2);
+
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.innerHTML = `
+      <span class="meta-detail">屬性：${c.element}</span><br class="meta-detail">
+      <span class="meta-detail">職業：${c.class}</span><br class="meta-detail">
+      <span class="rarity">${"★".repeat(c.rarity)}</span>
     `;
-    body.appendChild(createTagsElement(c.tags));
-    card.appendChild(body);
+    cardMain.appendChild(meta);
+
+    card.appendChild(cardMain);
+    card.appendChild(createTagsElement(c.tags, CARD_MAX_TAGS));
 
     card.addEventListener("click", () => openModal(c));
     card.addEventListener("keydown", (e) => {
@@ -693,10 +712,57 @@ async function initGreetingTypewriter() {
   runGreetingTypewriter(el, timestampEl, phrases);
 }
 
+// ---- 更新日誌燈箱 ----
+function renderChangelogModal(versions) {
+  if (!versions.length) {
+    return '<p class="empty">目前沒有更新紀錄</p>';
+  }
+  const ordered = [...versions].sort((a, b) => b.date.localeCompare(a.date));
+  return `
+    <h2>更新日誌</h2>
+    <div class="changelog-list">
+      ${ordered.map((version) => `
+        <div class="changelog-version">
+          <div class="changelog-version-header">
+            <span class="changelog-version-tag">${version.version}</span>
+            <span class="changelog-version-date">${version.date}</span>
+          </div>
+          ${(version.entries || []).map((group) => `
+            <div class="changelog-group">
+              <div class="changelog-type">${group.type}</div>
+              <ul class="changelog-items">
+                ${(group.items || []).map((item) => `<li>${item}</li>`).join("")}
+              </ul>
+            </div>
+          `).join("")}
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+async function openChangelogModal() {
+  modalContent.innerHTML = "<p>讀取中...</p>";
+  modalOverlay.classList.remove("hidden");
+  try {
+    const versions = await (await fetch("data/changelog.json")).json();
+    modalContent.innerHTML = renderChangelogModal(Array.isArray(versions) ? versions : []);
+  } catch (err) {
+    modalContent.innerHTML = '<p class="empty">讀取更新日誌失敗</p>';
+    console.error(err);
+  }
+}
+
+function initChangelogButton() {
+  const btn = document.getElementById("btn-open-changelog");
+  if (btn) btn.addEventListener("click", openChangelogModal);
+}
+
 initThemeToggle();
 initTopnavSearchToggle();
 loadHomeNews();
 initGreetingTypewriter();
+initChangelogButton();
 
 loadCharacters().catch((err) => {
   cardList.innerHTML = `<p>讀取資料失敗：${err.message}</p>`;

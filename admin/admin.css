@@ -4,6 +4,25 @@
   margin: 0 auto;
 }
 
+.admin-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 0;
+}
+
+.admin-header-link {
+  font-size: 0.85rem;
+  color: var(--color-accent-dark);
+  text-decoration: none;
+}
+
+.admin-header-link:hover {
+  text-decoration: underline;
+}
+
 .hidden {
   display: none !important;
 }
