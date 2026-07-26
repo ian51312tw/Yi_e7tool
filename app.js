@@ -84,7 +84,8 @@ async function loadCharacters() {
     fetch("data/artifacts.json"),
     fetch("data/sets.json"),
   ]);
-  allCharacters = await charactersRes.json();
+  // 新增角色會被 append 到 characters.json 陣列尾端，反轉後最新加入的角色會顯示在圖鑑區最前面
+  allCharacters = (await charactersRes.json()).reverse();
   const artifacts = await artifactsRes.json();
   artifactsById = new Map(artifacts.map((a) => [a.id, a]));
   const sets = await setsRes.json();
@@ -778,32 +779,97 @@ async function initGreetingTypewriter() {
 }
 
 // ---- 更新日誌燈箱 ----
+function summarizeChangelogVersion(version) {
+  return (version.entries || [])
+    .map((group) => `${group.type} ${(group.items || []).length}項`)
+    .join("、");
+}
+
 function renderChangelogModal(versions) {
+  modalContent.innerHTML = "";
+
+  const title = document.createElement("h2");
+  title.textContent = "更新日誌";
+  modalContent.appendChild(title);
+
   if (!versions.length) {
-    return '<p class="empty">目前沒有更新紀錄</p>';
+    const empty = document.createElement("p");
+    empty.className = "empty";
+    empty.textContent = "目前沒有更新紀錄";
+    modalContent.appendChild(empty);
+    return;
   }
+
   const ordered = [...versions].sort((a, b) => b.date.localeCompare(a.date));
-  return `
-    <h2>更新日誌</h2>
-    <div class="changelog-list">
-      ${ordered.map((version) => `
-        <div class="changelog-version">
-          <div class="changelog-version-header">
-            <span class="changelog-version-tag">${version.version}</span>
-            <span class="changelog-version-date">${version.date}</span>
-          </div>
-          ${(version.entries || []).map((group) => `
-            <div class="changelog-group">
-              <div class="changelog-type">${group.type}</div>
-              <ul class="changelog-items">
-                ${(group.items || []).map((item) => `<li>${item}</li>`).join("")}
-              </ul>
-            </div>
-          `).join("")}
-        </div>
-      `).join("")}
-    </div>
-  `;
+  const list = document.createElement("div");
+  list.className = "changelog-list";
+
+  for (const version of ordered) {
+    const block = document.createElement("div");
+    block.className = "changelog-version";
+
+    const header = document.createElement("button");
+    header.type = "button";
+    header.className = "changelog-version-header";
+    header.setAttribute("aria-expanded", "false");
+
+    const tag = document.createElement("span");
+    tag.className = "changelog-version-tag";
+    tag.textContent = version.version;
+
+    const date = document.createElement("span");
+    date.className = "changelog-version-date";
+    date.textContent = version.date;
+
+    const summary = document.createElement("span");
+    summary.className = "changelog-version-summary";
+    summary.textContent = summarizeChangelogVersion(version);
+
+    const caret = document.createElement("span");
+    caret.className = "changelog-version-caret";
+    caret.textContent = "›";
+
+    header.appendChild(tag);
+    header.appendChild(date);
+    header.appendChild(summary);
+    header.appendChild(caret);
+
+    const body = document.createElement("div");
+    body.className = "changelog-version-body hidden";
+
+    for (const group of version.entries || []) {
+      const groupEl = document.createElement("div");
+      groupEl.className = "changelog-group";
+
+      const typeEl = document.createElement("div");
+      typeEl.className = "changelog-type";
+      typeEl.textContent = group.type;
+      groupEl.appendChild(typeEl);
+
+      const itemList = document.createElement("ul");
+      itemList.className = "changelog-items";
+      for (const item of group.items || []) {
+        const li = document.createElement("li");
+        li.textContent = item;
+        itemList.appendChild(li);
+      }
+      groupEl.appendChild(itemList);
+      body.appendChild(groupEl);
+    }
+
+    header.addEventListener("click", () => {
+      const expanded = header.getAttribute("aria-expanded") === "true";
+      header.setAttribute("aria-expanded", String(!expanded));
+      body.classList.toggle("hidden", expanded);
+      block.classList.toggle("expanded", !expanded);
+    });
+
+    block.appendChild(header);
+    block.appendChild(body);
+    list.appendChild(block);
+  }
+
+  modalContent.appendChild(list);
 }
 
 async function openChangelogModal() {
@@ -811,7 +877,7 @@ async function openChangelogModal() {
   modalOverlay.classList.remove("hidden");
   try {
     const versions = await (await fetch("data/changelog.json")).json();
-    modalContent.innerHTML = renderChangelogModal(Array.isArray(versions) ? versions : []);
+    renderChangelogModal(Array.isArray(versions) ? versions : []);
   } catch (err) {
     modalContent.innerHTML = '<p class="empty">讀取更新日誌失敗</p>';
     console.error(err);

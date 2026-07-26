@@ -20,6 +20,13 @@ function initThemeToggle() {
   });
 }
 
+// 綱要：把每個類型跟項目數彙整成一行，例如「新增角色 30項、功能 4項」
+function summarizeVersion(version) {
+  return (version.entries || [])
+    .map((group) => `${group.type} ${(group.items || []).length}項`)
+    .join("、");
+}
+
 function renderChangelog(versions) {
   const container = document.getElementById("changelog-list");
   container.innerHTML = "";
@@ -35,10 +42,34 @@ function renderChangelog(versions) {
     const block = document.createElement("div");
     block.className = "changelog-version";
 
-    const header = document.createElement("div");
+    const header = document.createElement("button");
+    header.type = "button";
     header.className = "changelog-version-header";
-    header.innerHTML = `<span class="changelog-version-tag">${version.version}</span><span class="changelog-version-date">${version.date}</span>`;
-    block.appendChild(header);
+    header.setAttribute("aria-expanded", "false");
+
+    const tag = document.createElement("span");
+    tag.className = "changelog-version-tag";
+    tag.textContent = version.version;
+
+    const date = document.createElement("span");
+    date.className = "changelog-version-date";
+    date.textContent = version.date;
+
+    const summary = document.createElement("span");
+    summary.className = "changelog-version-summary";
+    summary.textContent = summarizeVersion(version);
+
+    const caret = document.createElement("span");
+    caret.className = "changelog-version-caret";
+    caret.textContent = "›";
+
+    header.appendChild(tag);
+    header.appendChild(date);
+    header.appendChild(summary);
+    header.appendChild(caret);
+
+    const body = document.createElement("div");
+    body.className = "changelog-version-body hidden";
 
     for (const group of version.entries || []) {
       const groupEl = document.createElement("div");
@@ -57,9 +88,18 @@ function renderChangelog(versions) {
         list.appendChild(li);
       }
       groupEl.appendChild(list);
-      block.appendChild(groupEl);
+      body.appendChild(groupEl);
     }
 
+    header.addEventListener("click", () => {
+      const expanded = header.getAttribute("aria-expanded") === "true";
+      header.setAttribute("aria-expanded", String(!expanded));
+      body.classList.toggle("hidden", expanded);
+      block.classList.toggle("expanded", !expanded);
+    });
+
+    block.appendChild(header);
+    block.appendChild(body);
     container.appendChild(block);
   }
 }
