@@ -13,9 +13,7 @@ const THEME_STORAGE_KEY = "e7-theme";
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   const toggle = document.getElementById("theme-toggle");
-  const thumb = toggle?.querySelector(".theme-toggle-thumb");
   if (toggle) toggle.setAttribute("aria-pressed", String(theme === "dark"));
-  if (thumb) thumb.textContent = theme === "dark" ? "🌙" : "☀️";
 }
 
 function initThemeToggle() {
@@ -532,7 +530,50 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
+// ---- 首頁更新訊息小工具（顯示最新 5 則） ----
+async function loadHomeNews() {
+  const listEl = document.getElementById("news-list");
+  if (!listEl) return;
+
+  try {
+    const news = await (await fetch("data/news.json")).json();
+    const top5 = [...news].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+
+    listEl.innerHTML = "";
+    if (top5.length === 0) {
+      listEl.innerHTML = '<li class="news-empty">目前沒有更新訊息</li>';
+      return;
+    }
+
+    for (const item of top5) {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.className = "news-item-link";
+      a.href = item.url || "#";
+      a.target = "_blank";
+      a.rel = "noopener";
+
+      const date = document.createElement("span");
+      date.className = "news-item-date";
+      date.textContent = item.date;
+
+      const title = document.createElement("span");
+      title.className = "news-item-title";
+      title.textContent = item.title;
+
+      a.appendChild(date);
+      a.appendChild(title);
+      li.appendChild(a);
+      listEl.appendChild(li);
+    }
+  } catch (err) {
+    listEl.innerHTML = '<li class="news-empty">讀取更新訊息失敗</li>';
+    console.error(err);
+  }
+}
+
 initThemeToggle();
+loadHomeNews();
 
 loadCharacters().catch((err) => {
   cardList.innerHTML = `<p>讀取資料失敗：${err.message}</p>`;
