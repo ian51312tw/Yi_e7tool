@@ -60,9 +60,10 @@
       </section>
 
       <section id="tab-greetings" class="tab-panel">
-        <p class="hint">這裡新增的每一句話，會依序在前台招呼區以打字機效果輪播顯示。移除即代表不再輪播。</p>
-        <div class="chip-input-row">
-          <input type="text" id="greeting-input" placeholder="輸入招呼語文字，按 Enter 新增">
+        <p class="hint">這裡新增的每一句話，會依序在前台招呼區以打字機效果輪播顯示。單句最多 40 字。點擊清單中的句子可以直接修改內容，移除即代表不再輪播。</p>
+        <div class="greeting-input-row">
+          <input type="text" id="greeting-input" maxlength="40" placeholder="輸入招呼語文字，按 Enter 或點擊新增">
+          <button type="button" id="btn-add-greeting" class="btn-primary">新增</button>
         </div>
         <div id="greeting-list" class="editable-list"></div>
       </section>

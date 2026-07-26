@@ -124,17 +124,69 @@ function refreshGuidesList() {
 }
 
 // ---------- 招呼語管理 ----------
+const GREETING_MAX_LEN = 40;
+let editingGreetingIndex = null;
+
 function renderGreetingList() {
-  renderEditableList($("#greeting-list"), greetings, async (idx) => {
-    greetings.splice(idx, 1);
-    await writeJSONFile(projectRoot, "data/greetings.json", greetings);
-    renderGreetingList();
+  const container = $("#greeting-list");
+  container.innerHTML = "";
+  greetings.forEach((text, idx) => {
+    const row = document.createElement("div");
+    row.className = "editable-row" + (idx === editingGreetingIndex ? " active" : "");
+
+    const span = document.createElement("span");
+    span.className = "greeting-text";
+    span.textContent = text;
+    span.title = "點擊以編輯";
+    span.addEventListener("click", () => startEditGreeting(idx));
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "×";
+    btn.addEventListener("click", async (e) => {
+      e.stopPropagation();
+      greetings.splice(idx, 1);
+      if (editingGreetingIndex === idx) {
+        cancelEditGreeting();
+      } else if (editingGreetingIndex !== null && idx < editingGreetingIndex) {
+        editingGreetingIndex--;
+      }
+      await writeJSONFile(projectRoot, "data/greetings.json", greetings);
+      renderGreetingList();
+    });
+
+    row.appendChild(span);
+    row.appendChild(btn);
+    container.appendChild(row);
   });
 }
 
-async function addGreeting(text) {
-  greetings.push(text);
+function startEditGreeting(idx) {
+  editingGreetingIndex = idx;
+  const input = $("#greeting-input");
+  input.value = greetings[idx];
+  input.focus();
+  $("#btn-add-greeting").textContent = "更新";
+  renderGreetingList();
+}
+
+function cancelEditGreeting() {
+  editingGreetingIndex = null;
+  $("#greeting-input").value = "";
+  $("#btn-add-greeting").textContent = "新增";
+}
+
+async function submitGreetingInput() {
+  const input = $("#greeting-input");
+  const val = input.value.trim().slice(0, GREETING_MAX_LEN);
+  if (!val) return;
+  if (editingGreetingIndex !== null) {
+    greetings[editingGreetingIndex] = val;
+  } else {
+    greetings.push(val);
+  }
   await writeJSONFile(projectRoot, "data/greetings.json", greetings);
+  cancelEditGreeting();
   renderGreetingList();
 }
 
@@ -831,16 +883,13 @@ function initChipInputs() {
     }
   });
 
-  $("#greeting-input").addEventListener("keydown", async (e) => {
+  $("#greeting-input").addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
-      const val = e.target.value.trim();
-      if (val) {
-        await addGreeting(val);
-        e.target.value = "";
-      }
+      submitGreetingInput();
     }
   });
+  $("#btn-add-greeting").addEventListener("click", submitGreetingInput);
 }
 
 function initFormClosers() {

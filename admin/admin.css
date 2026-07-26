@@ -43,6 +43,25 @@
   margin: 0 0 0.75rem;
 }
 
+.greeting-input-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.greeting-input-row input {
+  flex: 1;
+}
+
+.editable-list .editable-row span.greeting-text {
+  cursor: pointer;
+}
+
+.editable-list .editable-row.active {
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+}
+
 /* ---- 按鈕 ---- */
 button {
   font-family: inherit;
