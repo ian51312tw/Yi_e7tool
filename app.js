@@ -216,7 +216,7 @@ function applyFilters() {
     const matchRarity = selectedRarities.size === 0 || [...selectedRarities].some((v) => String(v) === card.dataset.rarity);
     const matchElement = selectedElements.size === 0 || selectedElements.has(card.dataset.element);
     const matchClass = selectedClasses.size === 0 || selectedClasses.has(card.dataset.class);
-    const matchSearch = !searchQuery || card.dataset.searchText.includes(searchQuery);
+    const matchSearch = fuzzyMatchAny(searchQuery, card.dataset.searchText);
     const visible = matchRarity && matchElement && matchClass && matchSearch;
     card.classList.toggle("hidden", !visible);
     if (visible) visibleCount++;
@@ -237,9 +237,31 @@ function applyFilters() {
 
 // ---- 搜尋自動完成 ----
 
+// 模糊比對：判斷 needle 的每個字是否依序（可不連續）出現在 haystack 中，
+// 讓「速度陣」也能比對到簡稱「速陣」，反之亦然。
+function isSubsequence(needle, haystack) {
+  let i = 0;
+  for (const ch of haystack) {
+    if (i < needle.length && ch === needle[i]) i++;
+  }
+  return i === needle.length;
+}
+
+function fuzzyMatch(query, target) {
+  if (!query) return true;
+  if (target.includes(query)) return true;
+  return isSubsequence(query, target) || isSubsequence(target, query);
+}
+
+function fuzzyMatchAny(query, searchText) {
+  if (!query) return true;
+  if (searchText.includes(query)) return true;
+  return searchText.split(" ").some((token) => token && fuzzyMatch(query, token));
+}
+
 function characterMatchesQuery(c, query) {
-  if (c.name.toLowerCase().includes(query)) return true;
-  return (c.tags || []).some((t) => t.toLowerCase().includes(query));
+  if (fuzzyMatch(query, c.name.toLowerCase())) return true;
+  return (c.tags || []).some((t) => fuzzyMatch(query, t.toLowerCase()));
 }
 
 function initSearchBox(inputEl, resultsEl) {
@@ -288,9 +310,20 @@ function initSearchFilterButton() {
   const resultsEl = document.getElementById("hero-search-results");
   if (!input || !btn) return;
 
+  const label = document.getElementById("search-result-label");
+
   const runSearch = () => {
-    searchQuery = input.value.trim().toLowerCase();
+    const raw = input.value.trim();
+    searchQuery = raw.toLowerCase();
     resultsEl.classList.add("hidden");
+    if (label) {
+      if (searchQuery) {
+        label.textContent = `查詢「${raw}」相關結果`;
+        label.classList.remove("hidden");
+      } else {
+        label.classList.add("hidden");
+      }
+    }
     applyFilters();
     cardList.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -586,17 +619,20 @@ function randomBetween([min, max]) {
   return min + Math.random() * (max - min);
 }
 
-async function runGreetingTypewriter(el, phrases) {
+async function runGreetingTypewriter(el, timestampEl, phrases) {
   let i = 0;
   for (;;) {
     const phrase = phrases[i % phrases.length];
-    for (let len = 1; len <= phrase.length; len++) {
-      el.textContent = phrase.slice(0, len);
+    if (timestampEl) {
+      timestampEl.textContent = phrase.updatedAt ? `${phrase.updatedAt} 更新` : "";
+    }
+    for (let len = 1; len <= phrase.text.length; len++) {
+      el.textContent = phrase.text.slice(0, len);
       await wait(randomBetween(GREETING_TYPE_MS));
     }
     await wait(GREETING_HOLD_MS);
-    for (let len = phrase.length - 1; len >= 0; len--) {
-      el.textContent = phrase.slice(0, len);
+    for (let len = phrase.text.length - 1; len >= 0; len--) {
+      el.textContent = phrase.text.slice(0, len);
       await wait(randomBetween(GREETING_DELETE_MS));
     }
     await wait(GREETING_PAUSE_MS);
@@ -607,17 +643,18 @@ async function runGreetingTypewriter(el, phrases) {
 async function initGreetingTypewriter() {
   const el = document.getElementById("greeting-text");
   if (!el) return;
+  const timestampEl = document.getElementById("greeting-timestamp");
   let phrases = [];
   try {
     phrases = await (await fetch("data/greetings.json")).json();
   } catch (err) {
     phrases = [];
   }
-  phrases = (Array.isArray(phrases) ? phrases : []).filter((p) => typeof p === "string" && p.trim());
+  phrases = (Array.isArray(phrases) ? phrases : []).filter((p) => p && typeof p.text === "string" && p.text.trim());
   if (phrases.length === 0) {
-    phrases = ["今天要找什麼呢？"];
+    phrases = [{ text: "今天要找什麼呢？", updatedAt: "" }];
   }
-  runGreetingTypewriter(el, phrases);
+  runGreetingTypewriter(el, timestampEl, phrases);
 }
 
 initThemeToggle();

@@ -57,6 +57,12 @@
   cursor: pointer;
 }
 
+.editable-list .editable-row span.greeting-date {
+  flex: none;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
 .editable-list .editable-row.active {
   border-color: var(--color-accent);
   background: var(--color-surface);

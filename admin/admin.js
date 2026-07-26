@@ -127,18 +127,30 @@ function refreshGuidesList() {
 const GREETING_MAX_LEN = 40;
 let editingGreetingIndex = null;
 
+function todayStr() {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
 function renderGreetingList() {
   const container = $("#greeting-list");
   container.innerHTML = "";
-  greetings.forEach((text, idx) => {
+  greetings.forEach((item, idx) => {
     const row = document.createElement("div");
     row.className = "editable-row" + (idx === editingGreetingIndex ? " active" : "");
 
     const span = document.createElement("span");
     span.className = "greeting-text";
-    span.textContent = text;
+    span.textContent = item.text;
     span.title = "點擊以編輯";
     span.addEventListener("click", () => startEditGreeting(idx));
+
+    const date = document.createElement("span");
+    date.className = "greeting-date";
+    date.textContent = item.updatedAt || "";
 
     const btn = document.createElement("button");
     btn.type = "button";
@@ -156,6 +168,7 @@ function renderGreetingList() {
     });
 
     row.appendChild(span);
+    row.appendChild(date);
     row.appendChild(btn);
     container.appendChild(row);
   });
@@ -164,7 +177,7 @@ function renderGreetingList() {
 function startEditGreeting(idx) {
   editingGreetingIndex = idx;
   const input = $("#greeting-input");
-  input.value = greetings[idx];
+  input.value = greetings[idx].text;
   input.focus();
   $("#btn-add-greeting").textContent = "更新";
   renderGreetingList();
@@ -180,10 +193,11 @@ async function submitGreetingInput() {
   const input = $("#greeting-input");
   const val = input.value.trim().slice(0, GREETING_MAX_LEN);
   if (!val) return;
+  const entry = { text: val, updatedAt: todayStr() };
   if (editingGreetingIndex !== null) {
-    greetings[editingGreetingIndex] = val;
+    greetings[editingGreetingIndex] = entry;
   } else {
-    greetings.push(val);
+    greetings.push(entry);
   }
   await writeJSONFile(projectRoot, "data/greetings.json", greetings);
   cancelEditGreeting();
