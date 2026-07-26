@@ -328,10 +328,29 @@ function isSubsequence(needle, haystack) {
   return i === needle.length;
 }
 
+// 最長共同「連續」子字串長度。用來抓「百貫」「貫通」這種意思相關但字面差異較大的簡稱，
+// 同時要求「連續」才不會被「常用」這種到處都有的共同字尾誤觸發（例如 PVP常用 vs GVG常用）。
+function longestCommonSubstringLength(a, b) {
+  let best = 0;
+  for (let i = 0; i < a.length; i++) {
+    for (let j = 0; j < b.length; j++) {
+      let len = 0;
+      while (i + len < a.length && j + len < b.length && a[i + len] === b[j + len]) {
+        len++;
+      }
+      if (len > best) best = len;
+    }
+  }
+  return best;
+}
+
 function fuzzyMatch(query, target) {
   if (!query) return true;
   if (target.includes(query)) return true;
-  return isSubsequence(query, target) || isSubsequence(target, query);
+  if (isSubsequence(query, target) || isSubsequence(target, query)) return true;
+  const shorter = query.length <= target.length ? query : target;
+  const lcs = longestCommonSubstringLength(query, target);
+  return shorter.length > 0 && lcs / shorter.length >= 0.5;
 }
 
 function fuzzyMatchAny(query, searchText) {
@@ -343,6 +362,13 @@ function fuzzyMatchAny(query, searchText) {
 function characterMatchesQuery(c, query) {
   if (fuzzyMatch(query, c.name.toLowerCase())) return true;
   return (c.tags || []).some((t) => fuzzyMatch(query, t.toLowerCase()));
+}
+
+// 找出命中的原因：如果是靠名字比對到的就不用額外顯示；
+// 如果是靠某個 tag 比對到的，回傳那個 tag 讓下拉選單可以顯示出來。
+function findMatchedTag(c, query) {
+  if (fuzzyMatch(query, c.name.toLowerCase())) return null;
+  return (c.tags || []).find((t) => fuzzyMatch(query, t.toLowerCase())) || null;
 }
 
 function initSearchBox(inputEl, resultsEl) {
@@ -357,7 +383,7 @@ function initSearchBox(inputEl, resultsEl) {
       return;
     }
 
-    const matches = allCharacters.filter((c) => characterMatchesQuery(c, query)).slice(0, 8);
+    const matches = allCharacters.filter((c) => characterMatchesQuery(c, query)).slice(0, 20);
     if (matches.length === 0) {
       resultsEl.classList.add("hidden");
       return;
@@ -366,7 +392,20 @@ function initSearchBox(inputEl, resultsEl) {
     for (const c of matches) {
       const item = document.createElement("div");
       item.className = "search-result-item";
-      item.textContent = c.name;
+
+      const nameEl = document.createElement("div");
+      nameEl.className = "search-result-name";
+      nameEl.textContent = c.name;
+      item.appendChild(nameEl);
+
+      const matchedTag = findMatchedTag(c, query);
+      if (matchedTag) {
+        const tagEl = document.createElement("div");
+        tagEl.className = "search-result-tag";
+        tagEl.textContent = matchedTag;
+        item.appendChild(tagEl);
+      }
+
       item.addEventListener("click", () => {
         openModal(c);
         resultsEl.classList.add("hidden");

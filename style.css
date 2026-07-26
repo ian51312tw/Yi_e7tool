@@ -176,6 +176,7 @@ body {
   display: none;
 }
 
+/* 結果最多顯示 5 列的高度，超過的話用橫向捲動看更多欄，而不是繼續往下拉長 */
 .search-dropdown {
   position: absolute;
   top: calc(100% + 4px);
@@ -185,9 +186,14 @@ body {
   border: 1px solid var(--color-border);
   border-radius: 8px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
-  max-height: 260px;
-  overflow-y: auto;
   z-index: 60;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(5, 1fr);
+  grid-auto-columns: minmax(180px, 1fr);
+  max-height: 15rem;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
 .search-dropdown.hidden {
@@ -195,14 +201,30 @@ body {
 }
 
 .search-result-item {
-  padding: 0.5rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 3rem;
+  box-sizing: border-box;
+  padding: 0 0.9rem;
   font-size: 0.88rem;
   cursor: pointer;
   border-bottom: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
 }
 
-.search-result-item:last-child {
-  border-bottom: none;
+.search-result-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.search-result-tag {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .search-result-item:hover {
