@@ -2,9 +2,14 @@ let allCharacters = [];
 let artifactsById = new Map();
 let setsById = new Map();
 
+let selectedRarity = "";
+let selectedElement = "";
+let selectedClass = "";
+
 const cardList = document.getElementById("card-list");
-const elementFilter = document.getElementById("filter-element");
-const classFilter = document.getElementById("filter-class");
+const rarityFilterRow = document.getElementById("filter-rarity");
+const elementFilterRow = document.getElementById("filter-element");
+const classFilterRow = document.getElementById("filter-class");
 const modalOverlay = document.getElementById("modal-overlay");
 const modalContent = document.getElementById("modal-content");
 const modalClose = document.getElementById("modal-close");
@@ -21,27 +26,56 @@ async function loadCharacters() {
   const sets = await setsRes.json();
   setsById = new Map(sets.map((s) => [s.id, s]));
 
-  populateFilterOptions();
+  renderFilterChips();
   renderCards(allCharacters);
+  initSearchBox(document.getElementById("topnav-search-input"), document.getElementById("topnav-search-results"));
+  initSearchBox(document.getElementById("hero-search-input"), document.getElementById("hero-search-results"));
 }
 
-function populateFilterOptions() {
+function rarityLabel(rarity) {
+  return rarity > 0 ? `${rarity}星` : "未確認";
+}
+
+function renderFilterChipRow(container, values, selectedValue, formatLabel, onSelect) {
+  container.innerHTML = "";
+
+  const allBtn = document.createElement("button");
+  allBtn.type = "button";
+  allBtn.className = "filter-chip" + (selectedValue === "" ? " active" : "");
+  allBtn.textContent = "全部";
+  allBtn.addEventListener("click", () => onSelect(""));
+  container.appendChild(allBtn);
+
+  for (const value of values) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-chip" + (String(value) === String(selectedValue) ? " active" : "");
+    btn.textContent = formatLabel(value);
+    btn.addEventListener("click", () => onSelect(value));
+    container.appendChild(btn);
+  }
+}
+
+function renderFilterChips() {
+  const rarities = [...new Set(allCharacters.map((c) => c.rarity))].sort((a, b) => b - a);
   const elements = [...new Set(allCharacters.map((c) => c.element))].sort();
   const classes = [...new Set(allCharacters.map((c) => c.class))].sort();
 
-  for (const el of elements) {
-    const option = document.createElement("option");
-    option.value = el;
-    option.textContent = el;
-    elementFilter.appendChild(option);
-  }
-
-  for (const cls of classes) {
-    const option = document.createElement("option");
-    option.value = cls;
-    option.textContent = cls;
-    classFilter.appendChild(option);
-  }
+  renderFilterChipRow(rarityFilterRow, rarities, selectedRarity, rarityLabel, (value) => {
+    selectedRarity = value;
+    renderFilterChips();
+    applyFilters();
+  });
+  renderFilterChipRow(elementFilterRow, elements, selectedElement, (v) => v, (value) => {
+    selectedElement = value;
+    renderFilterChips();
+    applyFilters();
+  });
+  renderFilterChipRow(classFilterRow, classes, selectedClass, (v) => v, (value) => {
+    selectedClass = value;
+    renderFilterChips();
+    applyFilters();
+  });
 }
 
 function createIconElement(character, sizeClass) {
@@ -51,6 +85,7 @@ function createIconElement(character, sizeClass) {
   const img = document.createElement("img");
   img.src = character.icon;
   img.alt = character.name;
+  img.loading = "lazy";
   img.addEventListener("error", () => {
     wrapper.innerHTML = "";
     wrapper.classList.add("icon-fallback");
@@ -82,15 +117,13 @@ function createTagsElement(tags) {
 function renderCards(characters) {
   cardList.innerHTML = "";
 
-  if (characters.length === 0) {
-    cardList.innerHTML = "<p>沒有符合條件的角色</p>";
-    return;
-  }
-
   for (const c of characters) {
     const card = document.createElement("div");
     card.className = "card";
     card.tabIndex = 0;
+    card.dataset.rarity = c.rarity;
+    card.dataset.element = c.element;
+    card.dataset.class = c.class;
 
     card.appendChild(createIconElement(c, "icon-card"));
 
@@ -116,23 +149,76 @@ function renderCards(characters) {
 
     cardList.appendChild(card);
   }
+
+  applyFilters();
 }
 
 function applyFilters() {
-  const selectedElement = elementFilter.value;
-  const selectedClass = classFilter.value;
+  const cards = cardList.querySelectorAll(".card");
+  let visibleCount = 0;
 
-  const filtered = allCharacters.filter((c) => {
-    const matchElement = !selectedElement || c.element === selectedElement;
-    const matchClass = !selectedClass || c.class === selectedClass;
-    return matchElement && matchClass;
+  cards.forEach((card) => {
+    const matchRarity = !selectedRarity || card.dataset.rarity === String(selectedRarity);
+    const matchElement = !selectedElement || card.dataset.element === selectedElement;
+    const matchClass = !selectedClass || card.dataset.class === selectedClass;
+    const visible = matchRarity && matchElement && matchClass;
+    card.classList.toggle("hidden", !visible);
+    if (visible) visibleCount++;
   });
 
-  renderCards(filtered);
+  let emptyMsg = cardList.querySelector(".empty-message");
+  if (visibleCount === 0) {
+    if (!emptyMsg) {
+      emptyMsg = document.createElement("p");
+      emptyMsg.className = "empty-message";
+      emptyMsg.textContent = "沒有符合條件的角色";
+      cardList.appendChild(emptyMsg);
+    }
+  } else if (emptyMsg) {
+    emptyMsg.remove();
+  }
 }
 
-elementFilter.addEventListener("change", applyFilters);
-classFilter.addEventListener("change", applyFilters);
+// ---- 搜尋自動完成 ----
+
+function initSearchBox(inputEl, resultsEl) {
+  if (!inputEl || !resultsEl) return;
+
+  inputEl.addEventListener("input", () => {
+    const query = inputEl.value.trim().toLowerCase();
+    resultsEl.innerHTML = "";
+
+    if (!query) {
+      resultsEl.classList.add("hidden");
+      return;
+    }
+
+    const matches = allCharacters.filter((c) => c.name.toLowerCase().includes(query)).slice(0, 8);
+    if (matches.length === 0) {
+      resultsEl.classList.add("hidden");
+      return;
+    }
+
+    for (const c of matches) {
+      const item = document.createElement("div");
+      item.className = "search-result-item";
+      item.textContent = c.name;
+      item.addEventListener("click", () => {
+        openModal(c);
+        resultsEl.classList.add("hidden");
+        inputEl.value = "";
+      });
+      resultsEl.appendChild(item);
+    }
+    resultsEl.classList.remove("hidden");
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!inputEl.contains(e.target) && !resultsEl.contains(e.target)) {
+      resultsEl.classList.add("hidden");
+    }
+  });
+}
 
 // ---- 燈箱彈出視窗（Modal）----
 

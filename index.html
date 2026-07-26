@@ -7,25 +7,46 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>第七史詩 角色圖鑑</h1>
-  </header>
+  <nav class="topnav">
+    <div class="topnav-inner">
+      <span class="topnav-brand">第七史詩 工具網</span>
+      <div class="search-box" id="topnav-search-box">
+        <input type="text" id="topnav-search-input" placeholder="搜尋角色名稱">
+        <div id="topnav-search-results" class="search-dropdown hidden"></div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-search-row">
+      <div class="search-box search-box-large" id="hero-search-box">
+        <input type="text" id="hero-search-input" placeholder="搜尋角色名稱／tag（復活、專注...）">
+        <button type="button" id="hero-search-btn">開始搜尋</button>
+        <div id="hero-search-results" class="search-dropdown hidden"></div>
+      </div>
+    </div>
+
+    <div class="hero-columns">
+      <div class="hero-news">
+        <h3>更新訊息（轉自 STOVE）</h3>
+        <ul id="news-list">
+          <li class="news-empty">更新訊息功能建置中</li>
+        </ul>
+      </div>
+      <div class="hero-greeting">
+        <h1>歡迎來到第七史詩工具網</h1>
+        <p id="greeting-text">今天要找什麼呢？</p>
+      </div>
+    </div>
+  </section>
 
   <main>
-    <section class="filters">
-      <label>
-        屬性
-        <select id="filter-element">
-          <option value="">全部</option>
-        </select>
-      </label>
+    <h2 class="section-title">圖鑑區</h2>
 
-      <label>
-        職業
-        <select id="filter-class">
-          <option value="">全部</option>
-        </select>
-      </label>
+    <section class="filters">
+      <div class="filter-row" id="filter-rarity"></div>
+      <div class="filter-row" id="filter-element"></div>
+      <div class="filter-row" id="filter-class"></div>
     </section>
 
     <section id="card-list" class="card-grid">
