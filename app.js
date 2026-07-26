@@ -30,6 +30,42 @@ function initThemeToggle() {
   });
 }
 
+// 窄螢幕下導覽列搜尋框縮成圖示，點擊才展開輸入框
+function initTopnavSearchToggle() {
+  const box = document.getElementById("topnav-search-box");
+  const icon = document.getElementById("topnav-search-icon");
+  const input = document.getElementById("topnav-search-input");
+  if (!box || !icon || !input) return;
+
+  const collapse = () => {
+    box.classList.remove("search-expanded");
+    icon.setAttribute("aria-expanded", "false");
+  };
+
+  icon.addEventListener("click", () => {
+    const expanded = box.classList.toggle("search-expanded");
+    icon.setAttribute("aria-expanded", String(expanded));
+    if (expanded) {
+      input.focus();
+    } else {
+      input.blur();
+    }
+  });
+
+  document.addEventListener("click", (e) => {
+    if (box.classList.contains("search-expanded") && !box.contains(e.target)) {
+      collapse();
+    }
+  });
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      collapse();
+      icon.focus();
+    }
+  });
+}
+
 const cardList = document.getElementById("card-list");
 const rarityFilterRow = document.getElementById("filter-rarity");
 const elementFilterRow = document.getElementById("filter-element");
@@ -186,8 +222,8 @@ function renderCards(characters) {
     body.innerHTML = `
       <h2>${c.name}</h2>
       <div class="meta">
-        屬性：${c.element}<br>
-        職業：${c.class}<br>
+        <span class="meta-detail">屬性：${c.element}</span><br class="meta-detail">
+        <span class="meta-detail">職業：${c.class}</span><br class="meta-detail">
         <span class="rarity">${"★".repeat(c.rarity)}</span>
       </div>
     `;
@@ -658,6 +694,7 @@ async function initGreetingTypewriter() {
 }
 
 initThemeToggle();
+initTopnavSearchToggle();
 loadHomeNews();
 initGreetingTypewriter();
 

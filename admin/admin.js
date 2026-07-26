@@ -4,6 +4,7 @@ let characters = [];
 let artifacts = [];
 let sets = [];
 let greetings = [];
+let changelog = [];
 
 let pendingCharIcon = null;
 let pendingSkillIcons = [null, null, null];
@@ -234,10 +235,43 @@ async function loadAllData() {
   await ensureDataFile("data/artifacts.json");
   await ensureDataFile("data/sets.json");
   await ensureDataFile("data/greetings.json");
+  await ensureDataFile("data/changelog.json");
   characters = await readJSONFile(projectRoot, "data/characters.json");
   artifacts = await readJSONFile(projectRoot, "data/artifacts.json");
   sets = await readJSONFile(projectRoot, "data/sets.json");
   greetings = await readJSONFile(projectRoot, "data/greetings.json");
+  changelog = await readJSONFile(projectRoot, "data/changelog.json");
+}
+
+// ---------- 更新日誌：當天自動彙整成一條 ----------
+function bumpMinorVersion(current) {
+  const m = current && /^v(\d+)\.(\d+)$/.exec(current);
+  if (!m) return "v1.0";
+  return `v${m[1]}.${Number(m[2]) + 1}`;
+}
+
+function getOrCreateTodayVersionEntry() {
+  const today = todayStr();
+  let entry = changelog.find((v) => v.date === today);
+  if (!entry) {
+    const lastVersion = changelog.length ? changelog[changelog.length - 1].version : null;
+    entry = { version: bumpMinorVersion(lastVersion), date: today, entries: [] };
+    changelog.push(entry);
+  }
+  return entry;
+}
+
+async function recordChangelog(type, itemName) {
+  const versionEntry = getOrCreateTodayVersionEntry();
+  let bucket = versionEntry.entries.find((e) => e.type === type);
+  if (!bucket) {
+    bucket = { type, items: [] };
+    versionEntry.entries.push(bucket);
+  }
+  if (!bucket.items.includes(itemName)) {
+    bucket.items.push(itemName);
+  }
+  await writeJSONFile(projectRoot, "data/changelog.json", changelog);
 }
 
 async function enterApp() {
@@ -547,6 +581,7 @@ async function handleCharacterSubmit(e) {
     }
 
     await writeJSONFile(projectRoot, "data/characters.json", characters);
+    await recordChangelog(previous ? "更新角色資料" : "新增角色", character.name);
 
     closeOverlay("character-form-overlay");
     renderCharacterFilterOptions();
@@ -567,6 +602,7 @@ async function handleDeleteCharacter() {
   characters = characters.filter((c) => c.id !== originalId);
   try {
     await writeJSONFile(projectRoot, "data/characters.json", characters);
+    await recordChangelog("移除角色", character.name);
     closeOverlay("character-form-overlay");
     renderCharacterFilterOptions();
     renderCharacterList();
