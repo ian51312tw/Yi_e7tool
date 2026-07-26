@@ -24,18 +24,9 @@ const PAGE_SIZE = 10;
 let orderedNews = [];
 let currentPage = 1;
 
-// 依年份分組（新年份在前），每個年份內部由早到晚排序，
-// 所以整份清單第一筆就是「今年最早的更新消息」。
+// 全體依時間新到舊排序；年份標題只是顯示用的分隔線，不影響排序本身。
 function buildOrderedList(news) {
-  const years = [...new Set(news.map((n) => n.date.slice(0, 4)))].sort((a, b) => b.localeCompare(a));
-  const ordered = [];
-  for (const year of years) {
-    const yearItems = news
-      .filter((n) => n.date.slice(0, 4) === year)
-      .sort((a, b) => a.date.localeCompare(b.date));
-    ordered.push(...yearItems);
-  }
-  return ordered;
+  return [...news].sort((a, b) => b.date.localeCompare(a.date));
 }
 
 function renderPage() {
