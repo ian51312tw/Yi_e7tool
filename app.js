@@ -572,8 +572,57 @@ async function loadHomeNews() {
   }
 }
 
+// ---- 招呼語打字機輪播 ----
+const GREETING_TYPE_MS = [45, 130];
+const GREETING_DELETE_MS = [25, 70];
+const GREETING_HOLD_MS = 1600;
+const GREETING_PAUSE_MS = 400;
+
+function wait(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function randomBetween([min, max]) {
+  return min + Math.random() * (max - min);
+}
+
+async function runGreetingTypewriter(el, phrases) {
+  let i = 0;
+  for (;;) {
+    const phrase = phrases[i % phrases.length];
+    for (let len = 1; len <= phrase.length; len++) {
+      el.textContent = phrase.slice(0, len);
+      await wait(randomBetween(GREETING_TYPE_MS));
+    }
+    await wait(GREETING_HOLD_MS);
+    for (let len = phrase.length - 1; len >= 0; len--) {
+      el.textContent = phrase.slice(0, len);
+      await wait(randomBetween(GREETING_DELETE_MS));
+    }
+    await wait(GREETING_PAUSE_MS);
+    i++;
+  }
+}
+
+async function initGreetingTypewriter() {
+  const el = document.getElementById("greeting-text");
+  if (!el) return;
+  let phrases = [];
+  try {
+    phrases = await (await fetch("data/greetings.json")).json();
+  } catch (err) {
+    phrases = [];
+  }
+  phrases = (Array.isArray(phrases) ? phrases : []).filter((p) => typeof p === "string" && p.trim());
+  if (phrases.length === 0) {
+    phrases = ["今天要找什麼呢？"];
+  }
+  runGreetingTypewriter(el, phrases);
+}
+
 initThemeToggle();
 loadHomeNews();
+initGreetingTypewriter();
 
 loadCharacters().catch((err) => {
   cardList.innerHTML = `<p>讀取資料失敗：${err.message}</p>`;

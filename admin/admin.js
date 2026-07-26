@@ -3,6 +3,7 @@ let projectRoot = null;
 let characters = [];
 let artifacts = [];
 let sets = [];
+let greetings = [];
 
 let pendingCharIcon = null;
 let pendingSkillIcons = [null, null, null];
@@ -122,6 +123,21 @@ function refreshGuidesList() {
   });
 }
 
+// ---------- 招呼語管理 ----------
+function renderGreetingList() {
+  renderEditableList($("#greeting-list"), greetings, async (idx) => {
+    greetings.splice(idx, 1);
+    await writeJSONFile(projectRoot, "data/greetings.json", greetings);
+    renderGreetingList();
+  });
+}
+
+async function addGreeting(text) {
+  greetings.push(text);
+  await writeJSONFile(projectRoot, "data/greetings.json", greetings);
+  renderGreetingList();
+}
+
 // ---------- 開放型刻印位置選取 ----------
 function renderImprintSlots() {
   $$(".slot-box").forEach((box) => {
@@ -151,9 +167,11 @@ async function loadAllData() {
   await ensureDataFile("data/characters.json");
   await ensureDataFile("data/artifacts.json");
   await ensureDataFile("data/sets.json");
+  await ensureDataFile("data/greetings.json");
   characters = await readJSONFile(projectRoot, "data/characters.json");
   artifacts = await readJSONFile(projectRoot, "data/artifacts.json");
   sets = await readJSONFile(projectRoot, "data/sets.json");
+  greetings = await readJSONFile(projectRoot, "data/greetings.json");
 }
 
 async function enterApp() {
@@ -164,6 +182,7 @@ async function enterApp() {
   renderCharacterList();
   renderArtifactList();
   renderSetList();
+  renderGreetingList();
 }
 
 async function handlePickFolder() {
@@ -807,6 +826,17 @@ function initChipInputs() {
       if (val) {
         currentGuides.push(val);
         refreshGuidesList();
+        e.target.value = "";
+      }
+    }
+  });
+
+  $("#greeting-input").addEventListener("keydown", async (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      const val = e.target.value.trim();
+      if (val) {
+        await addGreeting(val);
         e.target.value = "";
       }
     }

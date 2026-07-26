@@ -32,6 +32,7 @@
         <button class="tab-btn active" data-tab="characters">角色列表</button>
         <button class="tab-btn" data-tab="artifacts">神器管理</button>
         <button class="tab-btn" data-tab="sets">套裝管理</button>
+        <button class="tab-btn" data-tab="greetings">招呼語管理</button>
       </nav>
 
       <section id="tab-characters" class="tab-panel active">
@@ -56,6 +57,14 @@
           <button id="btn-add-set" class="btn-primary">＋ 新增套裝</button>
         </div>
         <div id="set-list" class="admin-list"></div>
+      </section>
+
+      <section id="tab-greetings" class="tab-panel">
+        <p class="hint">這裡新增的每一句話，會依序在前台招呼區以打字機效果輪播顯示。移除即代表不再輪播。</p>
+        <div class="chip-input-row">
+          <input type="text" id="greeting-input" placeholder="輸入招呼語文字，按 Enter 新增">
+        </div>
+        <div id="greeting-list" class="editable-list"></div>
       </section>
     </section>
   </main>

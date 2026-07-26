@@ -37,6 +37,12 @@
   margin-top: 0.75rem;
 }
 
+.hint {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0 0 0.75rem;
+}
+
 /* ---- 按鈕 ---- */
 button {
   font-family: inherit;

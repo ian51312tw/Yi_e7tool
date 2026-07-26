@@ -30,7 +30,7 @@
       }
     },
     "exclusiveWeapon": {
-      "available": true,
+      "available": false,
       "description": ""
     },
     "recommendedArtifacts": [
@@ -52,26 +52,26 @@
     "name": "拉斯",
     "element": "火焰",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 3,
     "tags": [],
     "icon": "icons/characters/ras.png",
     "skills": [
       {
         "id": "skill1",
         "name": "斬擊",
-        "icon": "",
+        "icon": "icons/skills/ras/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "指揮一擊",
-        "icon": "",
+        "icon": "icons/skills/ras/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "繼承者之劍",
-        "icon": "",
+        "icon": "icons/skills/ras/3.png",
         "description": ""
       }
     ],
@@ -91,33 +91,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "cecilia",
     "name": "賽西莉亞",
     "element": "火焰",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/cecilia.png",
     "skills": [
       {
         "id": "skill1",
         "name": "審判",
-        "icon": "",
+        "icon": "icons/skills/cecilia/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "鋼鐵烙印",
-        "icon": "",
+        "icon": "icons/skills/cecilia/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "破滅懲戒",
-        "icon": "",
+        "icon": "icons/skills/cecilia/3.png",
         "description": ""
       }
     ],
@@ -137,33 +137,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "rose",
     "name": "蘿季",
     "element": "寒氣",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/rose.png",
     "skills": [
       {
         "id": "skill1",
         "name": "連續砍擊",
-        "icon": "",
+        "icon": "icons/skills/rose/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "光盾",
-        "icon": "",
+        "icon": "icons/skills/rose/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "勝利女神",
-        "icon": "",
+        "icon": "icons/skills/rose/3.png",
         "description": ""
       }
     ],
@@ -183,33 +183,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "silk",
     "name": "席可",
     "element": "自然",
     "class": "射手",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/silk.png",
     "skills": [
       {
         "id": "skill1",
         "name": "單發射擊",
-        "icon": "",
+        "icon": "icons/skills/silk/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "集中力",
-        "icon": "",
+        "icon": "icons/skills/silk/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "暴風箭",
-        "icon": "",
+        "icon": "icons/skills/silk/3.png",
         "description": ""
       }
     ],
@@ -229,33 +229,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "kise",
     "name": "綺世",
     "element": "寒氣",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/kise.png",
     "skills": [
       {
         "id": "skill1",
         "name": "滿月鐮刀",
-        "icon": "",
+        "icon": "icons/skills/kise/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "黑暗疤痕",
-        "icon": "",
+        "icon": "icons/skills/kise/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "夜曲",
-        "icon": "",
+        "icon": "icons/skills/kise/3.png",
         "description": ""
       }
     ],
@@ -275,33 +275,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "vildred",
     "name": "維德瑞",
     "element": "自然",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/vildred.png",
     "skills": [
       {
         "id": "skill1",
         "name": "橫掃千軍",
-        "icon": "",
+        "icon": "icons/skills/vildred/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "御劍飛燕",
-        "icon": "",
+        "icon": "icons/skills/vildred/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "御劍昇天",
-        "icon": "",
+        "icon": "icons/skills/vildred/3.png",
         "description": ""
       }
     ],
@@ -321,33 +321,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "armin",
     "name": "亞敏",
     "element": "自然",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/armin.png",
     "skills": [
       {
         "id": "skill1",
         "name": "盾強擊",
-        "icon": "",
+        "icon": "icons/skills/armin/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "防禦架勢",
-        "icon": "",
+        "icon": "icons/skills/armin/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "隔絕之盾",
-        "icon": "",
+        "icon": "icons/skills/armin/3.png",
         "description": ""
       }
     ],
@@ -367,33 +367,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "charlotte",
     "name": "夏綠蒂",
     "element": "火焰",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/charlotte.png",
     "skills": [
       {
         "id": "skill1",
         "name": "雙刀",
-        "icon": "",
+        "icon": "icons/skills/charlotte/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "沼澤的意志",
-        "icon": "",
+        "icon": "icons/skills/charlotte/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "漩渦",
-        "icon": "",
+        "icon": "icons/skills/charlotte/3.png",
         "description": ""
       }
     ],
@@ -413,33 +413,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "zerato",
     "name": "杰拉圖",
     "element": "寒氣",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/zerato.png",
     "skills": [
       {
         "id": "skill1",
         "name": "冰刺",
-        "icon": "",
+        "icon": "icons/skills/zerato/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "冰錐",
-        "icon": "",
+        "icon": "icons/skills/zerato/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "召喚冰山",
-        "icon": "",
+        "icon": "icons/skills/zerato/3.png",
         "description": ""
       }
     ],
@@ -459,33 +459,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "karin",
     "name": "卡琳",
     "element": "寒氣",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/karin.png",
     "skills": [
       {
         "id": "skill1",
         "name": "連續砍擊",
-        "icon": "",
+        "icon": "icons/skills/karin/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "拔刀：一閃",
-        "icon": "",
+        "icon": "icons/skills/karin/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "拔刀：雷神",
-        "icon": "",
+        "icon": "icons/skills/karin/3.png",
         "description": ""
       }
     ],
@@ -505,33 +505,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "corvus",
     "name": "科爾布思",
     "element": "火焰",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/corvus.png",
     "skills": [
       {
         "id": "skill1",
         "name": "盾擊",
-        "icon": "",
+        "icon": "icons/skills/corvus/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "攻城錘",
-        "icon": "",
+        "icon": "icons/skills/corvus/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "火神降臨",
-        "icon": "",
+        "icon": "icons/skills/corvus/3.png",
         "description": ""
       }
     ],
@@ -551,33 +551,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "cartuja",
     "name": "卡爾圖哈",
     "element": "自然",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/cartuja.png",
     "skills": [
       {
         "id": "skill1",
         "name": "撕碎",
-        "icon": "",
+        "icon": "icons/skills/cartuja/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "威脅架勢",
-        "icon": "",
+        "icon": "icons/skills/cartuja/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "捕食者的咆哮",
-        "icon": "",
+        "icon": "icons/skills/cartuja/3.png",
         "description": ""
       }
     ],
@@ -597,33 +597,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "cidd",
     "name": "席德",
     "element": "自然",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/cidd.png",
     "skills": [
       {
         "id": "skill1",
         "name": "連擊",
-        "icon": "",
+        "icon": "icons/skills/cidd/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "風之決心",
-        "icon": "",
+        "icon": "icons/skills/cidd/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "亂砍",
-        "icon": "",
+        "icon": "icons/skills/cidd/3.png",
         "description": ""
       }
     ],
@@ -643,33 +643,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "baal-and-sezan",
     "name": "巴爾&塞尚",
     "element": "火焰",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/baal-and-sezan.png",
     "skills": [
       {
         "id": "skill1",
         "name": "死靈出沒",
-        "icon": "",
+        "icon": "icons/skills/baal-and-sezan/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "黑雲",
-        "icon": "",
+        "icon": "icons/skills/baal-and-sezan/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "最後的安魂曲",
-        "icon": "",
+        "icon": "icons/skills/baal-and-sezan/3.png",
         "description": ""
       }
     ],
@@ -689,33 +689,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "yufine",
     "name": "優芬妮",
     "element": "自然",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/yufine.png",
     "skills": [
       {
         "id": "skill1",
         "name": "雙重砍擊",
-        "icon": "",
+        "icon": "icons/skills/yufine/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "龍的呼喊",
-        "icon": "",
+        "icon": "icons/skills/yufine/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "龍的突擊",
-        "icon": "",
+        "icon": "icons/skills/yufine/3.png",
         "description": ""
       }
     ],
@@ -735,33 +735,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "achates",
     "name": "雅卡泰絲",
     "element": "火焰",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/achates.png",
     "skills": [
       {
         "id": "skill1",
         "name": "魔法紋樣",
-        "icon": "",
+        "icon": "icons/skills/achates/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "急速治癒",
-        "icon": "",
+        "icon": "icons/skills/achates/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "治癒的禱告",
-        "icon": "",
+        "icon": "icons/skills/achates/3.png",
         "description": ""
       }
     ],
@@ -781,33 +781,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "aither",
     "name": "埃德勒",
     "element": "寒氣",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 3,
     "tags": [],
     "icon": "icons/characters/aither.png",
     "skills": [
       {
         "id": "skill1",
         "name": "精靈的絮語",
-        "icon": "",
+        "icon": "icons/skills/aither/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "守護",
-        "icon": "",
+        "icon": "icons/skills/aither/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "精靈的呼喚",
-        "icon": "",
+        "icon": "icons/skills/aither/3.png",
         "description": ""
       }
     ],
@@ -827,33 +827,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "ravi",
     "name": "蘿菲",
     "element": "火焰",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/ravi.png",
     "skills": [
       {
         "id": "skill1",
         "name": "屠殺",
-        "icon": "",
+        "icon": "icons/skills/ravi/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "惡魔之血",
-        "icon": "",
+        "icon": "icons/skills/ravi/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "惡魔猛擊",
-        "icon": "",
+        "icon": "icons/skills/ravi/3.png",
         "description": ""
       }
     ],
@@ -873,33 +873,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "schuri",
     "name": "修里",
     "element": "火焰",
     "class": "射手",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/schuri.png",
     "skills": [
       {
         "id": "skill1",
         "name": "速射手槍",
-        "icon": "",
+        "icon": "icons/skills/schuri/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "爆音的貴公子",
-        "icon": "",
+        "icon": "icons/skills/schuri/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "長管槍射擊",
-        "icon": "",
+        "icon": "icons/skills/schuri/3.png",
         "description": ""
       }
     ],
@@ -919,33 +919,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "dingo",
     "name": "汀果",
     "element": "火焰",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/dingo.png",
     "skills": [
       {
         "id": "skill1",
         "name": "處理食材",
-        "icon": "",
+        "icon": "icons/skills/dingo/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "快速燒烤",
-        "icon": "",
+        "icon": "icons/skills/dingo/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "設宴款待",
-        "icon": "",
+        "icon": "icons/skills/dingo/3.png",
         "description": ""
       }
     ],
@@ -965,33 +965,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "ruele-of-light",
     "name": "光之瑞兒",
     "element": "光明",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/ruele-of-light.png",
     "skills": [
       {
         "id": "skill1",
         "name": "約定鑰匙",
-        "icon": "",
+        "icon": "icons/skills/ruele-of-light/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "光柱",
-        "icon": "",
+        "icon": "icons/skills/ruele-of-light/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "光之升天",
-        "icon": "",
+        "icon": "icons/skills/ruele-of-light/3.png",
         "description": ""
       }
     ],
@@ -1011,33 +1011,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "kayron",
     "name": "凱隆",
     "element": "火焰",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/kayron.png",
     "skills": [
       {
         "id": "skill1",
         "name": "空虛斬",
-        "icon": "",
+        "icon": "icons/skills/kayron/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "不死的意志",
-        "icon": "",
+        "icon": "icons/skills/kayron/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "默示",
-        "icon": "",
+        "icon": "icons/skills/kayron/3.png",
         "description": ""
       }
     ],
@@ -1057,33 +1057,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "iseria",
     "name": "伊賽麗亞",
     "element": "自然",
     "class": "射手",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/iseria.png",
     "skills": [
       {
         "id": "skill1",
         "name": "綻放",
-        "icon": "",
+        "icon": "icons/skills/iseria/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "誓言之劍",
-        "icon": "",
+        "icon": "icons/skills/iseria/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "盛開",
-        "icon": "",
+        "icon": "icons/skills/iseria/3.png",
         "description": ""
       }
     ],
@@ -1103,33 +1103,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "maya",
     "name": "瑪雅",
     "element": "火焰",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/maya.png",
     "skills": [
       {
         "id": "skill1",
         "name": "弱化一擊",
-        "icon": "",
+        "icon": "icons/skills/maya/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "腦震盪",
-        "icon": "",
+        "icon": "icons/skills/maya/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "士氣吶喊",
-        "icon": "",
+        "icon": "icons/skills/maya/3.png",
         "description": ""
       }
     ],
@@ -1149,33 +1149,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "aramintha",
     "name": "雅拉敏塔",
     "element": "火焰",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/aramintha.png",
     "skills": [
       {
         "id": "skill1",
         "name": "發火",
-        "icon": "",
+        "icon": "icons/skills/aramintha/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "強力催化劑",
-        "icon": "",
+        "icon": "icons/skills/aramintha/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "火柱",
-        "icon": "",
+        "icon": "icons/skills/aramintha/3.png",
         "description": ""
       }
     ],
@@ -1195,33 +1195,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "vivian",
     "name": "薇薇安",
     "element": "自然",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/vivian.png",
     "skills": [
       {
         "id": "skill1",
         "name": "吸收活力",
-        "icon": "",
+        "icon": "icons/skills/vivian/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "雷神咆哮",
-        "icon": "",
+        "icon": "icons/skills/vivian/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "魔力增幅",
-        "icon": "",
+        "icon": "icons/skills/vivian/3.png",
         "description": ""
       }
     ],
@@ -1241,33 +1241,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "genesis-ras",
     "name": "起源拉斯",
     "element": "光明",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/genesis-ras.png",
     "skills": [
       {
         "id": "skill1",
         "name": "神聖刀刃",
-        "icon": "",
+        "icon": "icons/skills/genesis-ras/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "封印鎖鏈",
-        "icon": "",
+        "icon": "icons/skills/genesis-ras/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "女神的審判",
-        "icon": "",
+        "icon": "icons/skills/genesis-ras/3.png",
         "description": ""
       }
     ],
@@ -1287,33 +1287,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "helga",
     "name": "赫爾嘉",
     "element": "自然",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 3,
     "tags": [],
     "icon": "icons/characters/helga.png",
     "skills": [
       {
         "id": "skill1",
         "name": "防具斬擊",
-        "icon": "",
+        "icon": "icons/skills/helga/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "連鎖攻擊",
-        "icon": "",
+        "icon": "icons/skills/helga/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "勝利的呼喊",
-        "icon": "",
+        "icon": "icons/skills/helga/3.png",
         "description": ""
       }
     ],
@@ -1333,33 +1333,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "falconer-kluri",
     "name": "鷹獵人可露莉",
     "element": "自然",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 3,
     "tags": [],
     "icon": "icons/characters/falconer-kluri.png",
     "skills": [
       {
         "id": "skill1",
         "name": "輕盈跳躍",
-        "icon": "",
+        "icon": "icons/skills/falconer-kluri/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "魔法抵抗體質",
-        "icon": "",
+        "icon": "icons/skills/falconer-kluri/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "胡洛利突擊！",
-        "icon": "",
+        "icon": "icons/skills/falconer-kluri/3.png",
         "description": ""
       }
     ],
@@ -1379,33 +1379,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "adventurer-ras",
     "name": "冒險家拉斯",
     "element": "火焰",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 3,
     "tags": [],
     "icon": "icons/characters/adventurer-ras.png",
     "skills": [
       {
         "id": "skill1",
         "name": "斬擊",
-        "icon": "",
+        "icon": "icons/skills/adventurer-ras/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "指揮一擊",
-        "icon": "",
+        "icon": "icons/skills/adventurer-ras/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "淨化的火焰",
-        "icon": "",
+        "icon": "icons/skills/adventurer-ras/3.png",
         "description": ""
       }
     ],
@@ -1425,33 +1425,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "sealed-eye-surin",
     "name": "封眼蘇琳",
     "element": "黑暗",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/sealed-eye-surin.png",
     "skills": [
       {
         "id": "skill1",
         "name": "推擊",
-        "icon": "",
+        "icon": "icons/skills/sealed-eye-surin/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "深淵的觀察者",
-        "icon": "",
+        "icon": "icons/skills/sealed-eye-surin/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "偶發事故",
-        "icon": "",
+        "icon": "icons/skills/sealed-eye-surin/3.png",
         "description": ""
       }
     ],
@@ -1471,33 +1471,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "charles",
     "name": "查爾斯",
     "element": "自然",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/charles.png",
     "skills": [
       {
         "id": "skill1",
         "name": "斬殺",
-        "icon": "",
+        "icon": "icons/skills/charles/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "破碎",
-        "icon": "",
+        "icon": "icons/skills/charles/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "信念一擊",
-        "icon": "",
+        "icon": "icons/skills/charles/3.png",
         "description": ""
       }
     ],
@@ -1517,33 +1517,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "clarissa",
     "name": "克萊莉莎",
     "element": "寒氣",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/clarissa.png",
     "skills": [
       {
         "id": "skill1",
         "name": "嚴厲教育",
-        "icon": "",
+        "icon": "icons/skills/clarissa/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "狂氣",
-        "icon": "",
+        "icon": "icons/skills/clarissa/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "歇斯底里",
-        "icon": "",
+        "icon": "icons/skills/clarissa/3.png",
         "description": ""
       }
     ],
@@ -1563,33 +1563,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "leo",
     "name": "雷歐",
     "element": "自然",
     "class": "射手",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/leo.png",
     "skills": [
       {
         "id": "skill1",
         "name": "打落麻雀",
-        "icon": "",
+        "icon": "icons/skills/leo/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "驅趕狐狸",
-        "icon": "",
+        "icon": "icons/skills/leo/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "飛吧羅庫",
-        "icon": "",
+        "icon": "icons/skills/leo/3.png",
         "description": ""
       }
     ],
@@ -1609,33 +1609,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "yuna",
     "name": "尤娜",
     "element": "寒氣",
     "class": "射手",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/yuna.png",
     "skills": [
       {
         "id": "skill1",
         "name": "定位雷射",
-        "icon": "",
+        "icon": "icons/skills/yuna/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "升級",
-        "icon": "",
+        "icon": "icons/skills/yuna/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "流星大砲",
-        "icon": "",
+        "icon": "icons/skills/yuna/3.png",
         "description": ""
       }
     ],
@@ -1655,33 +1655,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "lots",
     "name": "拉茲",
     "element": "自然",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/lots.png",
     "skills": [
       {
         "id": "skill1",
         "name": "神聖光芒",
-        "icon": "",
+        "icon": "icons/skills/lots/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "再生",
-        "icon": "",
+        "icon": "icons/skills/lots/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "平穩",
-        "icon": "",
+        "icon": "icons/skills/lots/3.png",
         "description": ""
       }
     ],
@@ -1701,33 +1701,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "coli",
     "name": "可麗",
     "element": "寒氣",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/coli.png",
     "skills": [
       {
         "id": "skill1",
         "name": "奇襲",
-        "icon": "",
+        "icon": "icons/skills/coli/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "銳利一擊",
-        "icon": "",
+        "icon": "icons/skills/coli/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "炸彈洗禮",
-        "icon": "",
+        "icon": "icons/skills/coli/3.png",
         "description": ""
       }
     ],
@@ -1747,33 +1747,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "straze",
     "name": "史瑞杰思",
     "element": "黑暗",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/straze.png",
     "skills": [
       {
         "id": "skill1",
         "name": "強力劍擊",
-        "icon": "",
+        "icon": "icons/skills/straze/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "破滅的視線",
-        "icon": "",
+        "icon": "icons/skills/straze/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "星辰捕食者",
-        "icon": "",
+        "icon": "icons/skills/straze/3.png",
         "description": ""
       }
     ],
@@ -1793,33 +1793,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "purrgis",
     "name": "法濟斯",
     "element": "自然",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/purrgis.png",
     "skills": [
       {
         "id": "skill1",
         "name": "下擊",
-        "icon": "",
+        "icon": "icons/skills/purrgis/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "滾開！",
-        "icon": "",
+        "icon": "icons/skills/purrgis/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "最後一擊",
-        "icon": "",
+        "icon": "icons/skills/purrgis/3.png",
         "description": ""
       }
     ],
@@ -1839,33 +1839,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "crozet",
     "name": "克羅澤",
     "element": "寒氣",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/crozet.png",
     "skills": [
       {
         "id": "skill1",
         "name": "衝鋒",
-        "icon": "",
+        "icon": "icons/skills/crozet/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "保護紋章",
-        "icon": "",
+        "icon": "icons/skills/crozet/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "正面突破",
-        "icon": "",
+        "icon": "icons/skills/crozet/3.png",
         "description": ""
       }
     ],
@@ -1885,33 +1885,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "dominiel",
     "name": "多米妮爾",
     "element": "寒氣",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/dominiel.png",
     "skills": [
       {
         "id": "skill1",
         "name": "冰雹",
-        "icon": "",
+        "icon": "icons/skills/dominiel/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "尼克斯特的庇護",
-        "icon": "",
+        "icon": "icons/skills/dominiel/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "召喚冰錐",
-        "icon": "",
+        "icon": "icons/skills/dominiel/3.png",
         "description": ""
       }
     ],
@@ -1931,33 +1931,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "sez",
     "name": "賽茲",
     "element": "寒氣",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/sez.png",
     "skills": [
       {
         "id": "skill1",
         "name": "漆黑",
-        "icon": "",
+        "icon": "icons/skills/sez/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "頑抗",
-        "icon": "",
+        "icon": "icons/skills/sez/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "定罪",
-        "icon": "",
+        "icon": "icons/skills/sez/3.png",
         "description": ""
       }
     ],
@@ -1977,33 +1977,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "haste",
     "name": "海斯特",
     "element": "火焰",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/haste.png",
     "skills": [
       {
         "id": "skill1",
         "name": "死神的鐮刀",
-        "icon": "",
+        "icon": "icons/skills/haste/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "血之粉碎",
-        "icon": "",
+        "icon": "icons/skills/haste/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "吸血鬼封印",
-        "icon": "",
+        "icon": "icons/skills/haste/3.png",
         "description": ""
       }
     ],
@@ -2023,33 +2023,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "serila",
     "name": "塞麗拉",
     "element": "火焰",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/serila.png",
     "skills": [
       {
         "id": "skill1",
         "name": "誘惑",
-        "icon": "",
+        "icon": "icons/skills/serila/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "吸收精氣",
-        "icon": "",
+        "icon": "icons/skills/serila/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "火焰之吻",
-        "icon": "",
+        "icon": "icons/skills/serila/3.png",
         "description": ""
       }
     ],
@@ -2069,33 +2069,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "tywin",
     "name": "泰溫",
     "element": "寒氣",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/tywin.png",
     "skills": [
       {
         "id": "skill1",
         "name": "劍風",
-        "icon": "",
+        "icon": "icons/skills/tywin/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "戰略指揮",
-        "icon": "",
+        "icon": "icons/skills/tywin/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "總攻擊",
-        "icon": "",
+        "icon": "icons/skills/tywin/3.png",
         "description": ""
       }
     ],
@@ -2115,33 +2115,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "romann",
     "name": "洛曼",
     "element": "寒氣",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/romann.png",
     "skills": [
       {
         "id": "skill1",
         "name": "重力箭",
-        "icon": "",
+        "icon": "icons/skills/romann/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "重力波",
-        "icon": "",
+        "icon": "icons/skills/romann/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "黑洞猛擊",
-        "icon": "",
+        "icon": "icons/skills/romann/3.png",
         "description": ""
       }
     ],
@@ -2161,33 +2161,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "mui",
     "name": "繆伊",
     "element": "自然",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/mui.png",
     "skills": [
       {
         "id": "skill1",
         "name": "鞭打",
-        "icon": "",
+        "icon": "icons/skills/mui/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "處罰",
-        "icon": "",
+        "icon": "icons/skills/mui/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "終曲",
-        "icon": "",
+        "icon": "icons/skills/mui/3.png",
         "description": ""
       }
     ],
@@ -2207,33 +2207,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "lidica",
     "name": "麗迪卡",
     "element": "火焰",
     "class": "射手",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/lidica.png",
     "skills": [
       {
         "id": "skill1",
         "name": "狂暴玫瑰",
-        "icon": "",
+        "icon": "icons/skills/lidica/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "荊棘",
-        "icon": "",
+        "icon": "icons/skills/lidica/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "公開處決",
-        "icon": "",
+        "icon": "icons/skills/lidica/3.png",
         "description": ""
       }
     ],
@@ -2253,33 +2253,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "ken",
     "name": "肯恩",
     "element": "火焰",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/ken.png",
     "skills": [
       {
         "id": "skill1",
         "name": "天極拳",
-        "icon": "",
+        "icon": "icons/skills/ken/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "天舞腳",
-        "icon": "",
+        "icon": "icons/skills/ken/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "閻羅霸皇拳",
-        "icon": "",
+        "icon": "icons/skills/ken/3.png",
         "description": ""
       }
     ],
@@ -2299,33 +2299,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "chloe",
     "name": "克蘿愛",
     "element": "寒氣",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/chloe.png",
     "skills": [
       {
         "id": "skill1",
         "name": "強擊",
-        "icon": "",
+        "icon": "icons/skills/chloe/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "魔法釘射擊",
-        "icon": "",
+        "icon": "icons/skills/chloe/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "超強擊",
-        "icon": "",
+        "icon": "icons/skills/chloe/3.png",
         "description": ""
       }
     ],
@@ -2345,33 +2345,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "tenebria",
     "name": "泰妮布里雅",
     "element": "火焰",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/tenebria.png",
     "skills": [
       {
         "id": "skill1",
         "name": "暗黑爆發",
-        "icon": "",
+        "icon": "icons/skills/tenebria/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "不祥閃電",
-        "icon": "",
+        "icon": "icons/skills/tenebria/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "夢魘",
-        "icon": "",
+        "icon": "icons/skills/tenebria/3.png",
         "description": ""
       }
     ],
@@ -2391,33 +2391,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "basar",
     "name": "巴薩爾",
     "element": "自然",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/basar.png",
     "skills": [
       {
         "id": "skill1",
         "name": "沙塵暴",
-        "icon": "",
+        "icon": "icons/skills/basar/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "颶風",
-        "icon": "",
+        "icon": "icons/skills/basar/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "沙塵暴風",
-        "icon": "",
+        "icon": "icons/skills/basar/3.png",
         "description": ""
       }
     ],
@@ -2437,33 +2437,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "rin",
     "name": "鈴兒",
     "element": "自然",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/rin.png",
     "skills": [
       {
         "id": "skill1",
         "name": "擲環",
-        "icon": "",
+        "icon": "icons/skills/rin/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "迷惑之舞",
-        "icon": "",
+        "icon": "icons/skills/rin/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "展現時刻",
-        "icon": "",
+        "icon": "icons/skills/rin/3.png",
         "description": ""
       }
     ],
@@ -2483,33 +2483,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "jenua",
     "name": "濟紐亞",
     "element": "火焰",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/jenua.png",
     "skills": [
       {
         "id": "skill1",
         "name": "嚐味道",
-        "icon": "",
+        "icon": "icons/skills/jenua/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "野狗團團長",
-        "icon": "",
+        "icon": "icons/skills/jenua/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "狠咬不放",
-        "icon": "",
+        "icon": "icons/skills/jenua/3.png",
         "description": ""
       }
     ],
@@ -2529,33 +2529,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "schniel",
     "name": "修尼爾",
     "element": "自然",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/schniel.png",
     "skills": [
       {
         "id": "skill1",
         "name": "學以致用",
-        "icon": "",
+        "icon": "icons/skills/schniel/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "毒術精通",
-        "icon": "",
+        "icon": "icons/skills/schniel/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "慢走不送",
-        "icon": "",
+        "icon": "icons/skills/schniel/3.png",
         "description": ""
       }
     ],
@@ -2575,33 +2575,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "angelica",
     "name": "安潔莉卡",
     "element": "寒氣",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/angelica.png",
     "skills": [
       {
         "id": "skill1",
         "name": "神聖強擊",
-        "icon": "",
+        "icon": "icons/skills/angelica/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "生命的祈願",
-        "icon": "",
+        "icon": "icons/skills/angelica/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "女神的指引",
-        "icon": "",
+        "icon": "icons/skills/angelica/3.png",
         "description": ""
       }
     ],
@@ -2621,33 +2621,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "surin",
     "name": "蘇琳",
     "element": "火焰",
     "class": "盜賊",
-    "rarity": 0,
+    "rarity": 4,
     "tags": [],
     "icon": "icons/characters/surin.png",
     "skills": [
       {
         "id": "skill1",
         "name": "鎖鏈手裏劍",
-        "icon": "",
+        "icon": "icons/skills/surin/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "刀刃粉碎",
-        "icon": "",
+        "icon": "icons/skills/surin/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "內爆",
-        "icon": "",
+        "icon": "icons/skills/surin/3.png",
         "description": ""
       }
     ],
@@ -2667,33 +2667,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "luna",
     "name": "露娜",
     "element": "寒氣",
     "class": "戰士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/luna.png",
     "skills": [
       {
         "id": "skill1",
         "name": "無限斬殺",
-        "icon": "",
+        "icon": "icons/skills/luna/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "龍騎士的意志",
-        "icon": "",
+        "icon": "icons/skills/luna/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "拉格納之矛",
-        "icon": "",
+        "icon": "icons/skills/luna/3.png",
         "description": ""
       }
     ],
@@ -2713,33 +2713,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "tamarinne",
     "name": "塔瑪林爾",
     "element": "火焰",
     "class": "精靈師",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/tamarinne.png",
     "skills": [
       {
         "id": "skill1",
         "name": "寂靜的旋律",
-        "icon": "",
+        "icon": "icons/skills/tamarinne/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "森林之歌",
-        "icon": "",
+        "icon": "icons/skills/tamarinne/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "閃亮之星☆",
-        "icon": "",
+        "icon": "icons/skills/tamarinne/3.png",
         "description": ""
       }
     ],
@@ -2759,33 +2759,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "ludwig",
     "name": "魯特比",
     "element": "自然",
     "class": "魔導士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/ludwig.png",
     "skills": [
       {
         "id": "skill1",
         "name": "星光",
-        "icon": "",
+        "icon": "icons/skills/ludwig/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "月光強擊",
-        "icon": "",
+        "icon": "icons/skills/ludwig/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "滿月的呼喚",
-        "icon": "",
+        "icon": "icons/skills/ludwig/3.png",
         "description": ""
       }
     ],
@@ -2805,33 +2805,33 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   },
   {
     "id": "krau",
     "name": "克勞烏",
     "element": "寒氣",
     "class": "騎士",
-    "rarity": 0,
+    "rarity": 5,
     "tags": [],
     "icon": "icons/characters/krau.png",
     "skills": [
       {
         "id": "skill1",
         "name": "劍氣",
-        "icon": "",
+        "icon": "icons/skills/krau/1.png",
         "description": ""
       },
       {
         "id": "skill2",
         "name": "突擊",
-        "icon": "",
+        "icon": "icons/skills/krau/2.png",
         "description": ""
       },
       {
         "id": "skill3",
         "name": "召喚吉柯佛里德",
-        "icon": "",
+        "icon": "icons/skills/krau/3.png",
         "description": ""
       }
     ],
@@ -2851,6 +2851,6 @@
     "recommendedArtifacts": [],
     "recommendedSets": [],
     "buildGuides": [],
-    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/imprint/專屬武器/推薦神器套裝待人工補完確認"
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認"
   }
 ]
