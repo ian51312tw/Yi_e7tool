@@ -2,9 +2,11 @@ let allCharacters = [];
 let artifactsById = new Map();
 let setsById = new Map();
 
-let selectedRarity = "";
-let selectedElement = "";
-let selectedClass = "";
+// 空集合＝「全部」（沒有篩選）。全選或全部取消都會被正規化回空集合。
+let selectedRarities = new Set();
+let selectedElements = new Set();
+let selectedClasses = new Set();
+let searchQuery = "";
 
 const cardList = document.getElementById("card-list");
 const rarityFilterRow = document.getElementById("filter-rarity");
@@ -30,28 +32,46 @@ async function loadCharacters() {
   renderCards(allCharacters);
   initSearchBox(document.getElementById("topnav-search-input"), document.getElementById("topnav-search-results"));
   initSearchBox(document.getElementById("hero-search-input"), document.getElementById("hero-search-results"));
+  initSearchFilterButton();
 }
 
 function rarityLabel(rarity) {
   return rarity > 0 ? `${rarity}星` : "未確認";
 }
 
-function renderFilterChipRow(container, values, selectedValue, formatLabel, onSelect) {
+function toggleInSet(set, value, totalCount) {
+  const key = String(value);
+  const has = [...set].some((v) => String(v) === key);
+  if (has) {
+    for (const v of [...set]) {
+      if (String(v) === key) set.delete(v);
+    }
+  } else {
+    set.add(value);
+  }
+  // 全選或全部取消，都正規化回空集合（=「全部」）
+  if (set.size === 0 || set.size === totalCount) {
+    set.clear();
+  }
+}
+
+function renderFilterChipRow(container, values, selectedSet, formatLabel, onToggle, onClear) {
   container.innerHTML = "";
 
   const allBtn = document.createElement("button");
   allBtn.type = "button";
-  allBtn.className = "filter-chip" + (selectedValue === "" ? " active" : "");
+  allBtn.className = "filter-chip" + (selectedSet.size === 0 ? " active" : "");
   allBtn.textContent = "全部";
-  allBtn.addEventListener("click", () => onSelect(""));
+  allBtn.addEventListener("click", onClear);
   container.appendChild(allBtn);
 
   for (const value of values) {
+    const isActive = [...selectedSet].some((v) => String(v) === String(value));
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "filter-chip" + (String(value) === String(selectedValue) ? " active" : "");
+    btn.className = "filter-chip" + (isActive ? " active" : "");
     btn.textContent = formatLabel(value);
-    btn.addEventListener("click", () => onSelect(value));
+    btn.addEventListener("click", () => onToggle(value));
     container.appendChild(btn);
   }
 }
@@ -61,18 +81,30 @@ function renderFilterChips() {
   const elements = [...new Set(allCharacters.map((c) => c.element))].sort();
   const classes = [...new Set(allCharacters.map((c) => c.class))].sort();
 
-  renderFilterChipRow(rarityFilterRow, rarities, selectedRarity, rarityLabel, (value) => {
-    selectedRarity = value;
+  renderFilterChipRow(rarityFilterRow, rarities, selectedRarities, rarityLabel, (value) => {
+    toggleInSet(selectedRarities, value, rarities.length);
+    renderFilterChips();
+    applyFilters();
+  }, () => {
+    selectedRarities.clear();
     renderFilterChips();
     applyFilters();
   });
-  renderFilterChipRow(elementFilterRow, elements, selectedElement, (v) => v, (value) => {
-    selectedElement = value;
+  renderFilterChipRow(elementFilterRow, elements, selectedElements, (v) => v, (value) => {
+    toggleInSet(selectedElements, value, elements.length);
+    renderFilterChips();
+    applyFilters();
+  }, () => {
+    selectedElements.clear();
     renderFilterChips();
     applyFilters();
   });
-  renderFilterChipRow(classFilterRow, classes, selectedClass, (v) => v, (value) => {
-    selectedClass = value;
+  renderFilterChipRow(classFilterRow, classes, selectedClasses, (v) => v, (value) => {
+    toggleInSet(selectedClasses, value, classes.length);
+    renderFilterChips();
+    applyFilters();
+  }, () => {
+    selectedClasses.clear();
     renderFilterChips();
     applyFilters();
   });
@@ -124,6 +156,7 @@ function renderCards(characters) {
     card.dataset.rarity = c.rarity;
     card.dataset.element = c.element;
     card.dataset.class = c.class;
+    card.dataset.searchText = [c.name, ...(c.tags || [])].join(" ").toLowerCase();
 
     card.appendChild(createIconElement(c, "icon-card"));
 
@@ -158,10 +191,11 @@ function applyFilters() {
   let visibleCount = 0;
 
   cards.forEach((card) => {
-    const matchRarity = !selectedRarity || card.dataset.rarity === String(selectedRarity);
-    const matchElement = !selectedElement || card.dataset.element === selectedElement;
-    const matchClass = !selectedClass || card.dataset.class === selectedClass;
-    const visible = matchRarity && matchElement && matchClass;
+    const matchRarity = selectedRarities.size === 0 || [...selectedRarities].some((v) => String(v) === card.dataset.rarity);
+    const matchElement = selectedElements.size === 0 || selectedElements.has(card.dataset.element);
+    const matchClass = selectedClasses.size === 0 || selectedClasses.has(card.dataset.class);
+    const matchSearch = !searchQuery || card.dataset.searchText.includes(searchQuery);
+    const visible = matchRarity && matchElement && matchClass && matchSearch;
     card.classList.toggle("hidden", !visible);
     if (visible) visibleCount++;
   });
@@ -181,6 +215,11 @@ function applyFilters() {
 
 // ---- 搜尋自動完成 ----
 
+function characterMatchesQuery(c, query) {
+  if (c.name.toLowerCase().includes(query)) return true;
+  return (c.tags || []).some((t) => t.toLowerCase().includes(query));
+}
+
 function initSearchBox(inputEl, resultsEl) {
   if (!inputEl || !resultsEl) return;
 
@@ -193,7 +232,7 @@ function initSearchBox(inputEl, resultsEl) {
       return;
     }
 
-    const matches = allCharacters.filter((c) => c.name.toLowerCase().includes(query)).slice(0, 8);
+    const matches = allCharacters.filter((c) => characterMatchesQuery(c, query)).slice(0, 8);
     if (matches.length === 0) {
       resultsEl.classList.add("hidden");
       return;
@@ -216,6 +255,29 @@ function initSearchBox(inputEl, resultsEl) {
   document.addEventListener("click", (e) => {
     if (!inputEl.contains(e.target) && !resultsEl.contains(e.target)) {
       resultsEl.classList.add("hidden");
+    }
+  });
+}
+
+// 點擊「開始搜尋」（或按 Enter）時，把搜尋字串當成篩選條件套用到下方圖鑑列表
+function initSearchFilterButton() {
+  const input = document.getElementById("hero-search-input");
+  const btn = document.getElementById("hero-search-btn");
+  const resultsEl = document.getElementById("hero-search-results");
+  if (!input || !btn) return;
+
+  const runSearch = () => {
+    searchQuery = input.value.trim().toLowerCase();
+    resultsEl.classList.add("hidden");
+    applyFilters();
+    cardList.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  btn.addEventListener("click", runSearch);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      runSearch();
     }
   });
 }

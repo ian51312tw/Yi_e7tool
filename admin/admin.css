@@ -10,8 +10,8 @@
 
 /* ---- 連接畫面 ---- */
 .connect-box {
-  background: #24252e;
-  border: 1px solid #333;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 10px;
   padding: 2rem;
   max-width: 520px;
@@ -20,20 +20,20 @@
 }
 
 .connect-box code {
-  background: #111218;
+  background: var(--color-border);
   padding: 0.1rem 0.35rem;
   border-radius: 4px;
 }
 
 .connect-box .warn {
-  color: #f2c14e;
+  color: var(--color-accent-dark);
   font-size: 0.85rem;
 }
 
 .connect-status {
   min-height: 1.2rem;
   font-size: 0.85rem;
-  color: #ff8080;
+  color: var(--color-highlight);
   margin-top: 0.75rem;
 }
 
@@ -48,39 +48,39 @@ button {
 }
 
 .btn-primary {
-  background: #f2c14e;
-  color: #1b1c22;
+  background: var(--color-accent);
+  color: var(--color-white);
   font-weight: bold;
 }
 
 .btn-primary:hover {
-  background: #f5cf6f;
+  background: var(--color-accent-dark);
 }
 
 .btn-secondary {
-  background: #33343f;
-  color: #eee;
+  background: var(--color-border);
+  color: var(--color-text);
 }
 
 .btn-secondary:hover {
-  background: #3d3e4a;
+  background: var(--color-card-border);
 }
 
 .btn-danger {
   background: transparent;
-  color: #ff6b6b;
-  border-color: #ff6b6b;
+  color: var(--color-highlight);
+  border-color: var(--color-highlight);
 }
 
 .btn-danger:hover {
-  background: rgba(255, 107, 107, 0.1);
+  background: rgba(239, 35, 45, 0.08);
 }
 
 /* ---- 分頁 tabs ---- */
 .tabs {
   display: flex;
   gap: 0.5rem;
-  border-bottom: 1px solid #333;
+  border-bottom: 1px solid var(--color-border);
   margin-bottom: 1.25rem;
 }
 
@@ -88,14 +88,14 @@ button {
   background: none;
   border: none;
   border-bottom: 2px solid transparent;
-  color: #aaa;
+  color: var(--color-text-muted);
   padding: 0.6rem 0.9rem;
   border-radius: 0;
 }
 
 .tab-btn.active {
-  color: #f2c14e;
-  border-bottom-color: #f2c14e;
+  color: var(--color-accent-dark);
+  border-bottom-color: var(--color-accent);
 }
 
 .tab-panel {
@@ -119,9 +119,9 @@ button {
 .toolbar select {
   padding: 0.45rem 0.6rem;
   border-radius: 6px;
-  border: 1px solid #444;
-  background: #24252e;
-  color: #eee;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text);
 }
 
 .toolbar input[type="text"] {
@@ -140,8 +140,8 @@ button {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  background: #24252e;
-  border: 1px solid #333;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   padding: 0.6rem 0.9rem;
 }
@@ -156,7 +156,7 @@ button {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  color: #f2c14e;
+  color: var(--color-accent-dark);
   font-weight: bold;
 }
 
@@ -165,7 +165,7 @@ button {
 }
 
 .admin-row .row-icon.icon-fallback {
-  background: #111218;
+  background: var(--color-border);
 }
 
 .admin-row .row-icon img {
@@ -189,11 +189,11 @@ button {
 
 .admin-row .row-meta {
   font-size: 0.8rem;
-  color: #999;
+  color: var(--color-text-muted);
 }
 
 .admin-list .empty {
-  color: #777;
+  color: var(--color-text-muted);
   font-style: italic;
   padding: 1rem 0;
 }
@@ -202,7 +202,7 @@ button {
 .form-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.7);
+  background: rgba(26, 26, 26, 0.45);
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -213,8 +213,8 @@ button {
 
 .form-panel {
   position: relative;
-  background: #1e1f27;
-  border: 1px solid #333;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 10px;
   padding: 1.75rem;
   max-width: 640px;
@@ -231,14 +231,14 @@ button {
   right: 0.9rem;
   background: none;
   border: none;
-  color: #aaa;
+  color: var(--color-text-muted);
   font-size: 1.5rem;
   line-height: 1;
   padding: 0;
 }
 
 .form-close:hover {
-  color: #fff;
+  color: var(--color-text);
 }
 
 #character-form,
@@ -256,7 +256,7 @@ button {
   flex-direction: column;
   gap: 0.3rem;
   font-size: 0.85rem;
-  color: #ccc;
+  color: var(--color-text-muted);
 }
 
 .field-row {
@@ -274,9 +274,9 @@ textarea,
 select {
   padding: 0.5rem 0.6rem;
   border-radius: 6px;
-  border: 1px solid #444;
-  background: #24252e;
-  color: #eee;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text);
   font-family: inherit;
   font-size: 0.9rem;
 }
@@ -286,7 +286,7 @@ textarea {
 }
 
 fieldset {
-  border: 1px solid #333;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
   padding: 0.9rem;
 }
@@ -299,7 +299,7 @@ fieldset {
 .imprint-column h4 {
   margin: 0 0 0.5rem;
   font-size: 0.85rem;
-  color: #ccc;
+  color: var(--color-text-muted);
 }
 
 .imprint-slots-row {
@@ -312,7 +312,7 @@ fieldset {
 
 .imprint-slots-label {
   font-size: 0.8rem;
-  color: #999;
+  color: var(--color-text-muted);
 }
 
 .imprint-diamond {
@@ -331,9 +331,9 @@ fieldset {
   width: 100%;
   height: 100%;
   padding: 0;
-  border: 1px solid #3a3b45;
-  background: #24252e;
-  color: #666;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface-alt);
+  color: var(--color-text-muted);
   font-size: 0.7rem;
 }
 
@@ -343,15 +343,15 @@ fieldset {
 .slot-pos-front { border-radius: 0 6px 6px 0; }
 
 .slot-box.active {
-  background: #f2c14e;
-  color: #1b1c22;
+  background: var(--color-accent);
+  color: var(--color-white);
   font-weight: bold;
-  border-color: #f2c14e;
+  border-color: var(--color-accent-dark);
 }
 
 fieldset legend {
   font-size: 0.85rem;
-  color: #f2c14e;
+  color: var(--color-accent-dark);
   padding: 0 0.4rem;
 }
 
@@ -363,7 +363,7 @@ fieldset legend {
 }
 
 .skill-block {
-  border-top: 1px solid #2c2d36;
+  border-top: 1px solid var(--color-border);
   padding-top: 0.75rem;
   margin-top: 0.75rem;
   display: flex;
@@ -380,7 +380,7 @@ fieldset legend {
 .skill-block h4 {
   margin: 0;
   font-size: 0.85rem;
-  color: #ccc;
+  color: var(--color-text-muted);
 }
 
 .upload-row {
@@ -400,7 +400,7 @@ fieldset legend {
   justify-content: center;
   overflow: hidden;
   flex-shrink: 0;
-  color: #f2c14e;
+  color: var(--color-accent-dark);
   font-weight: bold;
 }
 
@@ -409,7 +409,7 @@ fieldset legend {
 }
 
 .upload-preview.icon-fallback {
-  background: #111218;
+  background: var(--color-border);
 }
 
 .upload-preview img {
@@ -424,7 +424,7 @@ fieldset legend {
 
 .path-hint {
   font-size: 0.75rem;
-  color: #777;
+  color: var(--color-text-muted);
   word-break: break-all;
 }
 
@@ -439,8 +439,8 @@ fieldset legend {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  background: #33343f;
-  color: #ccc;
+  background: var(--color-border);
+  color: var(--color-text);
   padding: 0.2rem 0.4rem 0.2rem 0.6rem;
   border-radius: 999px;
   font-size: 0.8rem;
@@ -449,14 +449,14 @@ fieldset legend {
 .chip button {
   background: none;
   border: none;
-  color: #999;
+  color: var(--color-text-muted);
   padding: 0;
   font-size: 0.9rem;
   line-height: 1;
 }
 
 .chip button:hover {
-  color: #ff6b6b;
+  color: var(--color-highlight);
 }
 
 .chip-input-row input {
@@ -489,7 +489,8 @@ fieldset legend {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: #24252e;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
   border-radius: 6px;
   padding: 0.35rem 0.6rem;
   font-size: 0.85rem;
@@ -503,19 +504,19 @@ fieldset legend {
 .editable-list .editable-row button {
   background: none;
   border: none;
-  color: #999;
+  color: var(--color-text-muted);
   padding: 0;
 }
 
 .editable-list .editable-row button:hover {
-  color: #ff6b6b;
+  color: var(--color-highlight);
 }
 
 .form-actions {
   display: flex;
   justify-content: flex-end;
   gap: 0.6rem;
-  border-top: 1px solid #333;
+  border-top: 1px solid var(--color-border);
   padding-top: 1rem;
 }
 
@@ -529,15 +530,16 @@ fieldset legend {
   bottom: 1.5rem;
   left: 50%;
   transform: translateX(-50%);
-  background: #24252e;
-  border: 1px solid #f2c14e;
-  color: #eee;
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent);
+  color: var(--color-text);
   padding: 0.6rem 1.2rem;
   border-radius: 8px;
   z-index: 300;
   font-size: 0.9rem;
+  box-shadow: 0 4px 16px rgba(26, 26, 26, 0.12);
 }
 
 .toast.error {
-  border-color: #ff6b6b;
+  border-color: var(--color-highlight);
 }
