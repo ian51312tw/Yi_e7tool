@@ -827,6 +827,8 @@ function initImprintButtons() {
 
 // ---------- 初始化 ----------
 function init() {
+  document.documentElement.dataset.theme = localStorage.getItem("e7-theme") || "light";
+
   if (!window.showDirectoryPicker) {
     $("#connect-status").textContent = "你的瀏覽器不支援 File System Access API，請改用 Chrome 或 Edge 開啟這個頁面。";
     $("#btn-pick-folder").disabled = true;

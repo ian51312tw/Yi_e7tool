@@ -8,6 +8,30 @@ let selectedElements = new Set();
 let selectedClasses = new Set();
 let searchQuery = "";
 
+const THEME_STORAGE_KEY = "e7-theme";
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const toggle = document.getElementById("theme-toggle");
+  const thumb = toggle?.querySelector(".theme-toggle-thumb");
+  if (toggle) toggle.setAttribute("aria-pressed", String(theme === "dark"));
+  if (thumb) thumb.textContent = theme === "dark" ? "🌙" : "☀️";
+}
+
+function initThemeToggle() {
+  const toggle = document.getElementById("theme-toggle");
+  if (!toggle) return;
+
+  const saved = localStorage.getItem(THEME_STORAGE_KEY) || "light";
+  applyTheme(saved);
+
+  toggle.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    localStorage.setItem(THEME_STORAGE_KEY, next);
+    applyTheme(next);
+  });
+}
+
 const cardList = document.getElementById("card-list");
 const rarityFilterRow = document.getElementById("filter-rarity");
 const elementFilterRow = document.getElementById("filter-element");
@@ -507,6 +531,8 @@ document.addEventListener("keydown", (e) => {
     closeModal();
   }
 });
+
+initThemeToggle();
 
 loadCharacters().catch((err) => {
   cardList.innerHTML = `<p>讀取資料失敗：${err.message}</p>`;
