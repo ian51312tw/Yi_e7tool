@@ -1,53 +1,5 @@
 [
   {
-    "id": "setsuka",
-    "name": "雪花",
-    "element": "火焰",
-    "class": "盜賊",
-    "rarity": 5,
-    "tags": [
-      "你好你好"
-    ],
-    "icon": "icons/characters/setsuka.png",
-    "skills": [
-      {
-        "id": "skill1",
-        "name": "S1",
-        "icon": "icons/skills/xuehua/1.png",
-        "description": "測試測試"
-      }
-    ],
-    "imprint": {
-      "self": {
-        "statType": "攻擊力"
-      },
-      "open": {
-        "statType": "生命力",
-        "affectedSlots": [
-          "上",
-          "後"
-        ]
-      }
-    },
-    "exclusiveWeapon": {
-      "available": false,
-      "description": ""
-    },
-    "recommendedArtifacts": [
-      "dangerous-whisper"
-    ],
-    "recommendedSets": [
-      "penetrate",
-      "counter",
-      "scar",
-      "max_hp",
-      "cri_dmg",
-      "riposte"
-    ],
-    "buildGuides": [],
-    "note": ""
-  },
-  {
     "id": "ras",
     "name": "拉斯",
     "element": "火焰",
@@ -99,7 +51,9 @@
     "element": "火焰",
     "class": "騎士",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "木遠征"
+    ],
     "icon": "icons/characters/cecilia.png",
     "skills": [
       {
@@ -283,7 +237,12 @@
     "element": "自然",
     "class": "盜賊",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "速度陣",
+      "核爆組件",
+      "PVP常用",
+      "RTA常用"
+    ],
     "icon": "icons/characters/vildred.png",
     "skills": [
       {
@@ -1249,7 +1208,14 @@
     "element": "光明",
     "class": "騎士",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "百貫",
+      "PVP常用",
+      "GVG常用",
+      "RTA常用",
+      "復活",
+      "封印"
+    ],
     "icon": "icons/characters/genesis-ras.png",
     "skills": [
       {
@@ -1479,7 +1445,9 @@
     "element": "自然",
     "class": "騎士",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "水星座"
+    ],
     "icon": "icons/characters/charles.png",
     "skills": [
       {
@@ -2215,7 +2183,9 @@
     "element": "火焰",
     "class": "射手",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "一速控制"
+    ],
     "icon": "icons/characters/lidica.png",
     "skills": [
       {
@@ -3319,7 +3289,11 @@
     "element": "寒氣",
     "class": "魔導士",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "對策閃避",
+      "PVP常用",
+      "GVG常用"
+    ],
     "icon": "icons/characters/zeno.png",
     "skills": [
       {
@@ -4147,7 +4121,12 @@
     "element": "自然",
     "class": "騎士",
     "rarity": 5,
-    "tags": [],
+    "tags": [
+      "對策反擊",
+      "PVP常用",
+      "GVG常用",
+      "RTA常用"
+    ],
     "icon": "icons/characters/mort.png",
     "skills": [
       {
