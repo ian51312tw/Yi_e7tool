@@ -74,6 +74,18 @@
 { "id": "", "name": "", "icon": "", "effect2": "2件套效果", "effect4": "4件套效果", "tags": [], "note": "" }
 ```
 
+### data/statusEffects.json（狀態效果字典，中程規劃，尚未建立，2026-07-28 定案 schema）
+```json
+{ "id": "confuse", "name": "迷惑", "type": "debuff", "description": "" }
+```
+用途：技能描述裡提到的效果（迷惑、命中率減少等）統一定義，UI 上點擊效果名稱可彈出說明，不用每個角色技能重複寫一次。優先度低於角色資料匯入（#1）跟隊伍紀錄功能（#2），尚未排入近期待辦。
+
+### data/equipment.json（裝備部位敘述，中程規劃，尚未建立，2026-07-28 定案 schema）
+```json
+{ "id": "", "name": "", "description": "" }
+```
+用途：個別裝備部位的描述文字。內容由使用者自行陸續手動補，不急，先備妥資料結構即可。優先度同上，尚未排入近期待辦。
+
 ### data/greetings.json（首頁招呼語，後台可管理）
 ```json
 { "text": "招呼語內容", "updatedAt": "YYYY-MM-DD" }
