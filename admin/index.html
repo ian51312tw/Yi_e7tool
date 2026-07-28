@@ -241,6 +241,20 @@
         </fieldset>
 
         <fieldset>
+          <legend>版本紀錄</legend>
+          <label>首次推出時間
+            <input type="date" id="char-release-date">
+          </label>
+          <div id="char-patches-list" class="editable-list"></div>
+          <div class="patch-input-row">
+            <input type="date" id="char-patch-date" placeholder="調整日期">
+            <input type="text" id="char-patch-note" placeholder="本次調整簡述">
+            <input type="url" id="char-patch-url" placeholder="STOVE 官方貼文連結（選填）">
+            <button type="button" id="btn-add-patch">新增</button>
+          </div>
+        </fieldset>
+
+        <fieldset>
           <legend>備註</legend>
           <textarea id="char-note" rows="3"></textarea>
         </fieldset>

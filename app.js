@@ -611,6 +611,66 @@ function renderSetRefs(ids) {
   return container;
 }
 
+// ---- 版本紀錄（角色/神器共用） ----
+function renderVersionHistorySection(versionHistory) {
+  const hasReleaseDate = !!versionHistory?.releaseDate;
+  const patches = versionHistory?.patches || [];
+  if (!hasReleaseDate && patches.length === 0) return null;
+
+  const wrap = document.createElement("div");
+  wrap.className = "version-history";
+
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "version-history-toggle";
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.innerHTML = '版本紀錄 <span class="version-history-caret">›</span>';
+
+  const body = document.createElement("div");
+  body.className = "version-history-body hidden";
+
+  if (hasReleaseDate) {
+    const releaseRow = document.createElement("div");
+    releaseRow.className = "version-history-row version-history-release";
+    releaseRow.textContent = `首次推出：${versionHistory.releaseDate}`;
+    body.appendChild(releaseRow);
+  }
+
+  const sortedPatches = [...patches].sort((a, b) => b.date.localeCompare(a.date));
+  for (const patch of sortedPatches) {
+    const row = document.createElement(patch.sourceUrl ? "a" : "div");
+    row.className = "version-history-row version-history-patch";
+    if (patch.sourceUrl) {
+      row.href = patch.sourceUrl;
+      row.target = "_blank";
+      row.rel = "noopener";
+    }
+
+    const date = document.createElement("span");
+    date.className = "version-history-patch-date";
+    date.textContent = patch.date;
+
+    const note = document.createElement("span");
+    note.className = "version-history-patch-note";
+    note.textContent = patch.note;
+
+    row.appendChild(date);
+    row.appendChild(note);
+    body.appendChild(row);
+  }
+
+  toggle.addEventListener("click", () => {
+    const expanded = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!expanded));
+    body.classList.toggle("hidden", expanded);
+    wrap.classList.toggle("expanded", !expanded);
+  });
+
+  wrap.appendChild(toggle);
+  wrap.appendChild(body);
+  return wrap;
+}
+
 function openModal(character) {
   modalContent.innerHTML = "";
 
@@ -629,6 +689,9 @@ function openModal(character) {
   titleBlock.appendChild(createTagsElement(character.tags));
   header.appendChild(titleBlock);
   modalContent.appendChild(header);
+
+  const versionHistoryEl = renderVersionHistorySection(character.versionHistory);
+  if (versionHistoryEl) modalContent.appendChild(versionHistoryEl);
 
   const sections = document.createElement("div");
   sections.className = "modal-sections";

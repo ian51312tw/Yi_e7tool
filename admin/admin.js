@@ -14,6 +14,7 @@ let pendingSetIcon = null;
 
 let currentTags = [];
 let currentGuides = [];
+let currentPatches = [];
 let currentImprintOpenSlots = new Set();
 const IMPRINT_SLOT_ORDER = ["上", "下", "前", "後"];
 
@@ -122,6 +123,29 @@ function refreshGuidesList() {
     currentGuides.splice(idx, 1);
     refreshGuidesList();
   });
+}
+
+function refreshPatchesList() {
+  const container = $("#char-patches-list");
+  container.innerHTML = "";
+  const sorted = [...currentPatches].sort((a, b) => b.date.localeCompare(a.date));
+  for (const patch of sorted) {
+    const row = document.createElement("div");
+    row.className = "editable-row";
+    const span = document.createElement("span");
+    span.textContent = patch.sourceUrl ? `${patch.date}｜${patch.note}｜${patch.sourceUrl}` : `${patch.date}｜${patch.note}`;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "×";
+    btn.addEventListener("click", () => {
+      const idx = currentPatches.indexOf(patch);
+      if (idx !== -1) currentPatches.splice(idx, 1);
+      refreshPatchesList();
+    });
+    row.appendChild(span);
+    row.appendChild(btn);
+    container.appendChild(row);
+  }
 }
 
 // ---------- 招呼語管理 ----------
@@ -496,6 +520,13 @@ function openCharacterForm(character) {
   currentGuides = [...(character?.buildGuides || [])];
   refreshGuidesList();
 
+  $("#char-release-date").value = character?.versionHistory?.releaseDate || "";
+  currentPatches = [...(character?.versionHistory?.patches || [])];
+  refreshPatchesList();
+  $("#char-patch-date").value = "";
+  $("#char-patch-note").value = "";
+  $("#char-patch-url").value = "";
+
   $("#char-note").value = character?.note || "";
 
   $("#btn-delete-character").classList.toggle("hidden", !character);
@@ -551,6 +582,12 @@ async function handleCharacterSubmit(e) {
     const recommendedArtifacts = $$("#char-artifact-checks input:checked").map((cb) => cb.value);
     const recommendedSets = $$("#char-set-checks input:checked").map((cb) => cb.value);
 
+    const releaseDate = $("#char-release-date").value.trim();
+    const versionHistory =
+      releaseDate || currentPatches.length > 0
+        ? { releaseDate, patches: [...currentPatches] }
+        : null;
+
     const character = {
       id,
       name: $("#char-name").value.trim(),
@@ -571,6 +608,7 @@ async function handleCharacterSubmit(e) {
       recommendedArtifacts,
       recommendedSets,
       buildGuides: [...currentGuides],
+      ...(versionHistory ? { versionHistory } : {}),
       note: $("#char-note").value.trim(),
     };
 
@@ -940,6 +978,21 @@ function initChipInputs() {
     }
   });
   $("#btn-add-greeting").addEventListener("click", submitGreetingInput);
+
+  $("#btn-add-patch").addEventListener("click", () => {
+    const date = $("#char-patch-date").value;
+    const note = $("#char-patch-note").value.trim();
+    const sourceUrl = $("#char-patch-url").value.trim();
+    if (!date || !note) {
+      showToast("請至少填寫調整日期與簡述", true);
+      return;
+    }
+    currentPatches.push({ date, note, ...(sourceUrl ? { sourceUrl } : {}) });
+    refreshPatchesList();
+    $("#char-patch-date").value = "";
+    $("#char-patch-note").value = "";
+    $("#char-patch-url").value = "";
+  });
 }
 
 function initFormClosers() {

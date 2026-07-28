@@ -923,6 +923,83 @@ main {
   font-style: italic;
 }
 
+.version-history {
+  margin-bottom: 1.25rem;
+}
+
+.version-history-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--color-accent-dark);
+  border-radius: 999px;
+  background: none;
+  color: var(--color-accent-dark);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.version-history-toggle:hover {
+  background: var(--color-surface-alt);
+}
+
+.version-history-caret {
+  transition: transform 0.15s ease;
+}
+
+.version-history.expanded .version-history-caret {
+  transform: rotate(90deg);
+}
+
+.version-history-body {
+  margin-top: 0.6rem;
+  border: 1px solid var(--color-card-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.version-history-body.hidden {
+  display: none;
+}
+
+.version-history-row {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--color-card-border);
+}
+
+.version-history-row:last-child {
+  border-bottom: none;
+}
+
+.version-history-release {
+  font-weight: bold;
+  color: var(--color-text);
+  background: var(--color-surface-alt);
+}
+
+a.version-history-patch {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.version-history-patch:hover {
+  background: var(--color-surface-alt);
+}
+
+.version-history-patch-date {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.version-history-patch-note {
+  color: var(--color-text);
+}
+
 /* ---- 更新訊息列表頁 ---- */
 .news-page {
   padding: 1.5rem;

@@ -562,6 +562,17 @@ fieldset legend {
   color: var(--color-highlight);
 }
 
+.patch-input-row {
+  display: grid;
+  grid-template-columns: 9rem 1fr 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.patch-input-row input {
+  width: 100%;
+}
+
 .form-actions {
   display: flex;
   justify-content: flex-end;
