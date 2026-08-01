@@ -7122,5 +7122,851 @@
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
     "availability": "常駐"
+  },
+  {
+    "id": "seaside-bellona",
+    "name": "海邊的維爾蘿娜",
+    "element": "寒氣",
+    "class": "射手",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/seaside-bellona.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "小心！",
+        "icon": "icons/skills/seaside-bellona/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "跟朋友一起來的",
+        "icon": "icons/skills/seaside-bellona/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "我警告過你了吧？",
+        "icon": "icons/skills/seaside-bellona/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "holiday-yufine",
+    "name": "度假風優芬妮",
+    "element": "火焰",
+    "class": "戰士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/holiday-yufine.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "一口吃掉，阿姆~♡",
+        "icon": "icons/skills/holiday-yufine/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "要不要一起吃呀？",
+        "icon": "icons/skills/holiday-yufine/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "優芬妮☆特製",
+        "icon": "icons/skills/holiday-yufine/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "fairytale-tenebria",
+    "name": "童話泰妮布里雅",
+    "element": "寒氣",
+    "class": "魔導士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/fairytale-tenebria.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "一對",
+        "icon": "icons/skills/fairytale-tenebria/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "萬用牌",
+        "icon": "icons/skills/fairytale-tenebria/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "茶會",
+        "icon": "icons/skills/fairytale-tenebria/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "summertime-iseria",
+    "name": "南國的伊賽麗亞",
+    "element": "火焰",
+    "class": "射手",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/summertime-iseria.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "你是犯人嗎？",
+        "icon": "icons/skills/summertime-iseria/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "試圖鎮壓。",
+        "icon": "icons/skills/summertime-iseria/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "花之劍！",
+        "icon": "icons/skills/summertime-iseria/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "summer-break-charlotte",
+    "name": "暑假夏綠蒂",
+    "element": "寒氣",
+    "class": "騎士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/summer-break-charlotte.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "有用的魚啊",
+        "icon": "icons/skills/summer-break-charlotte/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "大人的責任感",
+        "icon": "icons/skills/summer-break-charlotte/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "別再玩了，回去吧",
+        "icon": "icons/skills/summer-break-charlotte/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "lethe",
+    "name": "麗希",
+    "element": "寒氣",
+    "class": "戰士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/lethe.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "破浪",
+        "icon": "icons/skills/lethe/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "深海之夢",
+        "icon": "icons/skills/lethe/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "即刻凍結",
+        "icon": "icons/skills/lethe/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "ocean-breeze-luluca",
+    "name": "海洋香氣璐璐卡",
+    "element": "自然",
+    "class": "精靈師",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/ocean-breeze-luluca.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "歡迎點餐",
+        "icon": "icons/skills/ocean-breeze-luluca/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "要點什麼？",
+        "icon": "icons/skills/ocean-breeze-luluca/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "免費招待",
+        "icon": "icons/skills/ocean-breeze-luluca/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "midnight-gala-lilias",
+    "name": "夜宴莉莉亞斯",
+    "element": "自然",
+    "class": "盜賊",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/midnight-gala-lilias.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "凱拉，上！",
+        "icon": "icons/skills/midnight-gala-lilias/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "縝密計謀",
+        "icon": "icons/skills/midnight-gala-lilias/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "先發制人",
+        "icon": "icons/skills/midnight-gala-lilias/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "blooming-lidica",
+    "name": "花園麗迪卡",
+    "element": "自然",
+    "class": "盜賊",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/blooming-lidica.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "纏繞尖刺",
+        "icon": "icons/skills/blooming-lidica/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "誘惑香氣",
+        "icon": "icons/skills/blooming-lidica/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "歡愉果實",
+        "icon": "icons/skills/blooming-lidica/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "festive-eda",
+    "name": "慶典艾妲",
+    "element": "火焰",
+    "class": "魔導士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/festive-eda.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "好害羞",
+        "icon": "icons/skills/festive-eda/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "沒關係，不透的",
+        "icon": "icons/skills/festive-eda/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "我來試一試",
+        "icon": "icons/skills/festive-eda/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "tori",
+    "name": "兔菈玫",
+    "element": "火焰",
+    "class": "盜賊",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/tori.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "過激反應",
+        "icon": "icons/skills/tori/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "幻想盡頭的走秀",
+        "icon": "icons/skills/tori/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "傳達笨拙的真心",
+        "icon": "icons/skills/tori/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "argent-waves-hwayoung",
+    "name": "銀光海嘯和英",
+    "element": "寒氣",
+    "class": "盜賊",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/argent-waves-hwayoung.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "百烈腳",
+        "icon": "icons/skills/argent-waves-hwayoung/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "修羅再臨",
+        "icon": "icons/skills/argent-waves-hwayoung/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "銀色閃光",
+        "icon": "icons/skills/argent-waves-hwayoung/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "aram",
+    "name": "亞瀾",
+    "element": "火焰",
+    "class": "精靈師",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/aram.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "別動！",
+        "icon": "icons/skills/aram/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "海邊紀律",
+        "icon": "icons/skills/aram/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "迅速打撈",
+        "icon": "icons/skills/aram/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "hecate",
+    "name": "赫卡特",
+    "element": "自然",
+    "class": "戰士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/hecate.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "死神的鐮刀",
+        "icon": "icons/skills/hecate/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "死亡權能",
+        "icon": "icons/skills/hecate/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "無法逃避的死亡",
+        "icon": "icons/skills/hecate/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "swift-flagbearer-sigret",
+    "name": "疾速賽車手賽珂蘭特",
+    "element": "火焰",
+    "class": "盜賊",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/swift-flagbearer-sigret.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "揚旗一擊",
+        "icon": "icons/skills/swift-flagbearer-sigret/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "鎖定目標",
+        "icon": "icons/skills/swift-flagbearer-sigret/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "旗開得勝",
+        "icon": "icons/skills/swift-flagbearer-sigret/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "perfumer-byblis",
+    "name": "調香師維波里絲",
+    "element": "火焰",
+    "class": "精靈師",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/perfumer-byblis.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "玫瑰微風",
+        "icon": "icons/skills/perfumer-byblis/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "貝爾諾瓦的靈藥",
+        "icon": "icons/skills/perfumer-byblis/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "死亡氣息",
+        "icon": "icons/skills/perfumer-byblis/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "eye-of-the-abyss-fumyr",
+    "name": "深海之眼芙米爾",
+    "element": "自然",
+    "class": "魔導士",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/eye-of-the-abyss-fumyr.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "元素魔法",
+        "icon": "icons/skills/eye-of-the-abyss-fumyr/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "蔚藍絕望",
+        "icon": "icons/skills/eye-of-the-abyss-fumyr/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "深海之眼",
+        "icon": "icons/skills/eye-of-the-abyss-fumyr/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
+    "availability": "本家限定"
+  },
+  {
+    "id": "aube",
+    "name": "奧芙",
+    "element": "寒氣",
+    "class": "射手",
+    "rarity": 5,
+    "tags": [],
+    "icon": "icons/characters/aube.png",
+    "skills": [
+      {
+        "id": "skill1",
+        "name": "",
+        "icon": "icons/skills/aube/1.png",
+        "description": ""
+      },
+      {
+        "id": "skill2",
+        "name": "",
+        "icon": "icons/skills/aube/2.png",
+        "description": ""
+      },
+      {
+        "id": "skill3",
+        "name": "",
+        "icon": "icons/skills/aube/3.png",
+        "description": ""
+      }
+    ],
+    "imprint": {
+      "self": {
+        "statType": ""
+      },
+      "open": {
+        "statType": "",
+        "affectedSlots": []
+      }
+    },
+    "exclusiveWeapon": {
+      "available": false,
+      "description": ""
+    },
+    "recommendedArtifacts": [],
+    "recommendedSets": [],
+    "buildGuides": [],
+    "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完；角色太新STOVE尚未開放RTA對戰分析資料，技能名稱待人工補完",
+    "availability": "本家限定"
   }
 ]
