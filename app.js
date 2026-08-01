@@ -10,6 +10,7 @@ let setsById = new Map();
 let selectedRarities = new Set();
 let selectedElements = new Set();
 let selectedClasses = new Set();
+let selectedAvailability = new Set();
 let searchQuery = "";
 
 const THEME_STORAGE_KEY = "e7-theme";
@@ -74,6 +75,7 @@ const cardList = document.getElementById("card-list");
 const rarityFilterRow = document.getElementById("filter-rarity");
 const elementFilterRow = document.getElementById("filter-element");
 const classFilterRow = document.getElementById("filter-class");
+const availabilityFilterRow = document.getElementById("filter-availability");
 const modalOverlay = document.getElementById("modal-overlay");
 const modalContent = document.getElementById("modal-content");
 const modalClose = document.getElementById("modal-close");
@@ -140,10 +142,13 @@ function renderFilterChipRow(container, values, selectedSet, formatLabel, onTogg
   }
 }
 
+const AVAILABILITY_ORDER = ["常駐", "本家限定", "聯動限定"];
+
 function renderFilterChips() {
   const rarities = [...new Set(allCharacters.map((c) => c.rarity))].sort((a, b) => b - a);
   const elements = [...new Set(allCharacters.map((c) => c.element))].sort();
   const classes = [...new Set(allCharacters.map((c) => c.class))].sort();
+  const availabilities = AVAILABILITY_ORDER.filter((v) => allCharacters.some((c) => (c.availability || "常駐") === v));
 
   renderFilterChipRow(rarityFilterRow, rarities, selectedRarities, rarityLabel, (value) => {
     toggleInSet(selectedRarities, value, rarities.length);
@@ -169,6 +174,15 @@ function renderFilterChips() {
     applyFilters();
   }, () => {
     selectedClasses.clear();
+    renderFilterChips();
+    applyFilters();
+  });
+  renderFilterChipRow(availabilityFilterRow, availabilities, selectedAvailability, (v) => v, (value) => {
+    toggleInSet(selectedAvailability, value, availabilities.length);
+    renderFilterChips();
+    applyFilters();
+  }, () => {
+    selectedAvailability.clear();
     renderFilterChips();
     applyFilters();
   });
@@ -231,6 +245,7 @@ function renderCards(characters) {
     card.dataset.rarity = c.rarity;
     card.dataset.element = c.element;
     card.dataset.class = c.class;
+    card.dataset.availability = c.availability || "常駐";
     card.dataset.searchText = [c.name, ...(c.tags || [])].join(" ").toLowerCase();
 
     const cardMain = document.createElement("div");
@@ -243,10 +258,12 @@ function renderCards(characters) {
 
     const meta = document.createElement("div");
     meta.className = "meta";
+    const availability = c.availability || "常駐";
     meta.innerHTML = `
       <span class="meta-detail">屬性：${c.element}</span><br class="meta-detail">
       <span class="meta-detail">職業：${c.class}</span><br class="meta-detail">
       <span class="rarity">${"★".repeat(c.rarity)}</span>
+      ${availability !== "常駐" ? `<br><span class="availability-badge">${availability}</span>` : ""}
     `;
     cardMain.appendChild(meta);
 
@@ -269,7 +286,7 @@ function renderCards(characters) {
 
 function applyFilters() {
   const cards = cardList.querySelectorAll(".card");
-  const hasActiveFilter = selectedRarities.size > 0 || selectedElements.size > 0 || selectedClasses.size > 0 || !!searchQuery;
+  const hasActiveFilter = selectedRarities.size > 0 || selectedElements.size > 0 || selectedClasses.size > 0 || selectedAvailability.size > 0 || !!searchQuery;
 
   let matchCount = 0;
   let visibleCount = 0;
@@ -278,8 +295,9 @@ function applyFilters() {
     const matchRarity = selectedRarities.size === 0 || [...selectedRarities].some((v) => String(v) === card.dataset.rarity);
     const matchElement = selectedElements.size === 0 || selectedElements.has(card.dataset.element);
     const matchClass = selectedClasses.size === 0 || selectedClasses.has(card.dataset.class);
+    const matchAvailability = selectedAvailability.size === 0 || selectedAvailability.has(card.dataset.availability);
     const matchSearch = fuzzyMatchAny(searchQuery, card.dataset.searchText);
-    const matches = matchRarity && matchElement && matchClass && matchSearch;
+    const matches = matchRarity && matchElement && matchClass && matchAvailability && matchSearch;
 
     // 沒有套用任何篩選/搜尋時，才受「載入更多」的顯示上限限制；
     // 只要有篩選/搜尋在跑，一律顯示全部符合的結果，不受限。
@@ -679,11 +697,13 @@ function openModal(character) {
   header.appendChild(createIconElement(character, "icon-modal"));
 
   const titleBlock = document.createElement("div");
+  const modalAvailability = character.availability || "常駐";
   titleBlock.innerHTML = `
     <h2>${character.name}</h2>
     <div class="meta">
       屬性：${character.element}｜職業：${character.class}<br>
       <span class="rarity">${"★".repeat(character.rarity)}</span>
+      ${modalAvailability !== "常駐" ? `<span class="availability-badge">${modalAvailability}</span>` : ""}
     </div>
   `;
   titleBlock.appendChild(createTagsElement(character.tags));

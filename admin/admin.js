@@ -489,6 +489,7 @@ function openCharacterForm(character) {
   $("#char-element").value = character?.element || "";
   $("#char-class").value = character?.class || "";
   $("#char-rarity").value = character?.rarity || 5;
+  $("#char-availability").value = character?.availability || "常駐";
 
   currentTags = [...(character?.tags || [])];
   refreshTagChips();
@@ -594,6 +595,7 @@ async function handleCharacterSubmit(e) {
       element: $("#char-element").value.trim(),
       class: $("#char-class").value.trim(),
       rarity: Number($("#char-rarity").value),
+      availability: $("#char-availability").value,
       tags: [...currentTags],
       icon: iconPath,
       skills,
