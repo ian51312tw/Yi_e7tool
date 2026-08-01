@@ -45,20 +45,6 @@
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
     "availability": "常駐",
-    "versionHistory": {
-      "releaseDate": "2018-11-07",
-      "patches": [
-        {
-          "date": "2024-09-05",
-          "note": "（假資料）技能3傷害倍率提升",
-          "sourceUrl": "https://page.onstove.com/epicseven/global/view/EXAMPLE1"
-        },
-        {
-          "date": "2022-03-15",
-          "note": "（假資料）被動觸發條件調整"
-        }
-      ]
-    },
     "englishName": "Ras"
   },
   {
@@ -109,16 +95,6 @@
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
     "availability": "常駐",
-    "versionHistory": {
-      "releaseDate": "2019-06-13",
-      "patches": [
-        {
-          "date": "2023-12-01",
-          "note": "（假資料）技能2冷卻時間縮短",
-          "sourceUrl": "https://page.onstove.com/epicseven/global/view/EXAMPLE2"
-        }
-      ]
-    },
     "englishName": "Cecilia"
   },
   {
@@ -263,10 +239,6 @@
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
     "availability": "常駐",
-    "versionHistory": {
-      "releaseDate": "2021-04-22",
-      "patches": []
-    },
     "englishName": "Kise"
   },
   {
