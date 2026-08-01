@@ -921,7 +921,14 @@ main {
 }
 
 .modal-header h2 {
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.2rem;
+}
+
+.modal-english-name {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  font-style: italic;
 }
 
 .modal-sections section {

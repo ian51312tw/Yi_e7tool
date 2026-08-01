@@ -706,6 +706,7 @@ function openModal(character) {
   const modalAvailability = character.availability || "常駐";
   titleBlock.innerHTML = `
     <h2>${character.name}</h2>
+    ${character.englishName ? `<p class="modal-english-name">${character.englishName}</p>` : ""}
     <div class="meta">
       屬性：${character.element}｜職業：${character.class}<br>
       <span class="rarity">${"★".repeat(character.rarity)}</span>

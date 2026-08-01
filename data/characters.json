@@ -44,7 +44,22 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "versionHistory": {
+      "releaseDate": "2018-11-07",
+      "patches": [
+        {
+          "date": "2024-09-05",
+          "note": "（假資料）技能3傷害倍率提升",
+          "sourceUrl": "https://page.onstove.com/epicseven/global/view/EXAMPLE1"
+        },
+        {
+          "date": "2022-03-15",
+          "note": "（假資料）被動觸發條件調整"
+        }
+      ]
+    },
+    "englishName": "Ras"
   },
   {
     "id": "cecilia",
@@ -93,7 +108,18 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "versionHistory": {
+      "releaseDate": "2019-06-13",
+      "patches": [
+        {
+          "date": "2023-12-01",
+          "note": "（假資料）技能2冷卻時間縮短",
+          "sourceUrl": "https://page.onstove.com/epicseven/global/view/EXAMPLE2"
+        }
+      ]
+    },
+    "englishName": "Cecilia"
   },
   {
     "id": "rose",
@@ -140,7 +166,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rose"
   },
   {
     "id": "silk",
@@ -187,7 +214,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Silk"
   },
   {
     "id": "kise",
@@ -234,7 +262,12 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "versionHistory": {
+      "releaseDate": "2021-04-22",
+      "patches": []
+    },
+    "englishName": "Kise"
   },
   {
     "id": "vildred",
@@ -286,7 +319,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Vildred"
   },
   {
     "id": "armin",
@@ -333,7 +367,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Armin"
   },
   {
     "id": "charlotte",
@@ -380,7 +415,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Charlotte"
   },
   {
     "id": "zerato",
@@ -427,7 +463,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Zerato"
   },
   {
     "id": "karin",
@@ -474,7 +511,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Karin"
   },
   {
     "id": "corvus",
@@ -521,7 +559,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Corvus"
   },
   {
     "id": "cartuja",
@@ -568,7 +607,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Cartuja"
   },
   {
     "id": "cidd",
@@ -615,7 +655,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Cidd"
   },
   {
     "id": "baal-and-sezan",
@@ -662,7 +703,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Baal & Sezan"
   },
   {
     "id": "yufine",
@@ -709,7 +751,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Yufine"
   },
   {
     "id": "achates",
@@ -756,7 +799,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Achates"
   },
   {
     "id": "aither",
@@ -803,7 +847,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Aither"
   },
   {
     "id": "ravi",
@@ -850,7 +895,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ravi"
   },
   {
     "id": "schuri",
@@ -897,7 +943,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Schuri"
   },
   {
     "id": "dingo",
@@ -944,7 +991,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Dingo"
   },
   {
     "id": "ruele-of-light",
@@ -991,7 +1039,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ruele of Light"
   },
   {
     "id": "kayron",
@@ -1038,7 +1087,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kayron"
   },
   {
     "id": "iseria",
@@ -1085,7 +1135,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Iseria"
   },
   {
     "id": "maya",
@@ -1132,7 +1183,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Maya"
   },
   {
     "id": "aramintha",
@@ -1179,7 +1231,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Aramintha"
   },
   {
     "id": "vivian",
@@ -1226,7 +1279,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Vivian"
   },
   {
     "id": "genesis-ras",
@@ -1280,7 +1334,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Genesis Ras"
   },
   {
     "id": "helga",
@@ -1327,7 +1382,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Helga"
   },
   {
     "id": "falconer-kluri",
@@ -1374,7 +1430,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Falconer Kluri"
   },
   {
     "id": "adventurer-ras",
@@ -1421,7 +1478,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Adventurer Ras"
   },
   {
     "id": "sealed-eye-surin",
@@ -1468,7 +1526,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sealed Eye Surin"
   },
   {
     "id": "charles",
@@ -1517,7 +1576,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Charles"
   },
   {
     "id": "clarissa",
@@ -1564,7 +1624,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Clarissa"
   },
   {
     "id": "leo",
@@ -1611,7 +1672,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Leo"
   },
   {
     "id": "yuna",
@@ -1658,7 +1720,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Yuna"
   },
   {
     "id": "lots",
@@ -1705,7 +1768,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lots"
   },
   {
     "id": "coli",
@@ -1752,7 +1816,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Coli"
   },
   {
     "id": "straze",
@@ -1799,7 +1864,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Straze"
   },
   {
     "id": "purrgis",
@@ -1846,7 +1912,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Purrgis"
   },
   {
     "id": "crozet",
@@ -1893,7 +1960,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Crozet"
   },
   {
     "id": "dominiel",
@@ -1940,7 +2008,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Dominiel"
   },
   {
     "id": "sez",
@@ -1987,7 +2056,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sez"
   },
   {
     "id": "haste",
@@ -2034,7 +2104,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Haste"
   },
   {
     "id": "serila",
@@ -2081,7 +2152,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Serila"
   },
   {
     "id": "tywin",
@@ -2128,7 +2200,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tywin"
   },
   {
     "id": "romann",
@@ -2175,7 +2248,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Romann"
   },
   {
     "id": "mui",
@@ -2222,7 +2296,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mui"
   },
   {
     "id": "lidica",
@@ -2271,7 +2346,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lidica"
   },
   {
     "id": "ken",
@@ -2318,7 +2394,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ken"
   },
   {
     "id": "chloe",
@@ -2365,7 +2442,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Chloe"
   },
   {
     "id": "tenebria",
@@ -2412,7 +2490,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tenebria"
   },
   {
     "id": "basar",
@@ -2459,7 +2538,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Basar"
   },
   {
     "id": "rin",
@@ -2506,7 +2586,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rin"
   },
   {
     "id": "jenua",
@@ -2553,7 +2634,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Jenua"
   },
   {
     "id": "schniel",
@@ -2600,7 +2682,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Schniel"
   },
   {
     "id": "angelica",
@@ -2647,7 +2730,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Angelica"
   },
   {
     "id": "surin",
@@ -2694,7 +2778,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Surin"
   },
   {
     "id": "luna",
@@ -2741,7 +2826,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Luna"
   },
   {
     "id": "tamarinne",
@@ -2788,7 +2874,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tamarinne"
   },
   {
     "id": "ludwig",
@@ -2835,7 +2922,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ludwig"
   },
   {
     "id": "krau",
@@ -2882,7 +2970,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Krau"
   },
   {
     "id": "mercedes",
@@ -2929,7 +3018,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mercedes"
   },
   {
     "id": "bellona",
@@ -2976,7 +3066,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Bellona"
   },
   {
     "id": "sigret",
@@ -3023,7 +3114,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sigret"
   },
   {
     "id": "kawerik",
@@ -3070,7 +3162,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kawerik"
   },
   {
     "id": "violet",
@@ -3117,7 +3210,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Violet"
   },
   {
     "id": "diene",
@@ -3164,7 +3258,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Diene"
   },
   {
     "id": "cermia",
@@ -3211,7 +3306,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Cermia"
   },
   {
     "id": "pavel",
@@ -3258,7 +3354,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Pavel"
   },
   {
     "id": "cerise",
@@ -3305,7 +3402,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Cerise"
   },
   {
     "id": "luluca",
@@ -3352,7 +3450,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Luluca"
   },
   {
     "id": "zeno",
@@ -3403,7 +3502,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Zeno"
   },
   {
     "id": "khawazu",
@@ -3450,7 +3550,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Khawazu"
   },
   {
     "id": "khawana",
@@ -3497,7 +3598,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Khawana"
   },
   {
     "id": "furious",
@@ -3544,7 +3646,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Furious"
   },
   {
     "id": "lilias",
@@ -3591,7 +3694,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lilias"
   },
   {
     "id": "ray",
@@ -3638,7 +3742,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ray"
   },
   {
     "id": "elena",
@@ -3685,7 +3790,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Elena"
   },
   {
     "id": "sol",
@@ -3732,7 +3838,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sol"
   },
   {
     "id": "baiken",
@@ -3779,7 +3886,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Baiken"
   },
   {
     "id": "dizzy",
@@ -3826,7 +3934,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Dizzy"
   },
   {
     "id": "lilibet",
@@ -3873,7 +3982,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lilibet"
   },
   {
     "id": "melissa",
@@ -3920,7 +4030,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Melissa"
   },
   {
     "id": "bomb-model-kanna",
@@ -3967,7 +4078,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Bomb Model Kanna"
   },
   {
     "id": "command-model-laika",
@@ -4014,7 +4126,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Command Model Laika"
   },
   {
     "id": "alencia",
@@ -4061,7 +4174,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Alencia"
   },
   {
     "id": "choux",
@@ -4108,7 +4222,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Choux"
   },
   {
     "id": "roana",
@@ -4155,7 +4270,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Roana"
   },
   {
     "id": "celine",
@@ -4202,7 +4318,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Celine"
   },
   {
     "id": "mort",
@@ -4254,7 +4371,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mort"
   },
   {
     "id": "elphelt",
@@ -4301,7 +4419,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Elphelt"
   },
   {
     "id": "senya",
@@ -4348,7 +4467,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Senya"
   },
   {
     "id": "kizuna-ai",
@@ -4395,7 +4515,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kizuna AI"
   },
   {
     "id": "ervalen",
@@ -4442,7 +4563,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ervalen"
   },
   {
     "id": "landy",
@@ -4489,7 +4611,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Landy"
   },
   {
     "id": "flan",
@@ -4536,7 +4659,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Flan"
   },
   {
     "id": "eda",
@@ -4583,7 +4707,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Eda"
   },
   {
     "id": "politis",
@@ -4630,7 +4755,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Politis"
   },
   {
     "id": "ilynav",
@@ -4677,7 +4803,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ilynav"
   },
   {
     "id": "rem",
@@ -4724,7 +4851,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rem"
   },
   {
     "id": "ram",
@@ -4771,7 +4899,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ram"
   },
   {
     "id": "emilia",
@@ -4818,7 +4947,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Emilia"
   },
   {
     "id": "belian",
@@ -4865,7 +4995,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Belian"
   },
   {
     "id": "ran",
@@ -4912,7 +5043,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ran"
   },
   {
     "id": "zahhak",
@@ -4959,7 +5091,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Zahhak"
   },
   {
     "id": "rimuru",
@@ -5006,7 +5139,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rimuru"
   },
   {
     "id": "milim",
@@ -5053,7 +5187,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Milim"
   },
   {
     "id": "shuna",
@@ -5100,7 +5235,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shuna"
   },
   {
     "id": "arunka",
@@ -5147,7 +5283,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Arunka"
   },
   {
     "id": "peira",
@@ -5194,7 +5331,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Peira"
   },
   {
     "id": "lua",
@@ -5241,7 +5379,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lua"
   },
   {
     "id": "taeyou",
@@ -5288,7 +5427,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Taeyou"
   },
   {
     "id": "hwayoung",
@@ -5335,7 +5475,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Hwayoung"
   },
   {
     "id": "aria",
@@ -5382,7 +5523,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Aria"
   },
   {
     "id": "jack-o",
@@ -5429,7 +5571,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Jack-O'"
   },
   {
     "id": "yulha",
@@ -5476,7 +5619,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Yulha"
   },
   {
     "id": "sharun",
@@ -5523,7 +5667,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sharun"
   },
   {
     "id": "zio",
@@ -5570,7 +5715,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Zio"
   },
   {
     "id": "edward-elric",
@@ -5617,7 +5763,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Edward Elric"
   },
   {
     "id": "roy-mustang",
@@ -5664,7 +5811,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Roy Mustang"
   },
   {
     "id": "riza-hawkeye",
@@ -5711,7 +5859,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Riza Hawkeye"
   },
   {
     "id": "ae-karina",
@@ -5758,7 +5907,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "聯動限定"
+    "availability": "聯動限定",
+    "englishName": "ae-KARINA"
   },
   {
     "id": "ae-giselle",
@@ -5805,7 +5955,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "聯動限定"
+    "availability": "聯動限定",
+    "englishName": "ae-GISELLE"
   },
   {
     "id": "ae-winter",
@@ -5852,7 +6003,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "聯動限定"
+    "availability": "聯動限定",
+    "englishName": "ae-WINTER"
   },
   {
     "id": "ae-ningning",
@@ -5899,7 +6051,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "聯動限定"
+    "availability": "聯動限定",
+    "englishName": "ae-NINGNING"
   },
   {
     "id": "beehoo",
@@ -5946,7 +6099,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Beehoo"
   },
   {
     "id": "eligos",
@@ -5993,7 +6147,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Eligos"
   },
   {
     "id": "amid",
@@ -6040,7 +6195,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Amid"
   },
   {
     "id": "abigail",
@@ -6087,7 +6243,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Abigail"
   },
   {
     "id": "brieg",
@@ -6134,7 +6291,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Brieg"
   },
   {
     "id": "benimaru",
@@ -6181,7 +6339,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Benimaru"
   },
   {
     "id": "fumyr",
@@ -6228,7 +6387,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Fumyr"
   },
   {
     "id": "elvira",
@@ -6275,7 +6435,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Elvira"
   },
   {
     "id": "veronica",
@@ -6322,7 +6483,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Veronica"
   },
   {
     "id": "nahkwol",
@@ -6369,7 +6531,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Nahkwol"
   },
   {
     "id": "kane",
@@ -6416,7 +6579,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kane"
   },
   {
     "id": "harsetti",
@@ -6463,7 +6627,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Harsetti"
   },
   {
     "id": "byblis",
@@ -6510,7 +6675,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Byblis"
   },
   {
     "id": "ainz-ooal-gown",
@@ -6557,7 +6723,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ainz Ooal Gown"
   },
   {
     "id": "albedo",
@@ -6604,7 +6771,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Albedo"
   },
   {
     "id": "shalltear",
@@ -6651,7 +6819,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shalltear"
   },
   {
     "id": "fenris",
@@ -6698,7 +6867,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Fenris"
   },
   {
     "id": "laia",
@@ -6745,7 +6915,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Laia"
   },
   {
     "id": "birgitta",
@@ -6792,7 +6963,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Birgitta"
   },
   {
     "id": "immortal-wukong",
@@ -6839,7 +7011,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Immortal Wukong"
   },
   {
     "id": "young-senya",
@@ -6886,7 +7059,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Young Senya"
   },
   {
     "id": "frida",
@@ -6933,7 +7107,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Frida"
   },
   {
     "id": "victorika",
@@ -6980,7 +7155,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Victorika"
   },
   {
     "id": "rinak",
@@ -7027,7 +7203,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Rinak"
   },
   {
     "id": "robin",
@@ -7074,7 +7251,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Robin"
   },
   {
     "id": "fenne",
@@ -7121,7 +7299,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Fenne"
   },
   {
     "id": "seaside-bellona",
@@ -7168,7 +7347,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Seaside Bellona"
   },
   {
     "id": "holiday-yufine",
@@ -7215,7 +7395,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Holiday Yufine"
   },
   {
     "id": "fairytale-tenebria",
@@ -7262,7 +7443,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Fairytale Tenebria"
   },
   {
     "id": "summertime-iseria",
@@ -7309,7 +7491,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Summertime Iseria"
   },
   {
     "id": "summer-break-charlotte",
@@ -7356,7 +7539,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Summer Break Charlotte"
   },
   {
     "id": "lethe",
@@ -7403,7 +7587,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Lethe"
   },
   {
     "id": "ocean-breeze-luluca",
@@ -7450,7 +7635,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Ocean Breeze Luluca"
   },
   {
     "id": "midnight-gala-lilias",
@@ -7497,7 +7683,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Midnight Gala Lilias"
   },
   {
     "id": "blooming-lidica",
@@ -7544,7 +7731,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Blooming Lidica"
   },
   {
     "id": "festive-eda",
@@ -7591,7 +7779,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Festive Eda"
   },
   {
     "id": "tori",
@@ -7638,7 +7827,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Tori"
   },
   {
     "id": "argent-waves-hwayoung",
@@ -7685,7 +7875,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Argent Waves Hwayoung"
   },
   {
     "id": "aram",
@@ -7732,7 +7923,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Aram"
   },
   {
     "id": "hecate",
@@ -7779,7 +7971,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Hecate"
   },
   {
     "id": "swift-flagbearer-sigret",
@@ -7826,7 +8019,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Swift Flagbearer Sigret"
   },
   {
     "id": "perfumer-byblis",
@@ -7873,7 +8067,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Perfumer Byblis"
   },
   {
     "id": "eye-of-the-abyss-fumyr",
@@ -7920,7 +8115,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Eye of the Abyss Fumyr"
   },
   {
     "id": "aube",
@@ -7967,7 +8163,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完；角色太新STOVE尚未開放RTA對戰分析資料，技能名稱待人工補完",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Aube"
   },
   {
     "id": "frieren",
@@ -8014,7 +8211,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Frieren"
   },
   {
     "id": "fern",
@@ -8061,7 +8259,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Fern"
   },
   {
     "id": "stark",
@@ -8108,7 +8307,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Stark"
   },
   {
     "id": "setsuka",
@@ -8155,7 +8355,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Setsuka"
   },
   {
     "id": "saria",
@@ -8202,7 +8403,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Saria"
   },
   {
     "id": "aki",
@@ -8249,7 +8451,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Aki"
   },
   {
     "id": "ruiza",
@@ -8296,7 +8499,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ruiza"
   },
   {
     "id": "ivana",
@@ -8343,7 +8547,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ivana"
   },
   {
     "id": "estelle",
@@ -8390,7 +8595,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Estelle"
   },
   {
     "id": "fallen-cecilia",
@@ -8437,7 +8643,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Fallen Cecilia"
   },
   {
     "id": "shadow-rose",
@@ -8484,7 +8691,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shadow Rose"
   },
   {
     "id": "wanderer-silk",
@@ -8531,7 +8739,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Wanderer Silk"
   },
   {
     "id": "celestial-mercedes",
@@ -8578,7 +8787,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Celestial Mercedes"
   },
   {
     "id": "judge-kise",
@@ -8625,7 +8835,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Judge Kise"
   },
   {
     "id": "arbiter-vildred",
@@ -8672,7 +8883,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Arbiter Vildred"
   },
   {
     "id": "crimson-armin",
@@ -8719,7 +8931,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Crimson Armin"
   },
   {
     "id": "little-queen-charlotte",
@@ -8766,7 +8979,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Little Queen Charlotte"
   },
   {
     "id": "champion-zerato",
@@ -8813,7 +9027,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Champion Zerato"
   },
   {
     "id": "blood-blade-karin",
@@ -8860,7 +9075,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Blood Blade Karin"
   },
   {
     "id": "dark-corvus",
@@ -8907,7 +9123,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Dark Corvus"
   },
   {
     "id": "assassin-cartuja",
@@ -8954,7 +9171,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Assassin Cartuja"
   },
   {
     "id": "assassin-cidd",
@@ -9001,7 +9219,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Assassin Cidd"
   },
   {
     "id": "sage-baal-and-sezan",
@@ -9048,7 +9267,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sage Baal & Sezan"
   },
   {
     "id": "abyssal-yufine",
@@ -9095,7 +9315,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Abyssal Yufine"
   },
   {
     "id": "shooting-star-achates",
@@ -9142,7 +9363,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shooting Star Achates"
   },
   {
     "id": "guider-aither",
@@ -9189,7 +9411,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Guider Aither"
   },
   {
     "id": "apocalypse-ravi",
@@ -9236,7 +9459,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Apocalypse Ravi"
   },
   {
     "id": "watcher-schuri",
@@ -9283,7 +9507,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Watcher Schuri"
   },
   {
     "id": "blaze-dingo",
@@ -9330,7 +9555,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Blaze Dingo"
   },
   {
     "id": "destina",
@@ -9377,7 +9603,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Destina"
   },
   {
     "id": "twisted-eidolon-kayron",
@@ -9424,7 +9651,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Twisted Eidolon Kayron"
   },
   {
     "id": "briar-witch-iseria",
@@ -9471,7 +9699,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Briar Witch Iseria"
   },
   {
     "id": "closer-charles",
@@ -9518,7 +9747,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Closer Charles"
   },
   {
     "id": "kitty-clarissa",
@@ -9565,7 +9795,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kitty Clarissa"
   },
   {
     "id": "roaming-warrior-leo",
@@ -9612,7 +9843,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Roaming Warrior Leo"
   },
   {
     "id": "auxiliary-lots",
@@ -9659,7 +9891,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Auxiliary Lots"
   },
   {
     "id": "fighter-maya",
@@ -9706,7 +9939,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Fighter Maya"
   },
   {
     "id": "assassin-coli",
@@ -9753,7 +9987,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Assassin Coli"
   },
   {
     "id": "general-purrgis",
@@ -9800,7 +10035,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "General Purrgis"
   },
   {
     "id": "troublemaker-crozet",
@@ -9847,7 +10083,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Troublemaker Crozet"
   },
   {
     "id": "challenger-dominiel",
@@ -9894,7 +10131,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Challenger Dominiel"
   },
   {
     "id": "specimen-sez",
@@ -9941,7 +10179,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Specimen Sez"
   },
   {
     "id": "blood-moon-haste",
@@ -9988,7 +10227,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Blood Moon Haste"
   },
   {
     "id": "ambitious-tywin",
@@ -10035,7 +10275,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ambitious Tywin"
   },
   {
     "id": "benevolent-romann",
@@ -10082,7 +10323,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Benevolent Romann"
   },
   {
     "id": "faithless-lidica",
@@ -10129,7 +10371,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Faithless Lidica"
   },
   {
     "id": "martial-artist-ken",
@@ -10176,7 +10419,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Martial Artist Ken"
   },
   {
     "id": "silver-blade-aramintha",
@@ -10223,7 +10467,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Silver Blade Aramintha"
   },
   {
     "id": "maid-chloe",
@@ -10270,7 +10515,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Maid Chloe"
   },
   {
     "id": "specter-tenebria",
@@ -10317,7 +10563,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Specter Tenebria"
   },
   {
     "id": "desert-jewel-basar",
@@ -10364,7 +10611,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Desert Jewel Basar"
   },
   {
     "id": "crescent-moon-rin",
@@ -10411,7 +10659,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Crescent Moon Rin"
   },
   {
     "id": "sinful-angelica",
@@ -10458,7 +10707,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sinful Angelica"
   },
   {
     "id": "tempest-surin",
@@ -10505,7 +10755,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tempest Surin"
   },
   {
     "id": "new-moon-luna",
@@ -10552,7 +10803,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "New Moon Luna"
   },
   {
     "id": "eternal-wanderer-ludwig",
@@ -10599,7 +10851,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Eternal Wanderer Ludwig"
   },
   {
     "id": "last-rider-krau",
@@ -10646,7 +10899,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Last Rider Krau"
   },
   {
     "id": "lone-crescent-bellona",
@@ -10693,7 +10947,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lone Crescent Bellona"
   },
   {
     "id": "operator-sigret",
@@ -10740,7 +10995,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Operator Sigret"
   },
   {
     "id": "mediator-kawerik",
@@ -10787,7 +11043,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mediator Kawerik"
   },
   {
     "id": "remnant-violet",
@@ -10834,7 +11091,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Remnant Violet"
   },
   {
     "id": "shepherd-of-the-dark-diene",
@@ -10881,7 +11139,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shepherd of the Dark Diene"
   },
   {
     "id": "lionheart-cermia",
@@ -10928,7 +11187,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lionheart Cermia"
   },
   {
     "id": "commander-pavel",
@@ -10975,7 +11235,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Commander Pavel"
   },
   {
     "id": "top-model-luluca",
@@ -11022,7 +11283,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Top Model Luluca"
   },
   {
     "id": "inferno-khawazu",
@@ -11069,7 +11331,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Inferno Khawazu"
   },
   {
     "id": "great-chief-khawana",
@@ -11116,7 +11379,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Great Chief Khawana"
   },
   {
     "id": "peacemaker-furious",
@@ -11163,7 +11427,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Peacemaker Furious"
   },
   {
     "id": "sylvan-sage-vivian",
@@ -11210,7 +11475,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sylvan Sage Vivian"
   },
   {
     "id": "conqueror-lilias",
@@ -11257,7 +11523,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Conqueror Lilias"
   },
   {
     "id": "death-dealer-ray",
@@ -11304,7 +11571,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Death Dealer Ray"
   },
   {
     "id": "astromancer-elena",
@@ -11351,7 +11619,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Astromancer Elena"
   },
   {
     "id": "designer-lilibet",
@@ -11398,7 +11667,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Designer Lilibet"
   },
   {
     "id": "architect-laika",
@@ -11445,7 +11715,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Architect Laika"
   },
   {
     "id": "urban-shadow-choux",
@@ -11492,7 +11763,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Urban Shadow Choux"
   },
   {
     "id": "requiem-roana",
@@ -11539,7 +11811,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Requiem Roana"
   },
   {
     "id": "spirit-eye-celine",
@@ -11586,7 +11859,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Spirit Eye Celine"
   },
   {
     "id": "dragon-bride-senya",
@@ -11633,7 +11907,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Dragon Bride Senya"
   },
   {
     "id": "navy-captain-landy",
@@ -11680,7 +11955,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Navy Captain Landy"
   },
   {
     "id": "pirate-captain-flan",
@@ -11727,7 +12003,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Pirate Captain Flan"
   },
   {
     "id": "solitaria-of-the-snow",
@@ -11774,7 +12051,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Solitaria of the Snow"
   },
   {
     "id": "sea-phantom-politis",
@@ -11821,7 +12099,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sea Phantom Politis"
   },
   {
     "id": "empyrean-ilynav",
@@ -11868,7 +12147,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Empyrean Ilynav"
   },
   {
     "id": "boss-arunka",
@@ -11915,7 +12195,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Boss Arunka"
   },
   {
     "id": "lone-wolf-peira",
@@ -11962,7 +12243,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lone Wolf Peira"
   },
   {
     "id": "hellion-lua",
@@ -12009,7 +12291,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Hellion Lua"
   },
   {
     "id": "successor-taeyou",
@@ -12056,7 +12339,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Successor Taeyou"
   },
   {
     "id": "bystander-hwayoung",
@@ -12103,7 +12387,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Bystander Hwayoung"
   },
   {
     "id": "disciplinary-prefect-aria",
@@ -12150,7 +12435,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Disciplinary Prefect Aria"
   },
   {
     "id": "school-nurse-yulha",
@@ -12197,7 +12483,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "School Nurse Yulha"
   },
   {
     "id": "dragon-king-sharun",
@@ -12244,7 +12531,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Dragon King Sharun"
   },
   {
     "id": "tidal-rift-elvira",
@@ -12291,7 +12579,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完；角色太新STOVE尚未開放RTA對戰分析資料，技能名稱待人工補完",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tidal Rift Elvira"
   },
   {
     "id": "new-kid-adin",
@@ -12338,7 +12627,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "New Kid Adin"
   },
   {
     "id": "notos",
@@ -12385,7 +12675,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Notos"
   },
   {
     "id": "salome",
@@ -12432,7 +12723,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Salome"
   },
   {
     "id": "rhianna-and-luciella",
@@ -12479,7 +12771,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rhianna and Luciella"
   },
   {
     "id": "butcher-corps-inquisitor",
@@ -12526,7 +12819,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Butcher Corps Inquisitor"
   },
   {
     "id": "taranor-royal-guard",
@@ -12573,7 +12867,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Taranor Royal Guard"
   },
   {
     "id": "kluri",
@@ -12620,7 +12915,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kluri"
   },
   {
     "id": "arowell",
@@ -12667,7 +12963,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Arowell"
   },
   {
     "id": "pyllis",
@@ -12714,7 +13011,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Pyllis"
   },
   {
     "id": "bask",
@@ -12761,7 +13059,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Bask"
   },
   {
     "id": "judith",
@@ -12808,7 +13107,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Judith"
   },
   {
     "id": "alexa",
@@ -12855,7 +13155,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Alexa"
   },
   {
     "id": "roozid",
@@ -12902,7 +13203,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Roozid"
   },
   {
     "id": "mirsa",
@@ -12949,7 +13251,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mirsa"
   },
   {
     "id": "sven",
@@ -12996,7 +13299,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sven"
   },
   {
     "id": "tieria",
@@ -13043,7 +13347,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tieria"
   },
   {
     "id": "enott",
@@ -13090,7 +13395,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Enott"
   },
   {
     "id": "gunther",
@@ -13137,7 +13443,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Gunther"
   },
   {
     "id": "church-of-ilryos-axe",
@@ -13184,7 +13491,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Church of Ilryos Axe"
   },
   {
     "id": "free-spirit-tieria",
@@ -13231,7 +13539,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Free Spirit Tieria"
   },
   {
     "id": "azalea",
@@ -13278,7 +13587,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Azalea"
   },
   {
     "id": "taranor-guard",
@@ -13325,7 +13635,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Taranor Guard"
   },
   {
     "id": "mucacha",
@@ -13372,7 +13683,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mucacha"
   },
   {
     "id": "rikoris",
@@ -13419,7 +13731,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rikoris"
   },
   {
     "id": "lorina",
@@ -13466,7 +13779,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lorina"
   },
   {
     "id": "hazel",
@@ -13513,7 +13827,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Hazel"
   },
   {
     "id": "montmorancy",
@@ -13560,7 +13875,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Montmorancy"
   },
   {
     "id": "adlay",
@@ -13607,7 +13923,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Adlay"
   },
   {
     "id": "doris",
@@ -13654,7 +13971,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Doris"
   },
   {
     "id": "otillie",
@@ -13701,7 +14019,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Otillie"
   },
   {
     "id": "carrot",
@@ -13748,7 +14067,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Carrot"
   },
   {
     "id": "jena",
@@ -13795,7 +14115,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Jena"
   },
   {
     "id": "jecht",
@@ -13842,7 +14163,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Jecht"
   },
   {
     "id": "elson",
@@ -13889,7 +14211,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Elson"
   },
   {
     "id": "hurado",
@@ -13936,7 +14259,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Hurado"
   },
   {
     "id": "nemunas",
@@ -13983,7 +14307,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Nemunas"
   },
   {
     "id": "rima",
@@ -14030,7 +14355,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Rima"
   },
   {
     "id": "kiris",
@@ -14077,7 +14403,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kiris"
   },
   {
     "id": "celeste",
@@ -14124,7 +14451,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Celeste"
   },
   {
     "id": "wanda",
@@ -14171,7 +14499,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Wanda"
   },
   {
     "id": "carmainerose",
@@ -14218,7 +14547,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Carmainerose"
   },
   {
     "id": "mistychain",
@@ -14265,7 +14595,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mistychain"
   },
   {
     "id": "pearlhorizon",
@@ -14312,7 +14643,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Pearlhorizon"
   },
   {
     "id": "gloomyrain",
@@ -14359,7 +14691,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Gloomyrain"
   },
   {
     "id": "requiemroar",
@@ -14406,7 +14739,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Requiemroar"
   },
   {
     "id": "kikirat-v2",
@@ -14453,7 +14787,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Kikirat v2"
   },
   {
     "id": "hataan",
@@ -14500,7 +14835,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Hataan"
   },
   {
     "id": "lena",
@@ -14547,7 +14883,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lena"
   },
   {
     "id": "ains",
@@ -14594,7 +14931,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ains"
   },
   {
     "id": "eaton",
@@ -14641,7 +14979,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Eaton"
   },
   {
     "id": "batisse",
@@ -14688,7 +15027,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Batisse"
   },
   {
     "id": "godmother",
@@ -14735,7 +15075,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Godmother"
   },
   {
     "id": "ian",
@@ -14782,7 +15123,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ian"
   },
   {
     "id": "glenn",
@@ -14829,7 +15171,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Glenn"
   },
   {
     "id": "sonia",
@@ -14876,7 +15219,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Sonia"
   },
   {
     "id": "ainos",
@@ -14923,7 +15267,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ainos"
   },
   {
     "id": "lucy",
@@ -14970,7 +15315,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lucy"
   },
   {
     "id": "melany",
@@ -15017,7 +15363,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Melany"
   },
   {
     "id": "helen",
@@ -15064,7 +15411,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Helen"
   },
   {
     "id": "christy",
@@ -15111,7 +15459,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Christy"
   },
   {
     "id": "camilla",
@@ -15158,7 +15507,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Camilla"
   },
   {
     "id": "penelope",
@@ -15205,7 +15555,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Penelope"
   },
   {
     "id": "januta",
@@ -15252,7 +15603,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Januta"
   },
   {
     "id": "muwi",
@@ -15299,7 +15651,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Muwi"
   },
   {
     "id": "orte",
@@ -15346,7 +15699,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Orte"
   },
   {
     "id": "yoonryoung",
@@ -15393,7 +15747,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Yoonryoung"
   },
   {
     "id": "hasol",
@@ -15440,7 +15795,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Hasol"
   },
   {
     "id": "adin",
@@ -15487,7 +15843,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Adin"
   },
   {
     "id": "juni",
@@ -15534,7 +15891,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Juni"
   },
   {
     "id": "talaz",
@@ -15581,7 +15939,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Talaz"
   },
   {
     "id": "lilka",
@@ -15628,7 +15987,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lilka"
   },
   {
     "id": "talia",
@@ -15675,7 +16035,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Talia"
   },
   {
     "id": "suthan",
@@ -15722,7 +16083,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Suthan"
   },
   {
     "id": "claudia",
@@ -15769,7 +16131,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Claudia"
   },
   {
     "id": "ezra",
@@ -15816,7 +16179,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ezra"
   },
   {
     "id": "amiki",
@@ -15863,7 +16227,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Amiki"
   },
   {
     "id": "revna",
@@ -15910,7 +16275,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Revna"
   },
   {
     "id": "bernard",
@@ -15957,7 +16323,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Bernard"
   },
   {
     "id": "ragnvald",
@@ -16004,7 +16371,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ragnvald"
   },
   {
     "id": "pernilla",
@@ -16051,7 +16419,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Pernilla"
   },
   {
     "id": "chaos-inquisitor",
@@ -16098,7 +16467,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Chaos Inquisitor"
   },
   {
     "id": "unbound-knight-arowell",
@@ -16145,7 +16515,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Unbound Knight Arowell"
   },
   {
     "id": "shadow-knight-pyllis",
@@ -16192,7 +16563,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shadow Knight Pyllis"
   },
   {
     "id": "summer-s-disciple-alexa",
@@ -16239,7 +16611,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Summer's Disciple Alexa"
   },
   {
     "id": "righteous-thief-roozid",
@@ -16286,7 +16659,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Righteous Thief Roozid"
   },
   {
     "id": "mercenary-helga",
@@ -16333,7 +16707,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mercenary Helga"
   },
   {
     "id": "chaos-sect-axe",
@@ -16380,7 +16755,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Chaos Sect Axe"
   },
   {
     "id": "captain-rikoris",
@@ -16427,7 +16803,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Captain Rikoris"
   },
   {
     "id": "commander-lorina",
@@ -16474,7 +16851,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Commander Lorina"
   },
   {
     "id": "mascot-hazel",
@@ -16521,7 +16899,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Mascot Hazel"
   },
   {
     "id": "angelic-montmorancy",
@@ -16568,7 +16947,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Angelic Montmorancy"
   },
   {
     "id": "magic-scholar-doris",
@@ -16615,7 +16995,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Magic Scholar Doris"
   },
   {
     "id": "researcher-carrot",
@@ -16662,7 +17043,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Researcher Carrot"
   },
   {
     "id": "shepherd-jena",
@@ -16709,7 +17091,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Shepherd Jena"
   },
   {
     "id": "muse-rima",
@@ -16756,7 +17139,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Muse Rima"
   },
   {
     "id": "all-rounder-wanda",
@@ -16803,7 +17187,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "All-Rounder Wanda"
   },
   {
     "id": "zealot-carmainerose",
@@ -16850,7 +17235,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Zealot Carmainerose"
   },
   {
     "id": "doll-maker-pearlhorizon",
@@ -16897,7 +17283,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Doll Maker Pearlhorizon"
   },
   {
     "id": "vigilante-leader-glenn",
@@ -16944,7 +17331,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Vigilante Leader Glenn"
   },
   {
     "id": "ainos-2-0",
@@ -16991,7 +17379,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Ainos 2.0"
   },
   {
     "id": "silvertide-christy",
@@ -17038,7 +17427,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Silvertide Christy"
   },
   {
     "id": "holy-flame-adin",
@@ -17085,7 +17475,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Holy Flame Adin"
   },
   {
     "id": "serene-purity-adin",
@@ -17132,7 +17523,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Serene Purity Adin"
   },
   {
     "id": "verdant-adin",
@@ -17179,7 +17571,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Verdant Adin"
   },
   {
     "id": "savior-adin",
@@ -17226,7 +17619,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Savior Adin"
   },
   {
     "id": "inheritor-amiki",
@@ -17273,7 +17667,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Inheritor Amiki"
   },
   {
     "id": "tactical-archetype-coli",
@@ -17320,7 +17715,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Tactical Archetype Coli"
   },
   {
     "id": "aubade-ludwig",
@@ -17367,7 +17763,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Aubade Ludwig"
   },
   {
     "id": "guard-captain-krau",
@@ -17414,7 +17811,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Guard Captain Krau"
   },
   {
     "id": "afternoon-soak-flan",
@@ -17461,7 +17859,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "本家限定",
+    "englishName": "Afternoon Soak Flan"
   },
   {
     "id": "wretched-rose",
@@ -17508,7 +17907,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Wretched Rose"
   },
   {
     "id": "lady-of-the-scales",
@@ -17555,7 +17955,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Lady of the Scales"
   },
   {
     "id": "bad-cat-armin",
@@ -17602,7 +18003,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Bad Cat Armin"
   },
   {
     "id": "last-piece-karin",
@@ -17649,7 +18051,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Last Piece Karin"
   },
   {
     "id": "wandering-prince-cidd",
@@ -17696,7 +18099,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Wandering Prince Cidd"
   },
   {
     "id": "infinite-horizon-achates",
@@ -17743,7 +18147,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Infinite Horizon Achates"
   },
   {
     "id": "westwind-executioner-schuri",
@@ -17790,7 +18195,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Westwind Executioner Schuri"
   },
   {
     "id": "monarch-of-the-sword-iseria",
@@ -17837,7 +18243,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Monarch of the Sword Iseria"
   },
   {
     "id": "moon-bunny-dominiel",
@@ -17884,7 +18291,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Moon Bunny Dominiel"
   },
   {
     "id": "witch-of-the-mere-tenebria",
@@ -17931,7 +18339,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Witch of the Mere Tenebria"
   },
   {
     "id": "angel-of-light-angelica",
@@ -17978,7 +18387,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Angel of Light Angelica"
   },
   {
     "id": "leah",
@@ -18025,7 +18435,8 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity已補完；STOVE官方CDN上這隻角色的技能圖示回傳403無法下載，技能圖示待人工補完",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Leah"
   },
   {
     "id": "archdemon-s-shadow",
@@ -18072,6 +18483,7 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity已補完；STOVE官方CDN上這隻角色的技能圖示回傳403無法下載，技能圖示待人工補完",
-    "availability": "常駐"
+    "availability": "常駐",
+    "englishName": "Archdemon's Shadow"
   }
 ]

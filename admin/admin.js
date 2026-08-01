@@ -486,6 +486,7 @@ function openCharacterForm(character) {
   $("#char-id").value = character?.id || "";
   $("#char-id").readOnly = !!character;
   $("#char-name").value = character?.name || "";
+  $("#char-english-name").value = character?.englishName || "";
   $("#char-element").value = character?.element || "";
   $("#char-class").value = character?.class || "";
   $("#char-rarity").value = character?.rarity || 5;
@@ -589,9 +590,12 @@ async function handleCharacterSubmit(e) {
         ? { releaseDate, patches: [...currentPatches] }
         : null;
 
+    const englishName = $("#char-english-name").value.trim();
+
     const character = {
       id,
       name: $("#char-name").value.trim(),
+      ...(englishName ? { englishName } : {}),
       element: $("#char-element").value.trim(),
       class: $("#char-class").value.trim(),
       rarity: Number($("#char-rarity").value),
