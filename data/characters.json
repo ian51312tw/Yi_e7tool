@@ -17320,7 +17320,7 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "常駐"
   },
   {
     "id": "aubade-ludwig",
@@ -17367,7 +17367,7 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "常駐"
   },
   {
     "id": "guard-captain-krau",
@@ -17414,7 +17414,7 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity/技能圖示已補完，imprint/專屬武器/推薦神器套裝仍待人工補完確認",
-    "availability": "本家限定"
+    "availability": "常駐"
   },
   {
     "id": "afternoon-soak-flan",
@@ -18072,6 +18072,6 @@
     "recommendedSets": [],
     "buildGuides": [],
     "note": "官方繁中攻略頁面(epic7.onstove.com)半自動抓取，rarity已補完；STOVE官方CDN上這隻角色的技能圖示回傳403無法下載，技能圖示待人工補完",
-    "availability": "本家限定"
+    "availability": "常駐"
   }
 ]
