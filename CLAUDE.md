@@ -33,7 +33,7 @@
   "element": "光明｜寒氣｜火焰｜自然｜黑暗",
   "class": "射手｜戰士｜盜賊｜精靈師｜騎士｜魔導士",
   "rarity": "3｜4｜5（星級數字，0代表未確認；僅記原生星等，角色因覺醒/換裝提升的星等不反映在這個欄位）",
-  "availability": "常駐｜本家限定｜聯動限定（2026-07-28新增，預設常駐；本家限定＝劇情特殊角色或季節活動限定的自家角色特別版，聯動限定＝跨IP聯動角色，目前尚無聯動限定資料）",
+  "availability": "常駐｜本家限定｜聯動限定（2026-08-01新增，預設常駐；本家限定＝劇情特殊角色或季節活動限定的自家角色特別版，聯動限定＝跨IP聯動角色，目前尚無聯動限定資料）",
   "tags": ["自由文字標籤，用於搜尋，例：速度陣、PVP常用"],
   "icon": "icons/characters/{id}.png",
   "skills": [
@@ -63,7 +63,7 @@
 
 角色資料抓取來源：`https://static-pubcomm.onstove.com/gameRecord/epic7/epic7_hero.json`（全角色 code/星級/職業/屬性/中英名對照的官方主資料檔）＋ `https://e7api.onstove.com/gameApi/getHeroAnalysis?hero_code=...&season_code=pvp_rta_ss20&grade_code=master&lang=zh-TW`（POST，取得推薦技能名稱）。頭像/技能圖示用固定網址規律直接下載：`{code}_s.png`、`sk_{code}_{n}.png`。
 
-**`code` 前綴規律（2026-07-28 發現，不完全可靠，僅供輔助判斷）**：`c5xxx` 大多是換裝/主題限定角色（`availability: 本家限定`），`c2xxx`／`c6xxx` 常見於覺醒/傳說進化型態，但劇情本身即限定推出、沒有換裝主題描述的角色（例如 Lethe、Aram、Hecate）仍可能用 `c1xxx`／`c5xxx` 開頭卻沒有規律可循，**不能單靠 code 前綴自動判斷 `availability`，實際玩家知識判斷後人工標記較可靠**。
+**`code` 前綴規律（2026-08-01 發現，不完全可靠，僅供輔助判斷）**：`c5xxx` 大多是換裝/主題限定角色（`availability: 本家限定`），`c2xxx`／`c6xxx` 常見於覺醒/傳說進化型態，但劇情本身即限定推出、沒有換裝主題描述的角色（例如 Lethe、Aram、Hecate）仍可能用 `c1xxx`／`c5xxx` 開頭卻沒有規律可循，**不能單靠 code 前綴自動判斷 `availability`，實際玩家知識判斷後人工標記較可靠**。
 
 目前分布：5★132／4★32／3★5；火焰59／寒氣51／自然51／黑暗5／光明3；戰士37／魔導士31／射手27／盜賊25／精靈師25／騎士24；常駐141／本家限定28／聯動限定0。
 

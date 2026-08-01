@@ -248,27 +248,33 @@ function renderCards(characters) {
     card.dataset.availability = c.availability || "常駐";
     card.dataset.searchText = [c.name, ...(c.tags || [])].join(" ").toLowerCase();
 
+    const nameEl = document.createElement("h2");
+    nameEl.className = "card-name";
+    nameEl.textContent = c.name;
+    card.appendChild(nameEl);
+
+    const body = document.createElement("div");
+    body.className = "card-body";
+
     const cardMain = document.createElement("div");
     cardMain.className = "card-main";
     cardMain.appendChild(createIconElement(c, "icon-card"));
 
-    const h2 = document.createElement("h2");
-    h2.textContent = c.name;
-    cardMain.appendChild(h2);
-
     const meta = document.createElement("div");
     meta.className = "meta";
     const availability = c.availability || "常駐";
+    const isLimited = availability !== "常駐";
     meta.innerHTML = `
       <span class="meta-detail">屬性：${c.element}</span><br class="meta-detail">
       <span class="meta-detail">職業：${c.class}</span><br class="meta-detail">
-      <span class="rarity">${"★".repeat(c.rarity)}</span>
-      ${availability !== "常駐" ? `<br><span class="availability-badge">${availability}</span>` : ""}
+      <span class="rarity">${"★".repeat(c.rarity)}</span><br>
+      <span class="availability-badge${isLimited ? "" : " is-empty"}">${isLimited ? availability : "占位"}</span>
     `;
     cardMain.appendChild(meta);
 
-    card.appendChild(cardMain);
-    card.appendChild(createTagsElement(c.tags, CARD_MAX_TAGS));
+    body.appendChild(cardMain);
+    body.appendChild(createTagsElement(c.tags, CARD_MAX_TAGS));
+    card.appendChild(body);
 
     card.addEventListener("click", () => openModal(c));
     card.addEventListener("keydown", (e) => {
